@@ -2,6 +2,8 @@
 
 Phase 2 introduces pre-packaged CI wrappers that keep orchestration logic centralized in `testo_core` and the `uqo run` CLI contract.
 
+> For this repository's *own* GitHub Actions workflows (PR test gates and the Claude AI code review), see [[GitHub-Actions-CI-and-AI-Code-Review]].
+
 ## Architecture boundary
 
 - Core execution remains in `testo_core` and `uqo run`.

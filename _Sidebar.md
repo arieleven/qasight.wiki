@@ -29,6 +29,7 @@
 - [[UQO-Engineering-Hub]]
 
 **Processes & Guides**
+- [[GitHub-Actions-CI-and-AI-Code-Review]]
 - [[CI-CD-Pipeline-Setup]]
 - [[Streamlit-to-React-Migration-Guide]]
 - [[Phase-3-UI-Migration-Milestones]]
