@@ -1,8 +1,9 @@
+
 # Architecture Overview
 
-Testo is a **config-driven test orchestration CLI** built around a small, sequential **engine** and **framework adapters**. Heavy dependencies (database, Docker runner for legacy UQO paths) are optional extras; the default `testo run` path executes frameworks as **host subprocesses**.
+Testo is a **config-driven test orchestration CLI** built around a small, sequential **engine** and **framework adapters**. Heavy dependencies (database, API) are optional extras; every run executes frameworks as **host subprocesses**, whether it starts from the CLI, the API or a CI wrapper.
 
-See also: [[Home]], [[Command-Reference]], [[QA-Strategies]].
+See also: [Index](Home), [Command Reference](Command-Reference), [QA Strategies](QA-Strategies).
 
 ## High-level shape
 
@@ -13,12 +14,18 @@ testosterone.yaml
 testo_core/config/     discover_and_load → resolve_plan / resolve_stages
        │
        ▼
-testo_core/cli/runner   execute_plan_command (triggers, renderers, reporters)
+testo_core/cli/runner   execute_plan_command (picks renderer, prints trigger/archive messages)
+       │                (the API's cycle_execution_manager is the other caller,
+       │                 for named cycles and ad-hoc single_stage_plan() runs)
+       ▼
+testo_core/services/cycle_run   CycleRunService.run (trigger gate, reporters, archive)
        │
        ▼
 testo_core/engine/
   orchestrator.run_plan  sequential stages
   executor.run_stage     subprocess per stage
+       │
+       ├──▶ testo_core/persistence/   JsonBackend + DbBackend (best-effort)
        │
        ▼
 testo_core/frameworks/  pytest | behave | behavex adapters → argv + Allure dirs
@@ -57,10 +64,12 @@ Cycles are defined under `cycles:` in YAML (legacy key `plans:` is still accepte
 |--------|------|
 | `orchestrator.py` | `run_plan()` — iterates stages, emits events, writes `events.ndjson` |
 | `executor.py` | `run_stage()` — spawns subprocess, timeouts, `run.log` tee |
-| `exit_codes.py` | `EngineExitCode` taxonomy (0–4) |
+| `exit_codes.py` | `EngineExitCode` taxonomy (0–4) — the single exit-code contract for every surface |
 | `result.py` | `StageResult`, `PlanResult` aggregates |
 
-Execution is **sequential by design**; parallelization today is framework-internal (e.g. BehaveX `--workers`).
+`testo_core/persistence/` provides the `PersistenceBackend` protocol used by the orchestrator (JSON + DB backends, composite fanout). See **Persistence** below.
+
+Execution is **sequential by design**; parallelization today is framework-internal through a stage's `workers` (BehaveX always, pytest when pytest-xdist is installed, native behave never; see [Deep Dive - Execution Logic § Framework level](Deep-Dive---Execution-Logic#framework-level--optional)).
 
 ### `testo_core/frameworks/`
 
@@ -69,6 +78,7 @@ Each **equipment** name maps to an adapter implementing `FrameworkAdapter`:
 - `pytest` → `PytestAdapter`
 - `behave` → `BehaveAdapter`
 - `behavex` → `BehaveXAdapter`
+- `command` → `CommandAdapter`: any other runner (Jest, Playwright, Maestro, `go test`, ...). `args` is the whole argv. The stage's `junit_xml` globs are converted into Allure results after it exits (`testo_core/reporting/junit_import.py`), so the stage counts in summaries, health % and every reporter. See [Command Adapter and JUnit Import - 2026-09-25](Command-Adapter-and-JUnit-Import---2026-09-25).
 
 Adapters build `argv`, set Allure output under `allure-results/<framework>/`, and run in `stage.target_repo` as cwd.
 
@@ -78,22 +88,23 @@ Adapters build `argv`, set Allure output under `allure-results/<framework>/`, an
 - **`entry.py`** — `testo report` dispatch (generate, serve, json/junit export).
 - **`reporters/`** — plug-in reporters: `allure`, `extent`, `reportportal`, `testbeats`.
 
-Post-run reporters are invoked from `cli/runner.py` after `run_plan()` when `reporters:` is set in YAML or `--reporter` is passed.
+Post-run reporters are invoked from `CycleRunService` (`services/cycle_run.py`) after `run_plan()`, for both `testo run` and API cycle executions, when `reporters:` is set in YAML or `--reporter` is passed.
 
 ### `testo_core/triggers.py`
 
-Optional per-cycle **selective execution**: Git diff or filesystem snapshot against glob patterns. Skipped cycles exit `0` without running stages (unless `--force`). Documented in [Selective triggers](QA-Strategies#selective-triggers).
+Optional per-cycle **selective execution**: Git diff or filesystem snapshot against glob patterns. Skipped cycles exit `0` without running stages (unless `--force`). Documented in [QA Strategies § Selective triggers](QA-Strategies#2-selective-triggers).
 
 ### Adjacent packages (same repo)
 
 | Package | Purpose |
 |---------|---------|
-| `testo_api/` | FastAPI `/api/v1` — runs, SSE, report archives |
-| `testo_ui/` | Streamlit dashboard |
-| `testo_core/runners.py` | Legacy **Docker** streaming runner used by UQO headless path |
-| `testo_core/services/` | Headless engine, report archive diff, config DB helpers |
+| `testo_api/` | FastAPI `/api/v1` — cycle discovery (`GET /cycles`, `GET /cycles/{cycle}`), cycle and ad-hoc executions with SSE, runs, analytics, AI summaries, health probes |
+| `frontend/` | React UI — cycles-first navigation plus Quick Run, see [Phase 5 UI Redesign - Cycles-First Navigation](Phase-5-UI-Redesign---Cycles-First-Navigation) |
+| `testo_core/services/` | `cycle_run.py` (the run use case shared by CLI and API), dashboard, delta, AI failure analysis, report archive diff |
 
-Modern **`testo run`** does not require Docker; the compose stack in `docker-compose.yml` supports the full UQO reporting platform (Postgres, MinIO, Allure Server) when those extras are enabled.
+Until v1.1 a second, Docker-based execution stack (`HeadlessEngineService` → `runners.py`) and a Streamlit UI shipped beside these; see [Deep Dive - Execution Logic § Removed: the UQO headless / Docker path](Deep-Dive---Execution-Logic#removed-the-uqo-headless--docker-path).
+
+**`testo run`** does not require Docker. `docker-compose.yml` only provides Postgres for team setups; run artifacts and reports stay on local disk.
 
 ### Official documentation
 
@@ -107,7 +118,7 @@ Modern **`testo run`** does not require Docker; the compose stack in `docker-com
 
 ## Execution logic (happy path)
 
-1. User runs [testo run](Command-Reference#testo-run) with `--cycle <name>`.
+1. User runs [Command Reference § testo run](Command-Reference#testo-run) with `--cycle <name>`.
 2. `discover_and_load()` loads `testosterone.yaml`.
 3. `resolve_plan()` / `resolve_stages_for_plan()` build the effective stage list.
 4. If the cycle has a `trigger:` block and not `--force`, `evaluate_cycle_trigger()` may skip the run.
@@ -133,6 +144,12 @@ artifacts/
 
 The collector and `testo report` both assume this layout. See `testo_core/reporting/collector.py`.
 
+## Test pyramid
+
+Each `Stage` carries a `tier: unit | integration | e2e` (`testo_core/config/schema.py`), explicit in `testosterone.yaml` or inferred from `equipment` (pytest→unit, behave→integration, behavex→e2e). `testo_core/reporting/pyramid_data.py::build_pyramid_model` sums each stage's `total_tests` (from the run's existing `stage_health`, computed by `testo_core/persistence/health.py::compute_stage_health`) into its tier bucket, producing a `PyramidModel(unit, integration, e2e)`. The tier is recorded on each stage row of the run record when the run executes (`StageResult.tier`, persisted by the JSON and DB backends), so renaming or re-tiering a stage later doesn't re-bucket old runs. Only records written before tiers were persisted fall back to the current `testosterone.yaml`.
+
+`testo_core/reporting/pyramid_viz.py` classifies the shape (`HEALTHY`, `TOP_HEAVY`, `MID_BULGE`, `IRREGULAR`) and renders it as ASCII. Reached via `testo report pyramid RUN_ID` ([Command Reference § testo report](Command-Reference#testo-report)) and, from the API/UI side, `GET /api/v1/runs/{id}/pyramid` feeding a Run Detail visualization — see the "CLI-UI Parity" note under Specs & ADRs for why this existed as dead code before 2026-07-23.
+
 ## Exit code contract
 
 Propagated unchanged for CI consumers (`EngineExitCode`):
@@ -145,19 +162,38 @@ Propagated unchanged for CI consumers (`EngineExitCode`):
 | `3` | Infrastructure failure (timeout 124, missing exe 127, DB/Docker errors) |
 | `4` | Internal/unexpected engine error |
 
-Details and examples: [Exit codes](Command-Reference#exit-codes).
+Details and examples: [Command Reference § Exit codes](Command-Reference#exit-codes).
 
 ## Configuration as the single source of truth
 
 `testosterone.yaml` drives cycles, defaults (`artifacts_root`, `timeout_s`, `workers`), optional `database.url`, `reporters:`, and per-cycle `tags`, `trigger`, and `stages`. The interactive wizard is `testo init`; non-interactive scaffold is `testo config init`.
 
-### Persistence (repository pattern)
+### Persistence
 
-Run history and report archives go through `testo_core/repository/` — dialect-agnostic adapters selected by `DATABASE_URL` / `database.url` (SQLite default, PostgreSQL/MySQL for teams with existing infra). Rationale: [[Repository-Pattern---Database-Agnostic-Refactor]]. Factory: `testo_core/db.py` → `get_repository()`.
+Two persistence layers exist, each at a different abstraction level:
+
+**Engine-level** (`testo_core/persistence/`): Called by `orchestrator.run_plan()` after a cycle completes. Uses a `PersistenceBackend` protocol with two built-in backends:
+
+- `JsonBackend` — writes `plan_result.json` to the artifacts tree (always active).
+- `DbBackend` — upserts a `RunRecord` via the repository layer (active when DB extras are installed), including failure evidence for failed runs (`persistence/failure_context.py`) and CI provenance when run in CI.
+
+A `composite_backend()` factory fans out to both; individual backend failures never fail the run. Controlled by `--no-persist`.
+
+**Service-level** (`testo_core/repository/`): Dialect-agnostic adapters selected by `DATABASE_URL` / `database.url` (SQLite default, PostgreSQL/MySQL for teams with existing infra). Used by `DbBackend`, the history read side (`testo_core/history/`), and the report archive system. Nothing outside `repository/` opens a database session. Rationale: [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor). Factory: `testo_core/db.py` → `get_repository()`.
+
+**Two separate, unlinked id spaces** — easy to conflate, worth calling out explicitly (found while building per-test diff for the API, see [CLI-UI Parity - Pyramid, Graphs, Deep Diff - 2026-07-23](CLI-UI-Parity---Pyramid,-Graphs,-Deep-Diff---2026-07-23)):
+
+- **Run-history runs** (`RunRecord` / `CompletedRunView`, `testo_core/history/`): one row per `testo run --cycle` execution, keyed by `run_id`. This is what the dashboard, history, run detail, and delta/compare pages all use (`/api/v1/runs/{run_id}`, `/api/v1/analytics/delta`). Carries `stage_health`, `snapshot_dir` (the run's own raw artifact tree). For engine runs that is a per-run copy at `static/history/<run_id>/artifacts/`, made by `persistence/db_backend.py` after the run, because the next run of the same cycle overwrites `artifacts/<cycle>/`.
+- **Report archives** (`ReportArchive`, `testo_core/repository/report_archive_repository.py`): one row per `testo report list/open/diff` archive, a zipped Allure snapshot keyed by its own UUID (`report_id`), with **no `run_id` column linking it back** to the run that produced it. Populated separately by `CycleRunService` (`testo_core/services/cycle_run.py`) after each run, via `try_persist_cycle_report()`.
+
+Code that needs per-test data for a *run_id* (not a *report_id*) should extract from `CompletedRunView.snapshot_dir` (via `history.snapshots.snapshot_files_for_download()`), not attempt to resolve a `ReportArchive` row — there isn't one to resolve to. See `testo_core/services/run_snapshot_diff.py` for the pattern.
 
 ## Related operational docs
 
-- Release gates: [[README]]
-- CI & ghost mode: [[CI-CD-Pipeline-Setup]], [CI and streaming output](QA-Strategies#ci-and-streaming-output)
-- Migration & local setup: [[Streamlit-to-React-Migration-Guide]], [[ReportPortal-Local-Setup-Guide]]
-- Phased strategy: [[Product-Roadmap]]
+- CI: [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup), [QA Strategies § CI and streaming output](QA-Strategies#ci-and-streaming-output)
+- Pages demo: [GitLab Pages Demo](GitLab-Pages-Demo)
+- Current state and next steps: [Product Roadmap](Product-Roadmap)
+
+---
+
+_Generated from [`docs/Architecture/Architecture Overview.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Architecture/Architecture%20Overview.md). Edit it there; changes made in the wiki are overwritten._

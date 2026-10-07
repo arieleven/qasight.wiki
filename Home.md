@@ -1,83 +1,45 @@
-# Testo — Second Brain Index
 
-**Testo** (package name: `testo-core`) is the unified quality orchestration CLI for **Testosterone**. It reads `testosterone.yaml`, runs multi-stage test **cycles** (pytest, Behave, BehaveX, and more), collects artifacts under `artifacts/`, optionally archives runs to a database, and generates unified reports (Allure, Extent, ReportPortal, TestBeats).
+# Testosterone docs
 
-This vault is the map of content for the project. Start here, then drill into the linked notes.
+Design notes for Testosterone (`testo-core`, CLI `testo`).
+New here? Start with [ARCHITECTURE.md](https://github.com/taltal-beep/testosterone/blob/main/ARCHITECTURE.md) and [README.md](https://github.com/taltal-beep/testosterone/blob/main/README.md).
 
-## Core topics
+The notes are plain markdown and also open as an Obsidian vault. Dated plans, audits and phase checklists from earlier development are in the [Archive](Archive).
 
-| Topic | Note |
-|-------|------|
-| Code layout, engine, adapters | [[Architecture-Overview]] |
-| Session init, subprocess loop, concurrency | [[Deep-Dive---Execution-Logic]] |
-| Every `testo` subcommand, flags, exit codes | [[Command-Reference]] |
-| Exit codes, NDJSON errors, debugging playbook | [[Troubleshooting-and-Error-Codes]] |
-| How runs are triggered, executed, and logged | [[QA-Strategies]] |
-| Prioritized refactor backlog | [[Technical-Debt-Tracker]] |
-| AI agent onboarding | [[Agent-Context-Guide]] |
+## Architecture
 
-## Project Roadmap & Strategy
+- [Architecture Overview](Architecture-Overview): modules, engine, adapters, artifact layout, persistence
+- [Deep Dive - Execution Logic](Deep-Dive---Execution-Logic): session init, the subprocess loop, teardown
 
-| Topic | Note |
-|-------|------|
-| Phased delivery (WHY) | [[Product-Roadmap]] |
-| Engineering hub | [[UQO-Engineering-Hub]] |
-| ADRs & deep specs | [[Specs-&-ADRs---README]] |
+## Using the CLI
 
-## Release Management
+- [Command Reference](Command-Reference): every `testo` command, flag and exit code, and the `testosterone.yaml` schema
+- [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes): exit codes, NDJSON errors, debugging playbook
 
-| Phase | Gate checklist |
-|-------|----------------|
-| Hub | [[README]] |
-| 1 Foundation | [[Release-Checklist---Phase-1-Foundation]] |
-| 2 CI / Ghost / Runner | [[Release-Checklist---Phase-2-CI-Integrations]] · [[Release-Checklist---Phase-2-Ghost-Mode]] · [[Release-Checklist---Phase-2-Runner-Image]] |
-| 3 UI / Delta / Dashboard | [[Release-Checklist---Phase-3-Frontend-Migration]] · [[Release-Checklist---Phase-3-Delta-Engine]] · [[Release-Checklist---Phase-3-Unified-Dashboard]] |
-| 4 AI | [[Release-Checklist---Phase-4-AI-and-Failure-Analysis]] |
-| Delta semantics | [[Delta-Comparison-Policy]] |
+## Testing and CI
 
-## Process & Guides
+- [QA Strategies](QA-Strategies): how runs are defined, triggered, logged, and how the orchestrator tests itself
+- [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup): GitHub Action, GitLab template, runner image, test tiers
+- [E2E Harness Operations Guide](E2E-Harness-Operations-Guide): the external E2E harness
+- [GitLab Pages Demo](GitLab-Pages-Demo): the GitHub and GitLab Pages demo pipeline
 
-| Topic | Note |
-|-------|------|
-| CI integrations | [[CI-CD-Pipeline-Setup]] |
-| Streamlit → React | [[Streamlit-to-React-Migration-Guide]] |
-| E2E harness | [[E2E-Harness-Operations-Guide]] |
-| ReportPortal local | [[ReportPortal-Local-Setup-Guide]] |
-| Allure 2 → 3 migration | [[Allure-3-Migration-Plan]] |
-| Prompts | [[AI-Prompt-Engineering-Lab]] |
+## Releasing
 
-## Quick links
+- [Publishing to PyPI](Publishing-to-PyPI) · [Publishing Docker Images](Publishing-Docker-Images) · [Publishing to Artifactory](Publishing-to-Artifactory)
+- [Changelog policy](changelog_automation_policy)
 
-- Configuration file: `testosterone.yaml` at repo root — [`testo config`](Command-Reference#testo-config), [Defining work in `testosterone.yaml`](QA-Strategies#defining-work-in-testosterone.yaml)
-- Sample cycles: `sample-pytests`, `sample-behave`, `behavex-flow-tests` in `testosterone.yaml`
-- Headless legacy entry: `uqo` (deprecated alias; prefer `testo`)
-- Optional surfaces: Streamlit UI (`testo-ui`), FastAPI (`testo-api`) — same engine, different adapters
+## Decisions and direction
 
-## Typical flows
+- [Specs & ADRs](Specs-and-ADRs): design decisions that still describe the code
+- [Product Roadmap](Product-Roadmap): current state and next steps
+- [Technical Debt Tracker](Technical-Debt-Tracker): open backlog
+- [Agent Context Guide](Agent-Context-Guide): which note to read before changing what (for AI coding agents)
 
-```bash
-# Discover cycles, run smoke, open Allure
-testo cycles list
-testo run --cycle sample-pytests
-testo report --cycle sample-pytests
-```
+## The vault itself
 
-For CI-style machine output, use `testo run --ci` (NDJSON on stdout). See [CI and streaming output](QA-Strategies#ci-and-streaming-output).
+- [Vault schema](CLAUDE): frontmatter, linking and the ingest / query / lint rules for these notes
+- [Vault log](log): record of changes to the vault's structure
 
-## External references
+---
 
-| Technology | Official documentation |
-|------------|------------------------|
-| Allure Report 3 | https://allurereport.org/docs/v3/ |
-| Allure Report (legacy v2) | https://docs.qameta.io/allure/ |
-| ReportPortal | https://reportportal.io/docs/ |
-| ReportPortal API | https://reportportal.io/docs/api-development/ |
-| Docker Engine | https://docs.docker.com/engine/ |
-| Docker Compose | https://docs.docker.com/compose/ |
-| Streamlit | https://docs.streamlit.io/ |
-| React | https://react.dev/ |
-
-## Related reading in-repo
-
-- `ARCHITECTURE.md` — full UQO platform (Docker, MinIO, Postgres, Allure Server)
-- `README.md` — quickstart and infrastructure compose stack
+_Generated from [`docs/Index.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Index.md). Edit it there; changes made in the wiki are overwritten._

@@ -1,8 +1,9 @@
+
 # Command Reference
 
-Entry point: **`testo`** (`pyproject.toml` → `testo_core.cli.app:main`). Legacy alias: **`uqo`** (deprecated headless wrapper).
+Entry point: **`testo`** (`pyproject.toml` → `testo_core.cli.app:main`).
 
-Parent index: [[Home]]. Architecture: [[Architecture-Overview]]. Run lifecycle: [[QA-Strategies]].
+Parent index: [Index](Home). Architecture: [Architecture Overview](Architecture-Overview). Run lifecycle: [QA Strategies](QA-Strategies).
 
 ```bash
 testo --help
@@ -18,11 +19,9 @@ Execute one cycle or all cycles from `testosterone.yaml`.
 
 ```bash
 testo run --cycle sample-pytests
-testo run --cycle all --tag smoke --fail-fast
-testo run --cycle sample-pytests --dry-run
 testo run --cycle sample-pytests --ci
 testo run --cycle sample-pytests --stream
-testo run --cycle sample-pytests --reporter allure,extent
+testo run --cycle sample-pytests --workers 8 --force
 ```
 
 ### Options
@@ -39,10 +38,9 @@ testo run --cycle sample-pytests --reporter allure,extent
 | `--async-report-db` | | Archive in background thread with join timeout; **ignored when `--ci` is set** |
 | `--workers` | `-w` | Override parallel workers (e.g. BehaveX) |
 | `--force` | `-f` | Run even when trigger would skip the cycle |
-| `--tag` | | With `--cycle all`, only cycles listing this tag; with one cycle, fail if tag missing |
-| `--fail-fast` | | Stop after first failing stage; with `all`, stop after first failing cycle |
-| `--dry-run` | | Print resolved plan (respects triggers unless `--force`) |
-| `--reporter` | | Comma-separated reporter types (overrides YAML `reporters:`) |
+
+> [!warning] Roadmap flags — not implemented yet
+> `--tag`, `--fail-fast`, `--dry-run` and `--reporter` were previously listed here but are **not present in `testo_core/cli/commands/run.py`**. The API layer already accepts `fail_fast` and `reporter_override` on `POST /api/v1/cycles/{cycle}/executions` (surfaced in the React Run panel); the CLI flags remain roadmap items. (Doc corrected 2026-07-04 during the Phase 5 UI redesign.)
 
 ### Expected terminal output
 
@@ -60,11 +58,9 @@ Run exited with code 1.
 
 **`--ci`:** One NDJSON object per line (`plan_started`, `stage_started`, `stage_finished`, `plan_finished`, etc.), no Rich styling.
 
-**`--dry-run`:** Table of stage index, name, equipment, cwd, and resolved shell command; or NDJSON `dry_run_stage` events when `--ci`.
-
 ### Exit codes
 
-See [Exit code contract](Architecture-Overview#exit-code-contract). `testo run` returns the engine exit code directly.
+See [Architecture Overview § Exit code contract](Architecture-Overview#exit-code-contract). `testo run` returns the engine exit code directly.
 
 ---
 
@@ -83,6 +79,7 @@ testo report open --id <uuid>
 testo report compare
 testo report native
 testo report native flow-tests --no-open
+testo report pyramid <run-id>
 ```
 
 ### Default callback options
@@ -111,6 +108,7 @@ testo report native flow-tests --no-open
 | `testo report open --id <uuid>` | Extract archive and regenerate/serve Allure |
 | `testo report compare` | Rich diff + Allure comparison (optional baseline/current UUIDs) |
 | `testo report native [ROUTINE]` | List or open BehaveX/pytest native HTML under stage dirs |
+| `testo report pyramid RUN_ID [-c CONFIG]` | ASCII unit/integration/e2e test pyramid for a completed run (`run_id`, not the archive UUID); stage→tier is the stage's `tier:` (default inferred from `equipment`: pytest→unit, behave→integration, behavex→e2e) as recorded in the run when it executed; `-c` is only read for older runs that predate recorded tiers. See [Architecture Overview § Test pyramid](Architecture-Overview#test-pyramid). |
 
 ---
 
@@ -170,9 +168,14 @@ Rich terminal diff of metrics and (for full diff) extracted Allure deltas. Requi
 
 Prefer **`testo report compare`** for Rich diff plus Allure visual comparison pipeline.
 
+Note: this operates on `ReportArchive` UUIDs (`testo report list`), a separate id space from run-history `run_id`s — see [Architecture Overview § Persistence](Architecture-Overview#persistence). The React Compare page (`GET /api/v1/analytics/delta` + `/analytics/delta/cases`) reaches equivalent per-stage and per-test detail by `run_id` instead, per [Delta Comparison Policy](Delta-Comparison-Policy).
+
 ---
 
 ## `testo doctor`
+
+> [!warning] Roadmap — not implemented yet
+> `doctor`, `clean`, `watch` and top-level `init` below are documented targets but are **not registered in `testo_core/cli/app.py`** as of 2026-07-04. The React UI's health indicator uses `GET /api/v1/health/ready` for the same diagnostics need.
 
 Health check: config load, framework CLIs on PATH, Node.js + Allure Report 3 CLI, optional Docker warnings, DB probe if `DATABASE_URL` or config URL is set.
 
@@ -183,7 +186,7 @@ testo doctor -c testosterone.yaml
 
 **Output:** Rich table with Check / Status / Detail rows (`PASS`, `FAIL`, `WARN`, `SKIP`).
 
-Exits **3** on hard failures (config or missing required executables).
+Exits **2** on hard failures (config or missing required executables) — see [Troubleshooting and Error Codes § Commands that use exit codes](Troubleshooting-and-Error-Codes#commands-that-use-exit-codes).
 
 ---
 
@@ -228,6 +231,10 @@ testo init
 ```bash
 testo version
 # testo 0.1.0
+
+# Equivalent top-level eager flag (works before/instead of a subcommand):
+testo --version
+testo -v
 ```
 
 ---
@@ -236,9 +243,9 @@ testo version
 
 | Command | Package | Role |
 |---------|---------|------|
-| `uqo run …` | `testo_core.cli.deprecated` | Legacy headless JSON/ghost mode for CI |
-| `testo-api` | `testo_api` | FastAPI server |
-| `testo-ui` | `testo_ui` | Streamlit UI |
+| `testo-api` | `testo_api` | FastAPI server (React UI backend) |
+
+The v1.0 `uqo` command (including its `uqo run --config` headless format with `--ghost`, `--json`, `--stream-json`) and the `testo-ui` Streamlit app were removed in v1.1; use `testo run --cycle … --ci` and the React frontend.
 
 ---
 
@@ -247,7 +254,8 @@ testo version
 | Variable | Effect |
 |----------|--------|
 | `DATABASE_URL` | Overrides `database.url` in YAML for archives / list |
-| `UQO_*` | Legacy runner/orchestration (Docker path) |
+| `INFLUXDB_URL`, `INFLUXDB_TOKEN`, `INFLUXDB_ORG`, `INFLUXDB_BUCKET` | Push run KPIs to InfluxDB after each run |
+| `PROMETHEUS_PUSHGATEWAY_URL`, `PROMETHEUS_JOB_NAME` | Push run KPIs to a Prometheus Pushgateway after each run |
 | Reporter tokens | e.g. `REPORTPORTAL_TOKEN`, `SLACK_WEBHOOK` via `${env:…}` in YAML |
 
 ---
@@ -268,7 +276,9 @@ After `testo run`, terminal hints may point to `./reports/allure`, `./reports/ex
 
 ## Related operational docs
 
-- [[README]] — install/contract gates per phase
-- [[CI-CD-Pipeline-Setup]] — `uqo run` in CI wrappers
-- [[ReportPortal-Local-Setup-Guide]] — local ReportPortal stack for reporter validation
-- [[Delta-Comparison-Policy]] — semantics for `testo diff` / `testo summary`
+- [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup) — `testo run --ci` in CI wrappers
+- [Delta Comparison Policy](Delta-Comparison-Policy) — semantics for `testo diff` / `testo summary`
+
+---
+
+_Generated from [`docs/CLI Commands/Command Reference.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/CLI%20Commands/Command%20Reference.md). Edit it there; changes made in the wiki are overwritten._

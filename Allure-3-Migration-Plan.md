@@ -1,3 +1,4 @@
+
 # Allure 3 Migration Plan
 
 **Project:** Testo (`testo-core`) — Unified Quality Orchestration CLI  
@@ -43,9 +44,9 @@ flowchart TB
 
 | Topic | Note |
 |-------|------|
-| CLI flags & `testo report` | [`testo report`](Command-Reference#testo-report) |
-| Exit codes & Allure missing | [[Troubleshooting-and-Error-Codes]] |
-| Post-run reporters | [Post-run reporters](QA-Strategies#post-run-reporters) |
+| CLI flags & `testo report` | [Command Reference § `testo report`](Command-Reference#testo-report) |
+| Exit codes & Allure missing | [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes) |
+| Post-run reporters | [QA Strategies § Post-run reporters](QA-Strategies#reporters-after-run) |
 | UQO compose stack (today) | `ARCHITECTURE.md`, `docker-compose.yml` |
 | Official migration | https://allurereport.org/docs/v3/migrate/ |
 | Configuration reference | https://allurereport.org/docs/v3/configure/ |
@@ -68,7 +69,7 @@ Confirm in `pyproject.toml` (already present as of this plan):
 
 ### Step 1.2 — Confirm artifact layout (unchanged)
 
-Testo already standardizes output paths (see [[Deep-Dive---Execution-Logic]]):
+Testo already standardizes output paths (see [Deep Dive - Execution Logic](Deep-Dive---Execution-Logic)):
 
 - Per-stage: `artifacts/<cycle>/<stage>/allure-results/<framework>/`
 - Docker/headless flat layout: `artifacts/allure-results/<framework>/`
@@ -187,8 +188,8 @@ Avoid duplicating subprocess logic in two modules long term.
 |---------|--------|
 | `testo doctor` | Check `node`, `npm`, `npx allure --version`; downgrade Java `allure` on PATH to WARN |
 | `testo report --help` | "Requires Node.js and `npm install` at repo root" instead of "Install Allure CLI (Java)" |
-| [[Troubleshooting-and-Error-Codes]] | New subsection: Node/npm missing → exit `3` (`INFRA_FAILURE`) |
-| [[Command-Reference]] | Report flags unchanged; dependency section updated |
+| [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes) | New subsection: Node/npm missing → exit `3` (`INFRA_FAILURE`) |
+| [Command Reference](Command-Reference) | Report flags unchanged; dependency section updated |
 
 **Error message template:**
 
@@ -210,7 +211,7 @@ Or set TESTO_ALLURE_CLI=allure after installing Allure 3 globally (npm install -
 ### Step 2.8 — CI / developer docs
 
 - `README.md` quickstart: install Node, `npm ci`, then `testo report`
-- [[CI-CD-Pipeline-Setup]]: add Node setup action before report step
+- [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup): add Node setup action before report step
 - `.gitignore`: ignore `reports/allure-history.jsonl` if local-only (or commit for demo — team decision)
 
 ---
@@ -333,7 +334,7 @@ For platform UI testing with remote reports: run a one-shot upload script or `te
 
 | Risk | Mitigation |
 |------|------------|
-| CI images lack Node | Add Node to runner image checklist ([[Release-Checklist---Phase-2-Runner-Image]]) |
+| CI images lack Node | Add Node to runner image checklist ([Release Checklist - Phase 2 Runner Image](Release-Checklist---Phase-2-Runner-Image)) |
 | Global Allure 2 on PATH shadows v3 | `doctor` version check; prefer `npx` |
 | Delta/compare widgets rely on Allure 2 file layout | Validate `allure_delta_transform.py` + `allure_summary_widgets.py` against Awesome report |
 | `--single-file` reports embedded in Streamlit | Explicit `singleFile` plugin option for legacy path only |
@@ -345,8 +346,8 @@ For platform UI testing with remote reports: run a one-shot upload script or `te
 
 Per `.cursorrules`, any CLI/error-code change must update:
 
-- [[Command-Reference]]
-- [[Troubleshooting-and-Error-Codes]]
+- [Command Reference](Command-Reference)
+- [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes)
 - `README.md` (quickstart + `ALLURE_SERVER_URL`)
 - `ARCHITECTURE.md` (compose + URL contract)
 - This plan → mark sections **Done** with PR links
@@ -365,3 +366,7 @@ Per `.cursorrules`, any CLI/error-code change must update:
 
 **Last updated:** 2026-06-02  
 **Owner:** Testo / UQO platform team
+
+---
+
+_Generated from [`docs/Archive/Allure 3 Migration Plan.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Allure%203%20Migration%20Plan.md). Edit it there; changes made in the wiki are overwritten._

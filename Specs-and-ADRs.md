@@ -1,0 +1,23 @@
+
+# Specs & ADRs
+
+Design decisions that still describe the code. The code is the source of truth; see [Architecture Overview](Architecture-Overview) and [Deep Dive - Execution Logic](Deep-Dive---Execution-Logic) for how it fits together.
+
+| Topic | Note |
+|-------|------|
+| Packaging as a library (`testo-core`) | [Library Packaging](Library-Packaging) |
+| Database-agnostic storage | [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor) |
+| Any test runner as a stage | [Command Adapter and JUnit Import](Command-Adapter-and-JUnit-Import---2026-09-25) |
+| Run-to-run delta | [Phase 3 Delta Comparison Engine Plan](Phase-3-Delta-Comparison-Engine-Plan) → [Delta Comparison Policy](Delta-Comparison-Policy) |
+| Unified dashboard | [Phase 3 Unified Dashboard Plan](Phase-3-Unified-Dashboard-Plan) |
+| BYOK AI failure summaries | [Phase 4 BYOK and Failure Analysis](Phase-4-BYOK-and-Failure-Analysis) |
+| Cycles-first UI | [Phase 5 UI Redesign - Cycles-First Navigation](Phase-5-UI-Redesign---Cycles-First-Navigation) |
+| One engine, generated API types, blocking type checks | [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06) |
+| Interview-readiness batch (pull requests 67 to 85) | [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07) |
+| Changelog enforcement | [changelog_automation_policy.md](changelog_automation_policy) |
+
+Older plans and incident write-ups (Allure 3 migration plan, reporters port, report-links fix, CLI–UI parity, the `doctor`/`clean`/`watch`/`init` restore) are in the [Archive](Archive).
+
+---
+
+_Generated from [`docs/Specs & ADRs/README.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Specs%20%26%20ADRs/README.md). Edit it there; changes made in the wiki are overwritten._

@@ -1,8 +1,9 @@
+
 # Troubleshooting and Error Codes
 
-[[Command-Reference]]
+[Command Reference](Command-Reference)
 
-Practical guide for debugging `testo` failures: exit codes, CI payloads, log locations, and step-by-step fixes. Implementation detail: [[Deep-Dive---Execution-Logic]].
+Practical guide for debugging `testo` failures: exit codes, CI payloads, log locations, and step-by-step fixes. Implementation detail: [Deep Dive - Execution Logic](Deep-Dive---Execution-Logic).
 
 ---
 
@@ -70,7 +71,7 @@ All machine-readable lines go to **stdout** as NDJSON (one JSON object per line)
 {"event":"cycle_trigger","cycle":"sample-pytests","status":"resting","reason":"...","matched":[],"mode":"git"}
 ```
 
-**Dry run skip:**
+**Dry run skip** (roadmap — no `--dry-run` CLI flag exists yet, see [Command Reference](Command-Reference)):
 
 ```json
 {"event":"dry_run","cycle":"sample-pytests","status":"skipped","reason":"trigger"}
@@ -116,7 +117,7 @@ Emitted by `CIRenderer` and `_NdjsonRecorder`.
 
 When the executor sets an error string (timeout, missing binary):
 
-- `error` may appear on the in-memory result; the NDJSON mirror in `orchestrator` includes `error` when present on `StageResult`.
+- `error` may appear on the in-memory result; the NDJSON mirror in `orchestrator` includes `error` when present on `StageResult`. The mirror also carries `internal_failure` (true only for orchestrator-caught engine exceptions). `CIRenderer` stdout omits both keys.
 
 ### `plan_finished`
 
@@ -132,7 +133,9 @@ When the executor sets an error string (timeout, missing binary):
 }
 ```
 
-### `plan_aborted` (`--fail-fast`)
+### `plan_aborted` (engine `fail_fast`)
+
+Written to the artifact `events.ndjson` when `run_plan(fail_fast=True)` aborts after a failing stage. Reachable today via the API layer (`POST /api/v1/cycles/{cycle}/executions`); the `--fail-fast` CLI flag is a roadmap item.
 
 ```json
 {"event":"plan_aborted","plan":"sample-pytests","reason":"fail_fast","completed_stages":1}
@@ -199,7 +202,7 @@ testo config validate --config path/to/testosterone.yaml
 
 **Fix**
 
-- Correct syntax and keys per [Configuration as the single source of truth](Architecture-Overview#configuration-as-the-single-source-of-truth)
+- Correct syntax and keys per [Architecture Overview § Configuration as the single source of truth](Architecture-Overview#configuration-as-the-single-source-of-truth)
 - Supported frameworks: `pytest`, `behave`, `behavex`
 
 ---
@@ -357,9 +360,9 @@ ls node_modules/.bin/allure   # after npm install in repo root
 | `allure serve <dirs>` | `allure open <dirs> --port <n>` (generate + serve) |
 | `allure open <reportDir>` | `allure open <reportDir> --port <n>` |
 
-Hosted UQO reports: `{ALLURE_SERVER_URL}/reports/<run_id>/index.html` (nginx static bundle, not `allure-docker-service`).
+Hosted reports: `{ALLURE_SERVER_URL}/reports/<run_id>/index.html` (any static file server).
 
-See also: [Allure Report 3 docs](https://allurereport.org/docs/v3/), [[ReportPortal-Local-Setup-Guide]], [Docker Engine](https://docs.docker.com/engine/).
+See also: [Allure Report 3 docs](https://allurereport.org/docs/v3/), [Docker Engine](https://docs.docker.com/engine/).
 
 ---
 
@@ -383,6 +386,8 @@ find artifacts -name '*-result.json' | head
 - Run the cycle first: `testo run --cycle <name>`
 - Match `--artifacts` path if non-default
 - Reporters skipped when no Allure JSON exists (see `run_configured_reporters`)
+
+**Run Detail page shows "No artifacts recorded" / "No reports for this run" despite a passing cycle**: fixed 2026-07-06 — `DbBackend.persist()` never set `snapshot_dir` on the `RunRecord`, so `GET /api/v1/runs/{run_id}/reports` always returned `artifact_links: []`. See [Report Links and Artifacts Missing Fix - 2026-07-06](Report-Links-and-Artifacts-Missing-Fix---2026-07-06). Native Allure/Behave HTML `static_links` still require a `reporters:` block in `testosterone.yaml` — that part is a config gap, not a bug.
 
 ---
 
@@ -439,36 +444,13 @@ testo config db show    # if configured
 
 **Fix**
 
-- Pass required flags per [[Command-Reference]]
+- Pass required flags per [Command Reference](Command-Reference)
 
 ---
 
-## Legacy `uqo run` appendix
+## Removed: `uqo run` headless contract
 
-Entry: `uqo` → `testo_core/cli/legacy.py` → `HeadlessEngineService`.
-
-| Code | Meaning (headless contract) |
-|------|----------------------------|
-| 0 | Success |
-| 1 | Domain/test failure |
-| 2 | Invalid config/arguments |
-| 3 | Infrastructure (Docker, runtime) |
-| 4 | Internal error |
-
-**Ghost / CI output**
-
-- `--json` — single summary object on stdout at end
-- `--stream-json` — NDJSON with `event` types: `log`, `run_result`, `unknown`
-
-**Summary keys** (`schema_version=1`): `exit_code`, `aggregate_returncode`, `runs`, `error`, `execution_mode`, `failure_type`, `sync`, timestamps, CI provenance fields.
-
-**Debug**
-
-- Container logs: `logs/<run_id>.log` (UQO layout)
-- Requires Docker daemon and compose network for full platform
-- See repo `ARCHITECTURE.md` for MinIO/Postgres/Allure Server
-
-Prefer **`testo run --ci`** for new CI integrations unless Docker-isolated runs are required.
+v1.0 shipped a second CLI contract, `uqo run --config <runs.yaml>` with `--ghost`, `--json` and `--stream-json`, backed by a Docker-based runner. It was removed in v1.1 together with the `uqo` command, and CI integrations use `testo run --cycle <name> --ci` (NDJSON events above, `plan_finished` last). Exit codes `0`–`4` mean the same thing in both.
 
 ---
 
@@ -487,7 +469,11 @@ testo run --cycle <name> --stream
 
 ## Related notes
 
-- [[Command-Reference]] — flags and subcommands
-- [[Deep-Dive---Execution-Logic]] — session lifecycle and race conditions
-- [[Technical-Debt-Tracker]] — known contract gaps and refactors
-- [[QA-Strategies]] — triggers and CI patterns
+- [Command Reference](Command-Reference) — flags and subcommands
+- [Deep Dive - Execution Logic](Deep-Dive---Execution-Logic) — session lifecycle and race conditions
+- [Technical Debt Tracker](Technical-Debt-Tracker) — known contract gaps and refactors
+- [QA Strategies](QA-Strategies) — triggers and CI patterns
+
+---
+
+_Generated from [`docs/CLI Commands/Troubleshooting and Error Codes.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/CLI%20Commands/Troubleshooting%20and%20Error%20Codes.md). Edit it there; changes made in the wiki are overwritten._

@@ -1,3 +1,4 @@
+
 # Phase 3 UI Migration Milestones (Streamlit → React + FastAPI)
 
 This document is the execution checklist for migrating the Testo UI from the Streamlit prototype (`testo_ui/streamlit_app.py`) to a decoupled React SPA (`frontend/`) backed by FastAPI (`testo_api/`), while keeping `testo_core` as the single source of truth for orchestration and preserving CI/NDJSON contracts.
@@ -85,3 +86,12 @@ Deliverables:
 Exit criteria:
 - Stable operations under concurrent users, with predictable resource usage and clean teardown.
 
+
+---
+
+> [!note] Superseded in part (2026-07-04)
+> The Phase 3 route map (`/runner`, `/history`, `/execution`) was reorganized by the Phase 5 UI redesign: cycles-first navigation, cycle discovery endpoints, and a consolidated Run panel. Old routes redirect. See [Phase 5 UI Redesign - Cycles-First Navigation](Phase-5-UI-Redesign---Cycles-First-Navigation).
+
+---
+
+_Generated from [`docs/Archive/Phase 3 UI Migration Milestones.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Phase%203%20UI%20Migration%20Milestones.md). Edit it there; changes made in the wiki are overwritten._

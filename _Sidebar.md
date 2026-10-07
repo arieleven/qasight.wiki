@@ -1,57 +1,47 @@
-### Testo Wiki
-
-**[[Home]]**
-
----
+**[Home](Home)**
 
 **Architecture**
-- [[Architecture-Overview]]
-- [[Deep-Dive---Execution-Logic]]
+- [Architecture Overview](Architecture-Overview)
+- [Deep Dive - Execution Logic](Deep-Dive---Execution-Logic)
 
 **CLI Commands**
-- [[Command-Reference]]
-- [[Troubleshooting-and-Error-Codes]]
-
-**Release Management**
-- [[README|Release Hub]]
-- [[Release-Checklist---Phase-1-Foundation]]
-- [[Release-Checklist---Phase-2-CI-Integrations]]
-- [[Release-Checklist---Phase-2-Ghost-Mode]]
-- [[Release-Checklist---Phase-2-Runner-Image]]
-- [[Release-Checklist---Phase-3-Frontend-Migration]]
-- [[Release-Checklist---Phase-3-Delta-Engine]]
-- [[Release-Checklist---Phase-3-Unified-Dashboard]]
-- [[Release-Checklist---Phase-4-AI-and-Failure-Analysis]]
-- [[Delta-Comparison-Policy]]
-
-**Roadmap & Strategy**
-- [[Product-Roadmap]]
-- [[UQO-Engineering-Hub]]
+- [Command Reference](Command-Reference)
+- [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes)
 
 **Processes & Guides**
-- [[GitHub-Actions-CI-and-AI-Code-Review]]
-- [[CI-CD-Pipeline-Setup]]
-- [[Streamlit-to-React-Migration-Guide]]
-- [[Phase-3-UI-Migration-Milestones]]
-- [[E2E-Harness-Operations-Guide]]
-- [[ReportPortal-Local-Setup-Guide]]
-
-**Specs & ADRs**
-- [[Specs-&-ADRs---README|ADRs Hub]]
-- [[Allure-3-Migration-Plan]]
-- [[Phase-3-Delta-Comparison-Engine-Plan]]
-- [[Phase-3-Unified-Dashboard-Plan]]
-- [[Phase-4-BYOK-and-Failure-Analysis]]
-- [[Repository-Pattern---Database-Agnostic-Refactor]]
-- [[uqo-core-Library-Packaging-Plan]]
-
-**Testing Workflows**
-- [[QA-Strategies]]
-- [[Technical-Debt-Tracker]]
+- [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup)
+- [E2E Harness Operations Guide](E2E-Harness-Operations-Guide)
+- [GitLab Pages Demo](GitLab-Pages-Demo)
+- [Publishing Docker Images](Publishing-Docker-Images)
+- [Publishing to Artifactory](Publishing-to-Artifactory)
+- [Publishing to PyPI](Publishing-to-PyPI)
 
 **Prompts & Snippets**
-- [[AI-Prompt-Engineering-Lab]]
-- [[Agent-Context-Guide]]
+- [Agent Context Guide](Agent-Context-Guide)
 
-**Archive**
-- [[SUPERSEDED-Phase-1-Foundation-Plan]]
+**Roadmap & Strategy**
+- [Product Roadmap](Product-Roadmap)
+
+**Specs & ADRs**
+- [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06)
+- [Command Adapter and JUnit Import - 2026-09-25](Command-Adapter-and-JUnit-Import---2026-09-25)
+- [Delta Comparison Policy](Delta-Comparison-Policy)
+- [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07)
+- [Library Packaging](Library-Packaging)
+- [Phase 3 Delta Comparison Engine Plan](Phase-3-Delta-Comparison-Engine-Plan)
+- [Phase 3 Unified Dashboard Plan](Phase-3-Unified-Dashboard-Plan)
+- [Phase 4 BYOK and Failure Analysis](Phase-4-BYOK-and-Failure-Analysis)
+- [Phase 5 UI Redesign - Cycles-First Navigation](Phase-5-UI-Redesign---Cycles-First-Navigation)
+- [Specs & ADRs](Specs-and-ADRs)
+- [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor)
+
+**Testing Workflows**
+- [QA Strategies](QA-Strategies)
+- [Technical Debt Tracker](Technical-Debt-Tracker)
+
+**Vault**
+- [CLAUDE](CLAUDE)
+- [changelog_automation_policy](changelog_automation_policy)
+- [log](log)
+
+**[Archive](Archive)**

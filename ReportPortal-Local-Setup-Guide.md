@@ -1,3 +1,4 @@
+
 # ReportPortal local setup (testo validation)
 
 Persistent ReportPortal v5.15.x on Docker for end-to-end `ReportPortalReporter` testing. A **pre-seeded API key** is inserted into PostgreSQL after migrations — no UI token generation.
@@ -5,7 +6,7 @@ Persistent ReportPortal v5.15.x on Docker for end-to-end `ReportPortalReporter` 
 ## Prerequisites
 
 - **Docker Desktop** on macOS with **4–6 GB RAM** allocated (Settings → Resources → Memory).
-- Port **8080** is free on the host (`lsof -i :8080`). This stack is separate from the UQO `docker-compose.yml` (Allure uses 5050).
+- Port **8080** is free on the host (`lsof -i :8080`). This stack is separate from the repo's `docker-compose.yml` (Postgres only).
 
 ### Official documentation
 
@@ -25,7 +26,7 @@ Persistent ReportPortal v5.15.x on Docker for end-to-end `ReportPortalReporter` 
 | Project (in `testosterone.yaml`) | `superadmin_personal` |
 | Endpoint | `http://localhost:8080` |
 
-The token is a deterministic ReportPortal 5.x API key (`testo-local-validation` + fixed salt). It is stored as a SHA3-256 hex digest of the full bearer string in `api_keys` (see [`infra/reportportal/seed-api-key.sql`](../../infra/reportportal/seed-api-key.sql)).
+The token is a deterministic ReportPortal 5.x API key (`testo-local-validation` + fixed salt). It is stored as a SHA3-256 hex digest of the full bearer string in `api_keys` (see `infra/reportportal/seed-api-key.sql`).
 
 ## Quick start
 
@@ -67,7 +68,7 @@ export REPORTPORTAL_TOKEN=testo-local-validation_ERERERERQRGBEREREREREV2jef5txhX
 testo run --cycle sample-pytests
 ```
 
-[`testosterone.yaml`](../testosterone.yaml) already sets `endpoint`, `project`, and defaults the token to the same value if the env var is unset.
+`testosterone.yaml` already sets `endpoint`, `project`, and defaults the token to the same value if the env var is unset.
 
 Success indicators:
 
@@ -111,4 +112,8 @@ Analyzer/OpenSearch is omitted; they are not needed for REST launch reporting.
 
 ---
 **Context & Links:**
-- [Reporter types (`reporters:` / `--reporter`)](Command-Reference#reporter-types-(reporters:-/---reporter)), [[Architecture-Overview]], [How results are logged and surfaced](QA-Strategies#how-results-are-logged-and-surfaced), [[Troubleshooting-and-Error-Codes]]
+- [Command Reference § Reporter types (`reporters:` / `--reporter`)](Command-Reference#reporter-types-reporters----reporter), [Architecture Overview](Architecture-Overview), [QA Strategies § How results are logged and surfaced](QA-Strategies#how-results-are-logged-and-surfaced), [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes)
+
+---
+
+_Generated from [`docs/Archive/ReportPortal Local Setup Guide.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/ReportPortal%20Local%20Setup%20Guide.md). Edit it there; changes made in the wiki are overwritten._

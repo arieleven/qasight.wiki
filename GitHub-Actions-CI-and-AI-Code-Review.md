@@ -1,6 +1,9 @@
-# GitHub Actions CI & AI Code Review
 
-This page documents the repository's own GitHub Actions workflows under `.github/workflows/` — the **CI** (automated test gates) and the **CR** (AI code review). For the *consumer-facing* CI wrappers shipped as products (the `uqo` GitHub Action / GitLab template, ghost mode, runner images), see [[CI-CD-Pipeline-Setup]].
+# GitHub Actions CI and AI Code Review
+
+> Archived 2026-10-07. This page existed only in the GitHub wiki (written 2026-06-24) and was moved here before the wiki started being generated from `docs/`. Workflow names, secrets (`UQO_E2E_*`) and the `claude-cr.yml` review job describe the repo as it was then; for current CI see [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup).
+
+This page documents the repository's own GitHub Actions workflows under `.github/workflows/` — the **CI** (automated test gates) and the **CR** (AI code review). For the *consumer-facing* CI wrappers shipped as products (the `uqo` GitHub Action / GitLab template, ghost mode, runner images), see [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup).
 
 ## Workflow overview
 
@@ -81,7 +84,7 @@ Two settings are essential for comments to actually appear:
 
 ## CI — Test gates
 
-Tier selection is marker-driven (`pytest -m`) and shared with local and GitLab runs. See [[CI-CD-Pipeline-Setup]] for the full tier command reference.
+Tier selection is marker-driven (`pytest -m`) and shared with local and GitLab runs. See [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup) for the full tier command reference.
 
 ### pr-fast (`pr-fast.yml`) — required
 Runs on **every PR** (all target branches), 12-minute timeout, Python 3.11.
@@ -123,6 +126,10 @@ Manual `workflow_dispatch` only, 45-minute timeout. Same external suite as night
 
 ---
 **Context & Links:**
-- [[CI-CD-Pipeline-Setup]] — consumer-facing CI wrappers, ghost mode, runner images
-- [[QA-Strategies]], [[E2E-Harness-Operations-Guide]], [[Command-Reference]]
-- [[Troubleshooting-and-Error-Codes]]
+- [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup) — consumer-facing CI wrappers, ghost mode, runner images
+- [QA Strategies](QA-Strategies), [E2E Harness Operations Guide](E2E-Harness-Operations-Guide), [Command Reference](Command-Reference)
+- [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes)
+
+---
+
+_Generated from [`docs/Archive/GitHub Actions CI and AI Code Review.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/GitHub%20Actions%20CI%20and%20AI%20Code%20Review.md). Edit it there; changes made in the wiki are overwritten._

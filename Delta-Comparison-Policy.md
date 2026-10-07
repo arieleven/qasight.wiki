@@ -1,3 +1,4 @@
+
 # Delta Comparison Policy
 
 This document defines deterministic semantics for Phase 3 delta analytics.
@@ -38,7 +39,23 @@ This document defines deterministic semantics for Phase 3 delta analytics.
 - `zero_baseline_for_relative`: absolute delta can be computed, relative percent cannot.
 - `incompatible_test_kind`: run pair has different `test_kind`.
 
+## Stage-level deltas (added 2026-07-23)
+
+`GET /api/v1/analytics/delta` also returns `stage_deltas`: one entry per stage name present on either run's `stage_health`, matched by `name` (no archive extraction — reuses the `stage_health` already loaded on each `CompletedRunView`). Classification uses the same `higher_is_better` rule as `health_pct` above, applied to each stage's own `health_pct`. A stage present on only one side (renamed/added/removed since the baseline ran) gets `classification: "unknown"` with the missing side's fields `null`, rather than being dropped — mirrors the metric-level `missing_*_metric` reasons in spirit, but stage deltas don't carry a `reason` field.
+
+## Per-test deltas (added 2026-07-23)
+
+`GET /api/v1/analytics/delta/cases` returns the full per-test breakdown — the API/UI equivalent of `testo diff`'s non-`--metrics-only` output. Each test case is matched across the two runs by `historyId` → `fullName` → `uuid` (first present, in that order) and classified as:
+
+- `added`: present in current, not in baseline.
+- `removed`: present in baseline, not in current.
+- `regression`: `passed` in baseline → `failed`/`broken` in current.
+- `fix`: `failed`/`broken` in baseline → `passed` in current.
+- `status_change`: any other status transition.
+- (`unchanged` cases are computed but dropped from the response — only actual changes are returned.)
+
+Unlike the run/stage-level deltas, this is **computed on demand from each run's live artifact snapshot every request, with no caching** — see [CLI-UI Parity - Pyramid, Graphs, Deep Diff - 2026-07-23](CLI-UI-Parity---Pyramid,-Graphs,-Deep-Diff---2026-07-23) for why (archives aren't large enough yet to justify the cache-invalidation work) and for why this reads from each run's snapshot directory rather than the separate `ReportArchive` table (`testo report list`/`diff`'s id space, which has no link to run-history run ids).
 
 ---
-**Context & Links:**
-- [`testo diff` / `testo summary`](Command-Reference#testo-diff-/-testo-summary), [[Architecture-Overview]], [[Release-Checklist---Phase-3-Delta-Engine]], [[Phase-3-Delta-Comparison-Engine-Plan]]
+
+_Generated from [`docs/Specs & ADRs/Delta Comparison Policy.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Specs%20%26%20ADRs/Delta%20Comparison%20Policy.md). Edit it there; changes made in the wiki are overwritten._

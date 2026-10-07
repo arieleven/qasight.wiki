@@ -1,3 +1,4 @@
+
 # Phase 4 BYOK and Failure Analysis
 
 <!-- source: notion https://www.notion.so/354d95cd0312800aafc1e117a94f6fca + https://www.notion.so/354d95cd03128001b96df447ecb59f2a -->
@@ -13,7 +14,7 @@
 - `testo_api` orchestrates AI calls and settings (`/api/v1/ai/*`, run `ai-summary` endpoints).
 - React: settings page + summary card on Run Details.
 
-Security: opt-in default, redaction pipeline, keys never returned on read. See [[Technical-Debt-Tracker]] for ongoing contract gaps.
+Security: opt-in default, redaction pipeline, keys never returned on read. See [Technical Debt Tracker](Technical-Debt-Tracker) for ongoing contract gaps.
 
 ## Context-aware failure analysis
 
@@ -21,7 +22,11 @@ On run failure, extract failing Allure cases + log tail → `failure_context_v1`
 
 ## Release gate
 
-[[Release-Checklist---Phase-4-AI-and-Failure-Analysis]]
+[Release Checklist - Phase 4 AI and Failure Analysis](Release-Checklist---Phase-4-AI-and-Failure-Analysis)
 
 ---
-**Context & Links:** [[Architecture-Overview]], [[Command-Reference]], [Phase 4: Next-Gen Capabilities](Product-Roadmap#phase-4:-next-gen-capabilities)
+**Context & Links:** [Architecture Overview](Architecture-Overview), [Command Reference](Command-Reference), [Product Roadmap § Phase 4: Next-Gen Capabilities](Product-Roadmap#how-it-got-here)
+
+---
+
+_Generated from [`docs/Specs & ADRs/Phase 4 BYOK and Failure Analysis.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Specs%20%26%20ADRs/Phase%204%20BYOK%20and%20Failure%20Analysis.md). Edit it there; changes made in the wiki are overwritten._

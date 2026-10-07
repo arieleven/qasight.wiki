@@ -1,3 +1,4 @@
+
 # AI Prompt Engineering Lab
 
 > **Rule:** Do not store historical AI outputs or chat logs here. Only store reusable prompt templates.
@@ -6,7 +7,7 @@
 
 This vault holds **reusable prompt templates** for the Testo project (`testo-core`). Each block below is a copy-paste starting point—a "Mega-Prompt" you can drop into Cursor or another AI assistant when starting a recurring task.
 
-Before adding templates, read the [[Agent-Context-Guide]] for vault navigation rules. Prompts here should respect CLI contracts in [[Command-Reference]] and execution patterns in [[QA-Strategies]].
+Before adding templates, read the [Agent Context Guide](Agent-Context-Guide) for vault navigation rules. Prompts here should respect CLI contracts in [Command Reference](Command-Reference) and execution patterns in [QA Strategies](QA-Strategies).
 
 ## How to use
 
@@ -115,11 +116,15 @@ Before adding templates, read the [[Agent-Context-Guide]] for vault navigation r
 
 ## Related
 
-- [[Agent-Context-Guide]] — master map for AI agents
-- [[Command-Reference]] — CLI contracts prompts should respect
-- [[QA-Strategies]] — how runs are triggered and logged
-- [[CI-CD-Pipeline-Setup]] — CI wrapper patterns
-- [[Technical-Debt-Tracker]] — code-level backlog (not prompt drafts)
+- [Agent Context Guide](Agent-Context-Guide) — master map for AI agents
+- [Command Reference](Command-Reference) — CLI contracts prompts should respect
+- [QA Strategies](QA-Strategies) — how runs are triggered and logged
+- [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup) — CI wrapper patterns
+- [Technical Debt Tracker](Technical-Debt-Tracker) — code-level backlog (not prompt drafts)
 
 ---
-**Context & Links:** [[UQO-Engineering-Hub]], [[Home]]
+**Context & Links:** [UQO Engineering Hub](UQO-Engineering-Hub), [Index](Home)
+
+---
+
+_Generated from [`docs/Archive/AI Prompt Engineering Lab.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/AI%20Prompt%20Engineering%20Lab.md). Edit it there; changes made in the wiki are overwritten._

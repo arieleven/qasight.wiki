@@ -1,39 +1,35 @@
+
 # Product Roadmap
 
-<!-- source: notion https://www.notion.so/354d95cd031280ac9d53c6a220d4adc3 -->
+Where Testosterone (`testo-core`, CLI `testo`) stands today and what comes next. Open engineering debt lives in [Technical Debt Tracker](Technical-Debt-Tracker); the per-phase release checklists from the original plan are in the [Archive](Archive).
 
-Phased delivery narrative for Testo (UQO). Each phase links to operational release gates and code-derived docs.
+## Where it is now
 
-Completed milestones below use `- [x]` as a delivery record. Open engineering debt lives in [[Technical-Debt-Tracker]].
+**One engine behind every surface.** `testosterone.yaml` → `CycleRunService` → `engine.run_plan()` → framework adapters → reporting and persistence. The CLI, the FastAPI backend and the CI wrappers all start runs this way; the Docker-based second execution stack and its `uqo run --config` contract were removed after 1.0.0. See [Architecture Overview](Architecture-Overview).
 
-## Phase 1: Decoupling & Distribution (Foundation)
+| Area | State |
+|------|-------|
+| Frameworks | `pytest`, `behave`, `behavex`, plus `command` for any other runner with JUnit XML import ([Command Adapter and JUnit Import](Command-Adapter-and-JUnit-Import---2026-09-25)) |
+| CLI | `testo run` (Rich, `--stream`, `--ci` NDJSON), reports, diff/summary, config, doctor/clean/watch/init; exit codes `0`–`4` ([Command Reference](Command-Reference)) |
+| Storage | SQLite by default, PostgreSQL/MySQL through the repository layer ([Repository Pattern](Repository-Pattern---Database-Agnostic-Refactor)). Docker and MinIO are not required |
+| UI | React + Vite + Tailwind frontend on the FastAPI `/api/v1` API; frontend types generated from the OpenAPI schema ([Phase 5 UI Redesign](Phase-5-UI-Redesign---Cycles-First-Navigation)). The Streamlit prototype was removed |
+| Analytics | Dashboard, run-to-run delta with per-stage and per-test changes ([Delta Comparison Policy](Delta-Comparison-Policy)), test pyramid |
+| AI | Bring-your-own-key failure summaries ([Phase 4 BYOK and Failure Analysis](Phase-4-BYOK-and-Failure-Analysis)) |
+| CI | GitHub Action and GitLab template wrapping `testo run --ci` ([CI-CD Pipeline Setup](CI-CD-Pipeline-Setup)) |
+| Demo | A Pages pipeline runs testosterone on itself and on the deliberately broken fake-api app, then publishes the React UI as a read-only snapshot ([GitLab Pages Demo](GitLab-Pages-Demo)) |
+| Distribution | 1.0.0 published to PyPI (`testo-core`), GHCR (`testo-runner`) and, when configured, JFrog Artifactory |
 
-Before adding features, the system must install without forcing new infrastructure.
+## Next
 
-- [x] **Database adapter pattern** — `Repository` interface with SQLite, PostgreSQL, and MySQL adapters so teams point Testo at an existing DB via config. See [[Repository-Pattern---Database-Agnostic-Refactor]] and [[Architecture-Overview]]. Gate: [[Release-Checklist---Phase-1-Foundation]].
-- [x] **Python package (PyPI)** — `testo_core` via `pyproject.toml`; `pip install testo-core`. See [[uqo-core-Library-Packaging-Plan]]. Gate: [[Release-Checklist---Phase-1-Foundation]].
-- [x] **Headless CLI** — `testo run` / `uqo run` with JSON/exit codes independent of UI. See [[Command-Reference]], [[Deep-Dive---Execution-Logic]]. Gate: [[Release-Checklist---Phase-1-Foundation]].
+- **Repo allow-list for the API.** `testo-api` binds `127.0.0.1` and can require `TESTO_API_TOKEN` on mutating requests; before it runs anywhere shared it also needs an allow-list of target repos.
+- **Parallel stages.** Stages run sequentially; only BehaveX parallelizes internally. Opt-in parallel stages need isolated per-stage artifact trees and aggregated exit classification.
+- **Regroup `testo_core` root modules.** `report_generator.py`, `metrics*.py`, `integrations.py`, `triggers.py`, and `db*.py` sit at the package root; move them under the existing subpackages.
+- **Smaller items** (signal-aware exit codes, reporter failure policy, `mypy testo_api` in CI): see [Technical Debt Tracker](Technical-Debt-Tracker).
 
-## Phase 2: Drop-In CI/CD
+## How it got here
 
-- [x] **Pre-packaged CI** — GitHub Action + GitLab template (`uses: …/uqo-action@v1`). See [[CI-CD-Pipeline-Setup]]. Gate: [[Release-Checklist---Phase-2-CI-Integrations]].
-- [x] **Ghost mode** — CI auto-detection, machine-readable stdout, DB/S3 sync. See [CI and streaming output](QA-Strategies#ci-and-streaming-output), [Ghost mode (CI execution policy)](CI-CD-Pipeline-Setup#ghost-mode-(ci-execution-policy)). Gate: [[Release-Checklist---Phase-2-Ghost-Mode]].
-- [x] **Runner image** — Pre-built `uqo-runner` Docker image. Gate: [[Release-Checklist---Phase-2-Runner-Image]].
-
-## Phase 3: Enterprise UI & Analytics
-
-- [x] **React frontend** — FastAPI backend + React UI; Streamlit rollback. See [[Streamlit-to-React-Migration-Guide]], [[Architecture-Overview]]. Gate: [[Release-Checklist---Phase-3-Frontend-Migration]].
-- [x] **Delta comparison engine** — Compare two `run_id`s with deterministic classifications. See [[Delta-Comparison-Policy]], [`testo diff` / `testo summary`](Command-Reference#testo-diff-/-testo-summary), [[Phase-3-Delta-Comparison-Engine-Plan]]. Gate: [[Release-Checklist---Phase-3-Delta-Engine]].
-- [x] **Unified dashboard** — Single health overview with drill-down to Allure and other reports. See [[Phase-3-Unified-Dashboard-Plan]]. Gate: [[Release-Checklist---Phase-3-Unified-Dashboard]].
-
-## Phase 4: Next-Gen Capabilities
-
-- [x] **BYOK AI** — User-supplied model keys; summarization in engine. See [[Phase-4-BYOK-and-Failure-Analysis]]. Gate: [[Release-Checklist---Phase-4-AI-and-Failure-Analysis]].
-- [x] **Context-aware failure analysis** — Logs/traces → short human summary on Run Details. See [Context-aware failure analysis](Phase-4-BYOK-and-Failure-Analysis#context-aware-failure-analysis). Gate: [[Release-Checklist---Phase-4-AI-and-Failure-Analysis]].
-
-## Historical context
-
-Pre-phase week-by-week infrastructure plan: [[Historical---General-Task-Forward-2.0]].
+The project started as "UQO", a Docker-and-Streamlit platform, and was delivered in four phases: packaging and a database-agnostic repository layer; drop-in CI wrappers; the React UI, delta engine and unified dashboard; then BYOK AI failure analysis. Each phase had a release checklist; those checklists and the dated plans and audits behind them are kept in the [Archive](Archive).
 
 ---
-**Context & Links:** [[Home]], [[UQO-Engineering-Hub]], [[README]], [[Specs-&-ADRs---README]]
+
+_Generated from [`docs/Roadmap & Strategy/Product Roadmap.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Roadmap%20%26%20Strategy/Product%20Roadmap.md). Edit it there; changes made in the wiki are overwritten._
