@@ -23,7 +23,6 @@ Where Testosterone (`testo-core`, CLI `testo`) stands today and what comes next.
 
 - **Repo allow-list for the API.** `testo-api` binds `127.0.0.1` and can require `TESTO_API_TOKEN` on mutating requests; before it runs anywhere shared it also needs an allow-list of target repos.
 - **Parallel stages.** Stages run sequentially; only BehaveX parallelizes internally. Opt-in parallel stages need isolated per-stage artifact trees and aggregated exit classification.
-- **Regroup `testo_core` root modules.** `report_generator.py`, `metrics*.py`, `integrations.py`, `triggers.py`, and `db*.py` sit at the package root; move them under the existing subpackages.
 - **Smaller items** (signal-aware exit codes, reporter failure policy): see [Technical Debt Tracker](Technical-Debt-Tracker).
 
 ## How it got here

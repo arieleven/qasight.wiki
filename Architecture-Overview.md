@@ -90,7 +90,7 @@ Adapters build `argv`, set Allure output under `allure-results/<framework>/`, an
 
 Post-run reporters are invoked from `CycleRunService` (`services/cycle_run.py`) after `run_plan()`, for both `testo run` and API cycle executions, when `reporters:` is set in YAML or `--reporter` is passed.
 
-### `testo_core/triggers.py`
+### `testo_core/config/triggers.py`
 
 Optional per-cycle **selective execution**: Git diff or filesystem snapshot against glob patterns. Skipped cycles exit `0` without running stages (unless `--force`). Documented in [QA Strategies § Selective triggers](QA-Strategies#2-selective-triggers).
 
@@ -179,7 +179,7 @@ Two persistence layers exist, each at a different abstraction level:
 
 A `composite_backend()` factory fans out to both; individual backend failures never fail the run. Controlled by `--no-persist`.
 
-**Service-level** (`testo_core/repository/`): Dialect-agnostic adapters selected by `DATABASE_URL` / `database.url` (SQLite default, PostgreSQL/MySQL for teams with existing infra). Used by `DbBackend`, the history read side (`testo_core/history/`), and the report archive system. Nothing outside `repository/` opens a database session. Rationale: [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor). Factory: `testo_core/db.py` → `get_repository()`.
+**Service-level** (`testo_core/repository/`): Dialect-agnostic adapters selected by `DATABASE_URL` / `database.url` (SQLite default, PostgreSQL/MySQL for teams with existing infra). Used by `DbBackend`, the history read side (`testo_core/history/`), and the report archive system. Nothing outside `repository/` opens a database session. Rationale: [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor). Factory: `testo_core/repository/db.py` → `get_repository()`.
 
 **Two separate, unlinked id spaces** — easy to conflate, worth calling out explicitly (found while building per-test diff for the API, see [CLI-UI Parity - Pyramid, Graphs, Deep Diff - 2026-07-23](CLI-UI-Parity---Pyramid,-Graphs,-Deep-Diff---2026-07-23)):
 
