@@ -13,7 +13,8 @@ Design decisions that still describe the code. The code is the source of truth; 
 | BYOK AI failure summaries | [Phase 4 BYOK and Failure Analysis](Phase-4-BYOK-and-Failure-Analysis) |
 | Cycles-first UI | [Phase 5 UI Redesign - Cycles-First Navigation](Phase-5-UI-Redesign---Cycles-First-Navigation) |
 | One engine, generated API types, blocking type checks | [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06) |
-| Interview-readiness batch (pull requests 67 to 85) | [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07) |
+| Interview-readiness batch (pull requests 67 to 91, v1.1.0) | [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07) |
+| Docs vault as second brain, wiki generated from `docs/` | [Docs Vault and Wiki Sync - 2026-10-07](Docs-Vault-and-Wiki-Sync---2026-10-07) |
 | Changelog enforcement | [changelog_automation_policy.md](changelog_automation_policy) |
 
 Older plans and incident write-ups (Allure 3 migration plan, reporters port, report-links fix, CLI–UI parity, the `doctor`/`clean`/`watch`/`init` restore) are in the [Archive](Archive).

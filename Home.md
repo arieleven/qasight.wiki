@@ -8,7 +8,8 @@ The notes are plain markdown and also open as an Obsidian vault. Dated plans, au
 
 ## Architecture
 
-- [Architecture Overview](Architecture-Overview): modules, engine, adapters, artifact layout, persistence
+- [System Diagram](System-Diagram): the architecture picture, what each part does, and where every other diagram lives
+- [Architecture Overview](Architecture-Overview): component flowchart, modules, engine, adapters, artifact layout, persistence
 - [Deep Dive - Execution Logic](Deep-Dive---Execution-Logic): session init, the subprocess loop, teardown
 
 ## Using the CLI

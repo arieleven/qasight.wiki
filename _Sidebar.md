@@ -3,6 +3,7 @@
 **Architecture**
 - [Architecture Overview](Architecture-Overview)
 - [Deep Dive - Execution Logic](Deep-Dive---Execution-Logic)
+- [System Diagram](System-Diagram)
 
 **CLI Commands**
 - [Command Reference](Command-Reference)
@@ -26,6 +27,7 @@
 - [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06)
 - [Command Adapter and JUnit Import - 2026-09-25](Command-Adapter-and-JUnit-Import---2026-09-25)
 - [Delta Comparison Policy](Delta-Comparison-Policy)
+- [Docs Vault and Wiki Sync - 2026-10-07](Docs-Vault-and-Wiki-Sync---2026-10-07)
 - [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07)
 - [Library Packaging](Library-Packaging)
 - [Phase 3 Delta Comparison Engine Plan](Phase-3-Delta-Comparison-Engine-Plan)

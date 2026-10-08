@@ -3,8 +3,6 @@
 
 [Index](Home) · [Publishing Docker Images](Publishing-Docker-Images) · [Publishing to Artifactory](Publishing-to-Artifactory)
 
-> **Last updated:** 2026-06-25
-
 ## Overview
 
 `testo-core` is published to PyPI via GitHub Actions using trusted publishing (OIDC). No API tokens are stored in repository secrets.
@@ -16,7 +14,7 @@
 3. **Trusted publisher**: Configure OIDC trusted publishing on both PyPI and Test PyPI:
    - PyPI → "Your projects" → `testo-core` → "Publishing" → "Add a new publisher"
    - Owner: `taltal-beep`
-   - Repository: `unified-quality-orchestration-reporting-dashboard`
+   - Repository: `testosterone` (the repository was renamed from `unified-quality-orchestration-reporting-dashboard`; a publisher registered under the old name must be updated)
    - Workflow: `publish.yml`
    - Environment: `pypi` (for PyPI) / `test-pypi` (for Test PyPI)
 4. **GitHub environments**: Create `pypi` and `test-pypi` environments in the repository settings. Optionally add required reviewers to the `pypi` environment for release approval.
@@ -28,6 +26,10 @@
    - **Test PyPI job**: builds, checks metadata with `twine check`, publishes to Test PyPI, verifies `pip install` from Test PyPI.
    - **PyPI job** (depends on Test PyPI success): builds, checks, publishes to PyPI, verifies `pip install`.
 3. Both jobs use `pypa/gh-action-pypi-publish` with OIDC authentication (no API token needed).
+
+## Current state
+
+As of 2026-10-08 nothing has been published: the repository has no git tags or GitHub Releases, and `testo-core` is not on PyPI. Version 1.1.0 is cut in `pyproject.toml` and `CHANGELOG.md` ([#91](https://github.com/taltal-beep/testosterone/pull/91)). Creating the `v1.1.0` Release is the step that publishes it, together with the moving `v1` tag the GitHub Action docs refer to ([CI-CD Pipeline Setup § Versioning policy](CI-CD-Pipeline-Setup#versioning-policy)).
 
 ## Version management
 

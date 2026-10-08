@@ -19,6 +19,10 @@ Added the [vault schema](CLAUDE), frontmatter on every note, `scripts/docs_vault
 
 Added [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06) and [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07). Moved the wiki-only page [GitHub Actions CI and AI Code Review](GitHub-Actions-CI-and-AI-Code-Review) into `Archive/` so the first wiki sync doesn't lose it.
 
+## 2026-10-08: diagrams and gap fill
+
+Added [System Diagram](System-Diagram): the architecture image was only embedded in the root README, so it never showed in Obsidian or the wiki. Architecture Overview's text sketch became a Mermaid flowchart. Added [Docs Vault and Wiki Sync - 2026-10-07](Docs-Vault-and-Wiki-Sync---2026-10-07), the second wave of the interview fixes, and this repo's workflows in CI-CD Pipeline Setup. Fixed two stale claims: 1.0.0 was never published to PyPI, and the PyPI trusted publisher named the old repository.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

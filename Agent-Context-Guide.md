@@ -5,12 +5,13 @@ Map for AI coding agents working on Testosterone (`testo-core`, CLI `testo`): wh
 
 ## Where to look
 
-* **Architecture & flow:** before changing execution logic, runtime state or core modules, read [Architecture Overview](Architecture-Overview) and [Deep Dive - Execution Logic](Deep-Dive---Execution-Logic). Don't guess the lifecycle phases.
+* **Architecture & flow:** [System Diagram](System-Diagram) is the one-picture view. Before changing execution logic, runtime state or core modules, read [Architecture Overview](Architecture-Overview) and [Deep Dive - Execution Logic](Deep-Dive---Execution-Logic). Don't guess the lifecycle phases.
 * **CLI changes:** before adding or changing a command, flag or exit code, read [Command Reference](Command-Reference) and [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes). `tests/contract/testo_core/test_cli_docs_drift.py` fails if the reference documents a command that doesn't exist.
 * **CI and releases:** [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup), [QA Strategies § CI and streaming output](QA-Strategies#ci-and-streaming-output), and the publishing guides ([PyPI](Publishing-to-PyPI), [Docker images](Publishing-Docker-Images), [Artifactory](Publishing-to-Artifactory)).
 * **Pages demo:** [GitLab Pages Demo](GitLab-Pages-Demo) (covers GitHub Pages too).
 * **Reporting:** [QA Strategies § How results are logged and surfaced](QA-Strategies#how-results-are-logged-and-surfaced) and the reporter section of [Command Reference](Command-Reference).
 * **E2E harness:** [E2E Harness Operations Guide](E2E-Harness-Operations-Guide).
+* **Docs vault and wiki:** [vault schema](CLAUDE) and [Docs Vault and Wiki Sync](Docs-Vault-and-Wiki-Sync---2026-10-07). Images go under `docs/assets/` and must be embedded from a note to reach Obsidian and the wiki.
 * **UI:** the React frontend in `frontend/` is the only UI; its API types are generated from FastAPI's OpenAPI schema.
 * **Delta semantics:** [Delta Comparison Policy](Delta-Comparison-Policy).
 * **Design decisions:** [Specs & ADRs](Specs-and-ADRs).
