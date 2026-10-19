@@ -1,7 +1,7 @@
 
 # Agent Context Guide
 
-Map for AI coding agents working on Testosterone (`testo-core`, CLI `testo`): which note to read before touching what, so you don't have to scan the whole codebase.
+Map for AI coding agents working on Testosterone (`testo-core`, CLI `testo`): which note to read before touching what, so you don't have to scan the whole codebase. Adopting Testosterone in another project instead? Use the [Setup Prompts](Setup-Prompts).
 
 ## Where to look
 

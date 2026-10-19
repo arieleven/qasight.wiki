@@ -19,6 +19,7 @@
 
 **Prompts & Snippets**
 - [Agent Context Guide](Agent-Context-Guide)
+- [Setup Prompts](Setup-Prompts)
 
 **Roadmap & Strategy**
 - [Product Roadmap](Product-Roadmap)

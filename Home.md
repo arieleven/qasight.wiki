@@ -14,6 +14,7 @@ The notes are plain markdown and also open as an Obsidian vault. Dated plans, au
 
 ## Using the CLI
 
+- [Setup Prompts](Setup-Prompts): copy-paste prompts for an AI assistant to install Testosterone in your project, write `testosterone.yaml`, add CI and open the UI
 - [Command Reference](Command-Reference): every `testo` command, flag and exit code, and the `testosterone.yaml` schema
 - [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes): exit codes, NDJSON errors, debugging playbook
 
