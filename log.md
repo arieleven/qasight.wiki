@@ -47,6 +47,10 @@ Added [Plugin API - 2026-10-19](Plugin-API---2026-10-19) and a Plugins section i
 
 Added [Playwright Adapter - 2026-10-19](Playwright-Adapter---2026-10-19).
 
+## 2026-10-19: UI restyle
+
+Added [UI Restyle - 2026-10-19](UI-Restyle---2026-10-19) to Specs & ADRs and pointed the Phase 5 note at it for the sidebar and the navy tokens.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
