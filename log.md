@@ -43,6 +43,10 @@ Added [GitHub Action PR Comment - 2026-10-19](GitHub-Action-PR-Comment---2026-10
 
 Added [Plugin API - 2026-10-19](Plugin-API---2026-10-19) and a Plugins section in [Command Reference](Command-Reference#plugins).
 
+## 2026-10-19: Playwright adapter
+
+Added [Playwright Adapter - 2026-10-19](Playwright-Adapter---2026-10-19).
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
