@@ -8,7 +8,7 @@ After the first PyPI release (1.1.1) and the [docs site](Docs-Site---2026-10-19)
 | Feature | State |
 |---------|-------|
 | Flaky test detection | This note, below |
-| PR comment from the GitHub Action | Planned |
+| PR comment from the GitHub Action | [GitHub Action PR Comment - 2026-10-19](GitHub-Action-PR-Comment---2026-10-19) |
 | Plugin API for framework adapters and reporters | Planned |
 | More framework adapters | Planned |
 | GitLab mirror and CI template | Needs the owner's GitLab account ([GitLab Pages Demo](GitLab-Pages-Demo#what-you-have-to-do-on-gitlab)) |

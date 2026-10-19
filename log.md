@@ -35,6 +35,10 @@ Added [Getting Started](Getting-Started), linked from Index, and [Docs Site - 20
 
 Added [Open Source Features - 2026-10-19](Open-Source-Features---2026-10-19), the decision record for the Tier 3 feature pull requests (flaky test detection first).
 
+## 2026-10-19: GitHub Action PR comment note
+
+Added [GitHub Action PR Comment - 2026-10-19](GitHub-Action-PR-Comment---2026-10-19), linked from the Specs & ADRs README.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
