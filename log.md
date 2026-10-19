@@ -27,6 +27,10 @@ Added [System Diagram](System-Diagram): the architecture image was only embedded
 
 Added [Setup Prompts](Setup-Prompts), copy-paste prompts for adopting Testosterone in another project, linked from Index. Fixed a stale claim in Command Reference: `doctor`, `clean`, `watch` and `init` are registered commands, not roadmap items.
 
+## 2026-10-19: getting started and docs site
+
+Added [Getting Started](Getting-Started), linked from Index, and [Docs Site - 2026-10-19](Docs-Site---2026-10-19). The vault is now also built as a MkDocs site under `/docs/` of the Pages demo; the notes themselves did not change shape.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

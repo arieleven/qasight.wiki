@@ -11,7 +11,8 @@ Map for AI coding agents working on Testosterone (`testo-core`, CLI `testo`): wh
 * **Pages demo:** [GitLab Pages Demo](GitLab-Pages-Demo) (covers GitHub Pages too).
 * **Reporting:** [QA Strategies § How results are logged and surfaced](QA-Strategies#how-results-are-logged-and-surfaced) and the reporter section of [Command Reference](Command-Reference).
 * **E2E harness:** [E2E Harness Operations Guide](E2E-Harness-Operations-Guide).
-* **Docs vault and wiki:** [vault schema](CLAUDE) and [Docs Vault and Wiki Sync](Docs-Vault-and-Wiki-Sync---2026-10-07). Images go under `docs/assets/` and must be embedded from a note to reach Obsidian and the wiki.
+* **Docs vault, wiki and site:** [vault schema](CLAUDE), [Docs Vault and Wiki Sync](Docs-Vault-and-Wiki-Sync---2026-10-07) and [Docs Site](Docs-Site---2026-10-19). Images go under `docs/assets/` and must be embedded from a note to reach Obsidian and the wiki. A new note gets a `nav` entry in `mkdocs.yml` to show in the site's menu.
+* **Getting started:** [Getting Started](Getting-Started) is tested by `examples/getting-started/` in CI. A change to the commands or config it shows updates both.
 * **UI:** the React frontend in `frontend/` is the only UI; its API types are generated from FastAPI's OpenAPI schema.
 * **Delta semantics:** [Delta Comparison Policy](Delta-Comparison-Policy).
 * **Design decisions:** [Specs & ADRs](Specs-and-ADRs).

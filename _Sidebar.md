@@ -28,6 +28,7 @@
 - [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06)
 - [Command Adapter and JUnit Import - 2026-09-25](Command-Adapter-and-JUnit-Import---2026-09-25)
 - [Delta Comparison Policy](Delta-Comparison-Policy)
+- [Docs Site - 2026-10-19](Docs-Site---2026-10-19)
 - [Docs Vault and Wiki Sync - 2026-10-07](Docs-Vault-and-Wiki-Sync---2026-10-07)
 - [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07)
 - [Library Packaging](Library-Packaging)
@@ -44,6 +45,7 @@
 
 **Vault**
 - [CLAUDE](CLAUDE)
+- [Getting Started](Getting-Started)
 - [changelog_automation_policy](changelog_automation_policy)
 - [log](log)
 
