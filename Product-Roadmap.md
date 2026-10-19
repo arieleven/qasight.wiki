@@ -13,7 +13,7 @@ Where Testosterone (`testo-core`, CLI `testo`) stands today and what comes next.
 | CLI | `testo run` (Rich, `--stream`, `--ci` NDJSON), reports, diff/summary, config, doctor/clean/watch/init; exit codes `0`–`4` ([Command Reference](Command-Reference)) |
 | Storage | SQLite by default, PostgreSQL/MySQL through the repository layer ([Repository Pattern](Repository-Pattern---Database-Agnostic-Refactor)). Docker and MinIO are not required |
 | UI | React + Vite + Tailwind frontend on the FastAPI `/api/v1` API; frontend types generated from the OpenAPI schema ([Phase 5 UI Redesign](Phase-5-UI-Redesign---Cycles-First-Navigation)). The Streamlit prototype was removed |
-| Analytics | Dashboard, run-to-run delta with per-stage and per-test changes ([Delta Comparison Policy](Delta-Comparison-Policy)), test pyramid |
+| Analytics | Dashboard, run-to-run delta with per-stage and per-test changes ([Delta Comparison Policy](Delta-Comparison-Policy)), test pyramid, flaky test detection ([Open Source Features](Open-Source-Features---2026-10-19)) |
 | AI | Bring-your-own-key failure summaries ([Phase 4 BYOK and Failure Analysis](Phase-4-BYOK-and-Failure-Analysis)) |
 | CI | GitHub Action and GitLab template wrapping `testo run --ci` ([CI-CD Pipeline Setup](CI-CD-Pipeline-Setup)) |
 | Demo | A Pages pipeline runs testosterone on itself and on the deliberately broken fake-api app, then publishes the React UI as a read-only snapshot ([GitLab Pages Demo](GitLab-Pages-Demo)) |

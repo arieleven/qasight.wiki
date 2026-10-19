@@ -15,6 +15,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | One engine, generated API types, blocking type checks | [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06) |
 | Interview-readiness batch (pull requests 67 to 91, v1.1.0) | [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07) |
 | Docs vault as second brain, wiki generated from `docs/` | [Docs Vault and Wiki Sync - 2026-10-07](Docs-Vault-and-Wiki-Sync---2026-10-07) |
+| Post-publish features: flaky tests, PR comments, plugins, adapters | [Open Source Features - 2026-10-19](Open-Source-Features---2026-10-19) |
 | Getting Started guide and the MkDocs docs site | [Docs Site - 2026-10-19](Docs-Site---2026-10-19) |
 | Changelog enforcement | [changelog_automation_policy.md](changelog_automation_policy) |
 
