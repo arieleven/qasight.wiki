@@ -111,7 +111,7 @@ Add stages to the same cycle; they run in order.
         junit_xml: ["reports/junit/*.xml"]
 ```
 
-Every key (timeouts, workers, triggers on changed paths, reporters such as Allure) is in [Command Reference](Command-Reference).
+Every key (timeouts, workers, triggers on changed paths, reporters such as Allure) is in [Command Reference](Command-Reference). A runner or reporter that isn't built in can come from a [plugin](Command-Reference#plugins) package.
 
 ## Next
 
