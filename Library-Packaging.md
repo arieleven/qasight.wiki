@@ -17,6 +17,8 @@ Ship the orchestrator as an installable library (`testo-core` on PyPI, import `t
 
 Run history is always saved (SQLite by default), so `sqlmodel` is a core dependency; the `[db]` extra only adds the Postgres driver and `tomli-w`. The `package` CI job installs the built wheel with no extras and runs a cycle to keep it that way.
 
+An installed package writes nothing next to its own code: run data goes to `<cwd>/.testo/` or `$TESTO_HOME`, and a source checkout keeps using the repository root ([Architecture Overview § Artifact layout](Architecture-Overview#artifact-layout)). Up to 1.1.1 it was always relative to the package directory, so a `pip install` wrote `static/` into `site-packages`.
+
 FastAPI (`testo_api`) and the React frontend are **optional consumers**: `testo run` must not need them. See [Architecture Overview § Adjacent packages (same repo)](Architecture-Overview#adjacent-packages-same-repo).
 
 Publishing: [Publishing to PyPI](Publishing-to-PyPI). Commands: [Command Reference](Command-Reference).
