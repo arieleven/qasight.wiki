@@ -26,6 +26,7 @@
 
 **Specs & ADRs**
 - [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06)
+- [BehaveX Reports - 2026-10-21](BehaveX-Reports---2026-10-21)
 - [Command Adapter and JUnit Import - 2026-09-25](Command-Adapter-and-JUnit-Import---2026-09-25)
 - [Delta Comparison Policy](Delta-Comparison-Policy)
 - [Docs Site - 2026-10-19](Docs-Site---2026-10-19)

@@ -51,6 +51,10 @@ Added [Playwright Adapter - 2026-10-19](Playwright-Adapter---2026-10-19).
 
 Added [UI Restyle - 2026-10-19](UI-Restyle---2026-10-19) to Specs & ADRs and pointed the Phase 5 note at it for the sidebar and the navy tokens.
 
+## 2026-10-21: BehaveX reports
+
+Added [BehaveX Reports - 2026-10-21](BehaveX-Reports---2026-10-21) to Specs & ADRs.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
