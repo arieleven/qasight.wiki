@@ -58,6 +58,7 @@ Added [BehaveX Reports - 2026-10-21](BehaveX-Reports---2026-10-21) to Specs & AD
 ## 2026-10-22: flaky test quarantine
 
 Added [Flaky Test Quarantine - 2026-10-22](Flaky-Test-Quarantine---2026-10-22) to Specs & ADRs.
+
 ## 2026-10-22: Ingest and team server
 
 Added [Team Server](Team-Server) to Processes & Guides and [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22) to Specs & ADRs, both linked from Index or their hub.
@@ -65,6 +66,10 @@ Added [Team Server](Team-Server) to Processes & Guides and [Ingest and Team Serv
 ## 2026-10-22: Playwright JSON import
 
 Added [Playwright JSON Import - 2026-10-22](Playwright-JSON-Import---2026-10-22) to Specs & ADRs.
+
+## 2026-10-22: config JSON Schema
+
+Added [Config JSON Schema - 2026-10-22](Config-JSON-Schema---2026-10-22) and an editor autocomplete section in [Command Reference](Command-Reference#editor-autocomplete).
 
 ---
 

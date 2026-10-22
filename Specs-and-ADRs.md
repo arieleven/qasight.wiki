@@ -25,6 +25,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | Playwright JSON reports: retries, flaky tests, traces | [Playwright JSON Import - 2026-10-22](Playwright-JSON-Import---2026-10-22) |
 | Slack and Teams alerts, failure annotations on the diff, flaky test issues | [Alerts Where Developers Look - 2026-10-22](Alerts-Where-Developers-Look---2026-10-22) |
 | BehaveX HTML report plus Allure results | [BehaveX Reports - 2026-10-21](BehaveX-Reports---2026-10-21) |
+| JSON Schema for `testosterone.yaml` (editor autocomplete) | [Config JSON Schema - 2026-10-22](Config-JSON-Schema---2026-10-22) |
 | Record results from any CI (`testo ingest`) and a shared team server | [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22) |
 | Changelog enforcement | [changelog_automation_policy.md](changelog_automation_policy) |
 
