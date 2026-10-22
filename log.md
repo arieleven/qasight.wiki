@@ -59,6 +59,10 @@ Added [BehaveX Reports - 2026-10-21](BehaveX-Reports---2026-10-21) to Specs & AD
 
 Added [Team Server](Team-Server) to Processes & Guides and [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22) to Specs & ADRs, both linked from Index or their hub.
 
+## 2026-10-22: Playwright JSON import
+
+Added [Playwright JSON Import - 2026-10-22](Playwright-JSON-Import---2026-10-22) to Specs & ADRs.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

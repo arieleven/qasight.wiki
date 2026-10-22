@@ -1,6 +1,8 @@
 
 # Playwright Adapter - 2026-10-19
 
+> Since [Playwright JSON Import - 2026-10-22](Playwright-JSON-Import---2026-10-22) the adapter uses the `json` reporter instead of `junit` (`--reporter=list,json,html`, `test-results/testo-results.json`), and the JUnit file is only the fallback for a stage with its own `--reporter`. The rest of this note still holds.
+
 ## Context
 
 Playwright already ran as a `command` stage, but only if the user knew to add `--reporter=junit`, point `PLAYWRIGHT_JUNIT_OUTPUT_FILE` (or the config) at a file and repeat that path in `junit_xml`. Its HTML report was lost between runs, and `workers` did nothing. Playwright is the most common browser test runner people ask about, so it gets its own equipment.

@@ -3,7 +3,7 @@
 
 [Index](Home) · [Command Reference § testo ingest](Command-Reference#testo-ingest) · [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22)
 
-One Testosterone server that every CI job uploads its test results to, so the whole team sees one history: the dashboard, run details, Compare, trends and flaky tests across every branch and pipeline. CI keeps running its tests the way it does today; one extra step uploads the JUnit XML.
+One Testosterone server that every CI job uploads its test results to, so the whole team sees one history: the dashboard, run details, Compare, trends and flaky tests across every branch and pipeline. CI keeps running its tests the way it does today; one extra step uploads the JUnit XML (or Playwright's JSON report, which keeps retries and flaky tests).
 
 ## Start it
 

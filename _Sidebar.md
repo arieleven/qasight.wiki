@@ -43,6 +43,7 @@
 - [Phase 4 BYOK and Failure Analysis](Phase-4-BYOK-and-Failure-Analysis)
 - [Phase 5 UI Redesign - Cycles-First Navigation](Phase-5-UI-Redesign---Cycles-First-Navigation)
 - [Playwright Adapter - 2026-10-19](Playwright-Adapter---2026-10-19)
+- [Playwright JSON Import - 2026-10-22](Playwright-JSON-Import---2026-10-22)
 - [Plugin API - 2026-10-19](Plugin-API---2026-10-19)
 - [Specs & ADRs](Specs-and-ADRs)
 - [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor)
