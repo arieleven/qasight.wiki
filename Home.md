@@ -23,6 +23,7 @@ The notes are plain markdown. They open as an Obsidian vault, and are published 
 
 - [QA Strategies](QA-Strategies): how runs are defined, triggered, logged, and how the orchestrator tests itself
 - [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup): GitHub Action, GitLab template, runner image, test tiers
+- [Team Server](Team-Server): one shared history for every CI job, with `testo ingest --server`, the UI and Postgres in Docker
 - [E2E Harness Operations Guide](E2E-Harness-Operations-Guide): the external E2E harness
 - [GitLab Pages Demo](GitLab-Pages-Demo): the GitHub and GitLab Pages demo pipeline
 

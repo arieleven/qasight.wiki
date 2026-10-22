@@ -113,6 +113,17 @@ Add stages to the same cycle; they run in order.
 
 Every key (timeouts, workers, triggers on changed paths, reporters such as Allure) is in [Command Reference](Command-Reference). A runner or reporter that isn't built in can come from a [plugin](Command-Reference#plugins) package.
 
+## Already have CI? Record its results instead
+
+If your tests already run somewhere and write JUnit XML (Jest, Vitest, `go test`, JUnit5, pytest's `--junitxml`, ...), skip the YAML and add one step after them:
+
+```bash
+pip install testo-core
+testo ingest 'reports/**/*.xml' --cycle web-unit
+```
+
+The run gets the same history, `testo summary`, `testo flaky` and Compare as a `testo run`. For one history across every CI job and teammate, run the [Team Server](Team-Server) and add `--server https://your-server --token "$TESTO_API_TOKEN"`. Details: [Command Reference § testo ingest](Command-Reference#testo-ingest).
+
 ## Next
 
 - **Web UI**: Dashboard, Runs, Compare and AI failure summaries. It runs from a checkout of the repository; see the README's [UI section](https://github.com/taltal-beep/testosterone#ui), or look at the [live demo](https://taltal-beep.github.io/testosterone/).

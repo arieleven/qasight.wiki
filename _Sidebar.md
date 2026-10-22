@@ -16,6 +16,7 @@
 - [Publishing Docker Images](Publishing-Docker-Images)
 - [Publishing to Artifactory](Publishing-to-Artifactory)
 - [Publishing to PyPI](Publishing-to-PyPI)
+- [Team Server](Team-Server)
 
 **Prompts & Snippets**
 - [Agent Context Guide](Agent-Context-Guide)
@@ -32,6 +33,7 @@
 - [Docs Site - 2026-10-19](Docs-Site---2026-10-19)
 - [Docs Vault and Wiki Sync - 2026-10-07](Docs-Vault-and-Wiki-Sync---2026-10-07)
 - [GitHub Action PR Comment - 2026-10-19](GitHub-Action-PR-Comment---2026-10-19)
+- [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22)
 - [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07)
 - [Library Packaging](Library-Packaging)
 - [Open Source Features - 2026-10-19](Open-Source-Features---2026-10-19)
