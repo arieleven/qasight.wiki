@@ -33,6 +33,7 @@
 - [Delta Comparison Policy](Delta-Comparison-Policy)
 - [Docs Site - 2026-10-19](Docs-Site---2026-10-19)
 - [Docs Vault and Wiki Sync - 2026-10-07](Docs-Vault-and-Wiki-Sync---2026-10-07)
+- [Flaky Test Quarantine - 2026-10-22](Flaky-Test-Quarantine---2026-10-22)
 - [GitHub Action PR Comment - 2026-10-19](GitHub-Action-PR-Comment---2026-10-19)
 - [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22)
 - [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07)

@@ -55,6 +55,9 @@ Added [UI Restyle - 2026-10-19](UI-Restyle---2026-10-19) to Specs & ADRs and poi
 
 Added [BehaveX Reports - 2026-10-21](BehaveX-Reports---2026-10-21) to Specs & ADRs.
 
+## 2026-10-22: flaky test quarantine
+
+Added [Flaky Test Quarantine - 2026-10-22](Flaky-Test-Quarantine---2026-10-22) to Specs & ADRs.
 ## 2026-10-22: Ingest and team server
 
 Added [Team Server](Team-Server) to Processes & Guides and [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22) to Specs & ADRs, both linked from Index or their hub.
