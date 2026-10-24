@@ -71,6 +71,10 @@ Added [Playwright JSON Import - 2026-10-22](Playwright-JSON-Import---2026-10-22)
 
 Added [Config JSON Schema - 2026-10-22](Config-JSON-Schema---2026-10-22) and an editor autocomplete section in [Command Reference](Command-Reference#editor-autocomplete).
 
+## 2026-10-24: project review
+
+Added [Project Review](project-review), a whole-repo scorecard and verdict, linked from [Index](Home).
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
