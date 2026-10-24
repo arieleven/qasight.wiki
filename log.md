@@ -75,6 +75,10 @@ Added [Config JSON Schema - 2026-10-22](Config-JSON-Schema---2026-10-22) and an 
 
 Added [Project Review](project-review), a whole-repo scorecard and verdict, linked from [Index](Home).
 
+## 2026-10-24: switchable team features
+
+Added [Switchable Team Features - 2026-10-24](Switchable-Team-Features---2026-10-24) to Specs & ADRs (the `TESTO_RUN_QUEUE` and `TESTO_AUTH` switches).
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
