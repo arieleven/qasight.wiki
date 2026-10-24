@@ -79,6 +79,10 @@ Added [Project Review](project-review), a whole-repo scorecard and verdict, link
 
 Added [Switchable Team Features - 2026-10-24](Switchable-Team-Features---2026-10-24) to Specs & ADRs (the `TESTO_RUN_QUEUE` and `TESTO_AUTH` switches).
 
+## 2026-10-24: throwaway stage containers
+
+Added [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24) to Specs & ADRs (the `TESTO_RUNNER` switch and the runner service).
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

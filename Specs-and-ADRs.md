@@ -29,6 +29,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | Record results from any CI (`testo ingest`) and a shared team server | [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22) |
 | Capped concurrent API runs and opt-in parallel stages | [Scale Runs and Stages - 2026-10-24](Scale-Runs-and-Stages---2026-10-24) |
 | Optional persistent run queue and per-user accounts, off by default | [Switchable Team Features - 2026-10-24](Switchable-Team-Features---2026-10-24) |
+| Running each server-started stage in a throwaway container, off by default | [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24) |
 | Changelog enforcement | [changelog_automation_policy.md](changelog_automation_policy) |
 
 Older plans and incident write-ups (Allure 3 migration plan, reporters port, report-links fix, CLI–UI parity, the `doctor`/`clean`/`watch`/`init` restore) are in the [Archive](Archive).

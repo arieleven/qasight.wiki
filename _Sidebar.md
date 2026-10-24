@@ -51,6 +51,7 @@
 - [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor)
 - [Scale Runs and Stages - 2026-10-24](Scale-Runs-and-Stages---2026-10-24)
 - [Switchable Team Features - 2026-10-24](Switchable-Team-Features---2026-10-24)
+- [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24)
 - [UI Restyle - 2026-10-19](UI-Restyle---2026-10-19)
 
 **Testing Workflows**
