@@ -38,6 +38,7 @@ The notes are plain markdown. They open as an Obsidian vault, and are published 
 - [Product Roadmap](Product-Roadmap): current state and next steps
 - [Technical Debt Tracker](Technical-Debt-Tracker): open backlog
 - [Project Review](project-review): whole-repo scorecard (architecture, code, tests, security, docs, CI) and verdict, 2026-10-24
+- [Product Review](product-review): product scorecard (positioning against Allure, ReportPortal, Currents and Trunk, onboarding, the red-build workflow, design, accessibility, copy) and the Now / Next / Later roadmap, 2026-10-24
 - [Agent Context Guide](Agent-Context-Guide): which note to read before changing what (for AI coding agents)
 
 ## The vault itself
