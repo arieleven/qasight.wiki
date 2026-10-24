@@ -39,7 +39,7 @@ testo doctor             # config, runners on PATH, database
 
 For autocomplete in VS Code and other editors, put the [`$schema` line](Command-Reference#editor-autocomplete) at the top of the file.
 
-`testo config init` writes a bigger starter file instead, but its `smoke-test` cycle selects `-m smoke` tests, so edit its `args` to match your suite.
+`testo config init` writes a starter file with a `smoke-test` cycle that runs `pytest -q tests`, plus commented-out marker-based pytest and BehaveX examples. Edit its `args` if your tests live outside `tests/`.
 
 ## 3. Run it
 
