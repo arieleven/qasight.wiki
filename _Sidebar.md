@@ -49,6 +49,7 @@
 - [Plugin API - 2026-10-19](Plugin-API---2026-10-19)
 - [Specs & ADRs](Specs-and-ADRs)
 - [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor)
+- [Scale Runs and Stages - 2026-10-24](Scale-Runs-and-Stages---2026-10-24)
 - [UI Restyle - 2026-10-19](UI-Restyle---2026-10-19)
 
 **Testing Workflows**
