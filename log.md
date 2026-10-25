@@ -91,6 +91,10 @@ Added [Product Review](product-review) next to the code-side Project Review, and
 
 Added [Product Roadmap Work - 2026-10-25](Product-Roadmap-Work---2026-10-25) to Specs & ADRs (decisions behind each roadmap item from the Product Review).
 
+## 2026-10-25: comparison page
+
+Added [Compared With Other Tools](Compared-With-Other-Tools), a user-facing guide next to Getting Started (in the docs site nav and the Index), from the Product Review's competitive position.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

@@ -15,6 +15,7 @@ The notes are plain markdown. They open as an Obsidian vault, and are published 
 ## Using the CLI
 
 - [Getting Started](Getting-Started): install, write `testosterone.yaml`, run a cycle, see what changed, run it in GitHub Actions
+- [Compared With Other Tools](Compared-With-Other-Tools): where Testosterone fits next to Allure, ReportPortal, Currents, Trunk and Datadog, and when to pick one of them instead
 - [Setup Prompts](Setup-Prompts): copy-paste prompts for an AI assistant to install Testosterone in your project, write `testosterone.yaml`, add CI and open the UI
 - [Command Reference](Command-Reference): every `testo` command, flag and exit code, and the `testosterone.yaml` schema
 - [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes): exit codes, NDJSON errors, debugging playbook

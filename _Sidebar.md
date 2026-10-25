@@ -62,6 +62,7 @@
 
 **Vault**
 - [CLAUDE](CLAUDE)
+- [Compared With Other Tools](Compared-With-Other-Tools)
 - [Getting Started](Getting-Started)
 - [changelog_automation_policy](changelog_automation_policy)
 - [log](log)
