@@ -241,6 +241,25 @@ The table's Quarantined column (and `"quarantined"` in `--json`) shows which fla
 
 ---
 
+## `testo ui`
+
+Open the web UI (Dashboard, Cycles, Runs, Compare, AI settings) on this machine's run history: the same database and `./.testo/` data the CLI uses.
+
+```bash
+pip install 'testo-core[api]'
+testo ui                     # http://127.0.0.1:8000, opens the browser
+testo ui --port 9000 --no-open
+```
+
+| Flag | Default | Meaning |
+|------|---------|---------|
+| `--port`, `-p` | `8000` | Port on 127.0.0.1 |
+| `--open` / `--no-open` | `--open` | Open the default browser once the server is up |
+
+It starts `testo-api` bound to `127.0.0.1` only (for a shared server use the [Team Server](Team-Server)) and serves the UI that ships inside the wheel, or the build `TESTO_UI_DIR` points at. The UI's own origin (`http://127.0.0.1:<port>`, `http://localhost:<port>`) is added to `TESTO_CORS_ORIGINS` for this process so it can start runs; every other origin is still refused. Exit `2` when the `[api]` extra is missing or no built UI is found (a source checkout builds one with `scripts/build_ui_bundle.sh`, which needs Node 22).
+
+---
+
 ## `testo notify`
 
 Send a recorded run to Slack and/or Microsoft Teams: pass/fail counts, then new regressions, newly flaky tests, failing tests and fixed tests (10 names per list).
