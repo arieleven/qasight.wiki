@@ -31,6 +31,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | Optional persistent run queue and per-user accounts, off by default | [Switchable Team Features - 2026-10-24](Switchable-Team-Features---2026-10-24) |
 | Running each server-started stage in a throwaway container, off by default | [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24) |
 | Changelog enforcement | [changelog_automation_policy.md](changelog_automation_policy) |
+| Product roadmap from the product review (failing tests first, and what follows) | [Product Roadmap Work - 2026-10-25](Product-Roadmap-Work---2026-10-25) |
 
 Older plans and incident write-ups (Allure 3 migration plan, reporters port, report-links fix, CLI–UI parity, the `doctor`/`clean`/`watch`/`init` restore) are in the [Archive](Archive).
 

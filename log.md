@@ -87,6 +87,10 @@ Added [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---202
 
 Added [Product Review](product-review) next to the code-side Project Review, and pointed the [Product Roadmap](Product-Roadmap)'s next steps at its Now / Next / Later roadmap.
 
+## 2026-10-25: product roadmap work
+
+Added [Product Roadmap Work - 2026-10-25](Product-Roadmap-Work---2026-10-25) to Specs & ADRs (decisions behind each roadmap item from the Product Review).
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

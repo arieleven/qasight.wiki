@@ -47,6 +47,7 @@
 - [Playwright Adapter - 2026-10-19](Playwright-Adapter---2026-10-19)
 - [Playwright JSON Import - 2026-10-22](Playwright-JSON-Import---2026-10-22)
 - [Plugin API - 2026-10-19](Plugin-API---2026-10-19)
+- [Product Roadmap Work - 2026-10-25](Product-Roadmap-Work---2026-10-25)
 - [Specs & ADRs](Specs-and-ADRs)
 - [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor)
 - [Scale Runs and Stages - 2026-10-24](Scale-Runs-and-Stages---2026-10-24)
