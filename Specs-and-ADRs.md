@@ -22,6 +22,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | Third-party frameworks and reporters through entry points | [Plugin API - 2026-10-19](Plugin-API---2026-10-19) |
 | Playwright as its own equipment | [Playwright Adapter - 2026-10-19](Playwright-Adapter---2026-10-19) |
 | Quarantining flaky tests so they don't fail the run | [Flaky Test Quarantine - 2026-10-22](Flaky-Test-Quarantine---2026-10-22) |
+| Pools of keys (VMs, devices, accounts) leased to parallel workers | [Resource Pools and Leases - 2026-10-26](Resource-Pools-and-Leases---2026-10-26) |
 | Playwright JSON reports: retries, flaky tests, traces | [Playwright JSON Import - 2026-10-22](Playwright-JSON-Import---2026-10-22) |
 | Slack and Teams alerts, failure annotations on the diff, flaky test issues | [Alerts Where Developers Look - 2026-10-22](Alerts-Where-Developers-Look---2026-10-22) |
 | BehaveX HTML report plus Allure results | [BehaveX Reports - 2026-10-21](BehaveX-Reports---2026-10-21) |

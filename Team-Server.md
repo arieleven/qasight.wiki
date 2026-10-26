@@ -105,6 +105,10 @@ docker compose -f docker-compose.yml -f docker-compose.runner.yml up -d    # add
 
 A timeout stops the container the same way it stops a local process (the stage gets `124`), and if the server goes away mid-run the runner stops the container. Unset `TESTO_RUNNER` (or drop the second compose file) to go back. The runner service has no published port, but the Docker socket is root on the host, so keep it on the compose network; rootless Docker or Podman via `DOCKER_HOST` narrows that further. Why it is built this way: [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24).
 
+## Shared resource pools
+
+With `TESTO_SERVER_URL` and `TESTO_API_TOKEN` set on every laptop and CI agent, `testo lease` takes keys (VMs, devices, test accounts) through the server, so parallel workers of different people never get the same one. The leases live in the server's database; its Resources page shows who holds what. See [Shared Resource Pools](Shared-Resource-Pools).
+
 ## Upload from CI
 
 After the tests, in any CI system:

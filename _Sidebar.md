@@ -16,6 +16,7 @@
 - [Publishing Docker Images](Publishing-Docker-Images)
 - [Publishing to Artifactory](Publishing-to-Artifactory)
 - [Publishing to PyPI](Publishing-to-PyPI)
+- [Shared Resource Pools](Shared-Resource-Pools)
 - [Team Server](Team-Server)
 
 **Prompts & Snippets**
@@ -52,6 +53,7 @@
 - [Project Health - 2026-10-26](Project-Health---2026-10-26)
 - [Specs & ADRs](Specs-and-ADRs)
 - [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor)
+- [Resource Pools and Leases - 2026-10-26](Resource-Pools-and-Leases---2026-10-26)
 - [Scale Runs and Stages - 2026-10-24](Scale-Runs-and-Stages---2026-10-24)
 - [Switchable Team Features - 2026-10-24](Switchable-Team-Features---2026-10-24)
 - [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24)

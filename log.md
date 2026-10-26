@@ -95,6 +95,10 @@ Added [Product Roadmap Work - 2026-10-25](Product-Roadmap-Work---2026-10-25) to 
 
 Added [Compared With Other Tools](Compared-With-Other-Tools), a user-facing guide next to Getting Started (in the docs site nav and the Index), from the Product Review's competitive position.
 
+## 2026-10-26: resource pools
+
+Added [Shared Resource Pools](Shared-Resource-Pools) (guide for `testo lease` and `resources:`) and [Resource Pools and Leases - 2026-10-26](Resource-Pools-and-Leases---2026-10-26), linked from the Index, the Specs & ADRs README and the docs site menu.
+
 ## 2026-10-26: project health
 
 Added [Project Health - 2026-10-26](Project-Health---2026-10-26) to Specs & ADRs (the test health score and the test-only AI review checks).
