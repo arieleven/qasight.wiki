@@ -87,6 +87,8 @@ cycles:
 
 See [Deep Dive § Orchestrator level](Deep-Dive---Execution-Logic#orchestrator-level--opt-in-parallel-stages).
 
+**Keys for parallel workers** (per stage): `resources: POOL` gives each worker (or each test, or the stage) its own key from a pool under the top-level `resources:`, and `workers: auto` starts one worker per free key. See [Shared Resource Pools § Use a pool in a cycle](Shared-Resource-Pools#use-a-pool-in-a-cycle).
+
 **Results an earlier step wrote (`equipment: junit`):** no command runs; the stage records the JUnit XML its `junit_xml` globs match (files of any age) and fails when a test failed or nothing matched. `testo ingest` builds exactly this stage on the fly ([Command Reference § testo ingest](Command-Reference#testo-ingest)).
 
 ```yaml
