@@ -49,6 +49,7 @@
 - [Plugin API - 2026-10-19](Plugin-API---2026-10-19)
 - [Product Roadmap Work - 2026-10-25](Product-Roadmap-Work---2026-10-25)
 - [Product to Ten - 2026-10-25](Product-to-Ten---2026-10-25)
+- [Project Health - 2026-10-26](Project-Health---2026-10-26)
 - [Specs & ADRs](Specs-and-ADRs)
 - [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor)
 - [Scale Runs and Stages - 2026-10-24](Scale-Runs-and-Stages---2026-10-24)

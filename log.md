@@ -95,6 +95,10 @@ Added [Product Roadmap Work - 2026-10-25](Product-Roadmap-Work---2026-10-25) to 
 
 Added [Compared With Other Tools](Compared-With-Other-Tools), a user-facing guide next to Getting Started (in the docs site nav and the Index), from the Product Review's competitive position.
 
+## 2026-10-26: project health
+
+Added [Project Health - 2026-10-26](Project-Health---2026-10-26) to Specs & ADRs (the test health score and the test-only AI review checks).
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
