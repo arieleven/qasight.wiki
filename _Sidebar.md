@@ -51,6 +51,7 @@
 - [Product Roadmap Work - 2026-10-25](Product-Roadmap-Work---2026-10-25)
 - [Product to Ten - 2026-10-25](Product-to-Ten---2026-10-25)
 - [Project Health - 2026-10-26](Project-Health---2026-10-26)
+- [Qualflare Follow-ups - 2026-10-26](Qualflare-Follow-ups---2026-10-26)
 - [Specs & ADRs](Specs-and-ADRs)
 - [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor)
 - [Resource Lifecycle Hooks - 2026-10-26](Resource-Lifecycle-Hooks---2026-10-26)

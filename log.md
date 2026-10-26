@@ -111,6 +111,10 @@ Added [Runner Coverage - 2026-10-26](Runner-Coverage---2026-10-26) to Specs & AD
 
 Added [Resource Lifecycle Hooks - 2026-10-26](Resource-Lifecycle-Hooks---2026-10-26) to Specs & ADRs (`on_check`, clean releases, `reuse_delay`), linked from its README and the docs site menu.
 
+## 2026-10-26: qualflare follow-ups
+
+Added [Qualflare Follow-ups - 2026-10-26](Qualflare-Follow-ups---2026-10-26) to Specs & ADRs (README badge, asking about your tests, Jira issues from failures), linked from its README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
