@@ -53,6 +53,7 @@
 - [Project Health - 2026-10-26](Project-Health---2026-10-26)
 - [Specs & ADRs](Specs-and-ADRs)
 - [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor)
+- [Resource Lifecycle Hooks - 2026-10-26](Resource-Lifecycle-Hooks---2026-10-26)
 - [Resource Pools and Leases - 2026-10-26](Resource-Pools-and-Leases---2026-10-26)
 - [Runner Coverage - 2026-10-26](Runner-Coverage---2026-10-26)
 - [Scale Runs and Stages - 2026-10-24](Scale-Runs-and-Stages---2026-10-24)

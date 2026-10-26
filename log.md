@@ -107,6 +107,10 @@ Added [Project Health - 2026-10-26](Project-Health---2026-10-26) to Specs & ADRs
 
 Added [Runner Coverage - 2026-10-26](Runner-Coverage---2026-10-26) to Specs & ADRs (result files recognised by content: Jest/Vitest JSON, TRX, `go test -json`, Robot `output.xml`, Allure folders).
 
+## 2026-10-26: resource lifecycle hooks
+
+Added [Resource Lifecycle Hooks - 2026-10-26](Resource-Lifecycle-Hooks---2026-10-26) to Specs & ADRs (`on_check`, clean releases, `reuse_delay`), linked from its README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
