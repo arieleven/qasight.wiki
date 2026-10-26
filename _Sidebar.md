@@ -54,6 +54,7 @@
 - [Specs & ADRs](Specs-and-ADRs)
 - [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor)
 - [Resource Pools and Leases - 2026-10-26](Resource-Pools-and-Leases---2026-10-26)
+- [Runner Coverage - 2026-10-26](Runner-Coverage---2026-10-26)
 - [Scale Runs and Stages - 2026-10-24](Scale-Runs-and-Stages---2026-10-24)
 - [Switchable Team Features - 2026-10-24](Switchable-Team-Features---2026-10-24)
 - [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24)

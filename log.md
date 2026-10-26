@@ -103,6 +103,10 @@ Added [Shared Resource Pools](Shared-Resource-Pools) (guide for `testo lease` an
 
 Added [Project Health - 2026-10-26](Project-Health---2026-10-26) to Specs & ADRs (the test health score and the test-only AI review checks).
 
+## 2026-10-26: runner coverage
+
+Added [Runner Coverage - 2026-10-26](Runner-Coverage---2026-10-26) to Specs & ADRs (result files recognised by content: Jest/Vitest JSON, TRX, `go test -json`, Robot `output.xml`, Allure folders).
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
