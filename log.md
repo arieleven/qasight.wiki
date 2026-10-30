@@ -115,6 +115,10 @@ Added [Resource Lifecycle Hooks - 2026-10-26](Resource-Lifecycle-Hooks---2026-10
 
 Added [Qualflare Follow-ups - 2026-10-26](Qualflare-Follow-ups---2026-10-26) to Specs & ADRs (README badge, asking about your tests, Jira issues from failures), linked from its README and the docs site menu.
 
+## 2026-10-30: affected test selection
+
+Added [Affected Test Selection - 2026-10-30](Affected-Test-Selection---2026-10-30) to Specs & ADRs (`testo affected`, `pytest --testo-affected`, the `affected:` section), linked from its README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

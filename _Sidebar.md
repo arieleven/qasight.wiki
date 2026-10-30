@@ -27,6 +27,7 @@
 - [Product Roadmap](Product-Roadmap)
 
 **Specs & ADRs**
+- [Affected Test Selection - 2026-10-30](Affected-Test-Selection---2026-10-30)
 - [Alerts Where Developers Look - 2026-10-22](Alerts-Where-Developers-Look---2026-10-22)
 - [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06)
 - [BehaveX Reports - 2026-10-21](BehaveX-Reports---2026-10-21)
