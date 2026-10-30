@@ -119,6 +119,10 @@ Added [Qualflare Follow-ups - 2026-10-26](Qualflare-Follow-ups---2026-10-26) to 
 
 Added [Affected Test Selection - 2026-10-30](Affected-Test-Selection---2026-10-30) to Specs & ADRs (`testo affected`, `pytest --testo-affected`, the `affected:` section), linked from its README and the docs site menu.
 
+## 2026-10-30: human-run resource provider
+
+Added [Human-Run Resource Provider - 2026-10-30](Human-Run-Resource-Provider---2026-10-30) to Specs & ADRs (`provider.list`, `testo pool status`; Testosterone never creates or deletes keys on its own), linked from its README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
