@@ -41,6 +41,7 @@
 - [Flaky Test Quarantine - 2026-10-22](Flaky-Test-Quarantine---2026-10-22)
 - [GitHub Action PR Comment - 2026-10-19](GitHub-Action-PR-Comment---2026-10-19)
 - [Human-Run Resource Provider - 2026-10-30](Human-Run-Resource-Provider---2026-10-30)
+- [Importer and Integration Bug Hunt - 2026-10-31](Importer-and-Integration-Bug-Hunt---2026-10-31)
 - [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22)
 - [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07)
 - [Library Packaging](Library-Packaging)

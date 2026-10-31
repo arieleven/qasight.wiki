@@ -41,6 +41,7 @@ The notes are plain markdown. They open as an Obsidian vault, and are published 
 - [Technical Debt Tracker](Technical-Debt-Tracker): open backlog
 - [Project Review](project-review): whole-repo scorecard (architecture, code, tests, security, docs, CI) and verdict, 2026-10-24
 - [Architecture Review](Architecture-Review---2026-10-31): ranked review of module boundaries, data model, scaling limits and extension points, with proposed next steps, 2026-10-31
+- [Importer and Integration Bug Hunt](Importer-and-Integration-Bug-Hunt---2026-10-31): ranked bugs found by feeding the importers malformed and real-tool reports, and in the Action, PR comment, alerts, OTel, affected selection and plugins, with fixes and proposals, 2026-10-31
 - [Product Review](product-review): product scorecard (positioning against Allure, ReportPortal, Currents and Trunk, onboarding, the red-build workflow, design, accessibility, copy) and the Now / Next / Later roadmap, 2026-10-24
 - [Feature Gaps and Quick Wins](Feature-Gaps-and-Quick-Wins---2026-10-31): what paid flaky-test and test-analytics tools do that Testosterone doesn't yet, ranked with effort, and the bugs a new user hits in the first ten minutes, 2026-10-31
 - [UI Design Review](UI-Design-Review---2026-10-31): the web UI as a piece of design (hierarchy, consistency, copy, charts, states, accessibility), ranked findings with annotated screenshots, 2026-10-31

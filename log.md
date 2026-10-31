@@ -143,6 +143,10 @@ Added [UI Design Review - 2026-10-31](UI-Design-Review---2026-10-31) to Specs & 
 
 Added [Engine and CLI Bug Hunt](engine-cli-review) (reproduced bugs, fixes, ranked proposals), linked from the [Index](Home) and the docs site menu.
 
+## 2026-10-31: importer and integration bug hunt
+
+Added [Importer and Integration Bug Hunt - 2026-10-31](Importer-and-Integration-Bug-Hunt---2026-10-31) to Specs & ADRs (ranked findings, fixes and proposals), linked from its README, the Index and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
