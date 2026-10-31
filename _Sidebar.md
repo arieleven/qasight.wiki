@@ -43,6 +43,7 @@
 - [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07)
 - [Library Packaging](Library-Packaging)
 - [Open Source Features - 2026-10-19](Open-Source-Features---2026-10-19)
+- [OpenTelemetry Export - 2026-10-30](OpenTelemetry-Export---2026-10-30)
 - [Phase 3 Delta Comparison Engine Plan](Phase-3-Delta-Comparison-Engine-Plan)
 - [Phase 3 Unified Dashboard Plan](Phase-3-Unified-Dashboard-Plan)
 - [Phase 4 BYOK and Failure Analysis](Phase-4-BYOK-and-Failure-Analysis)
