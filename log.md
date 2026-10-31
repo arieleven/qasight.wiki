@@ -127,6 +127,10 @@ Added [Human-Run Resource Provider - 2026-10-30](Human-Run-Resource-Provider---2
 
 Added [OpenTelemetry Export - 2026-10-30](OpenTelemetry-Export---2026-10-30) to Specs & ADRs (runs as OTLP traces, the `otel` reporter and `testo otel`), linked from its README and the docs site menu.
 
+## 2026-10-31: architecture review
+
+Added [Architecture Review - 2026-10-31](Architecture-Review---2026-10-31) to Specs & ADRs (ranked findings on the read side, migrations and layering, with proposals), linked from its README, the Index and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
