@@ -44,6 +44,7 @@ The notes are plain markdown. They open as an Obsidian vault, and are published 
 - [Product Review](product-review): product scorecard (positioning against Allure, ReportPortal, Currents and Trunk, onboarding, the red-build workflow, design, accessibility, copy) and the Now / Next / Later roadmap, 2026-10-24
 - [Feature Gaps and Quick Wins](Feature-Gaps-and-Quick-Wins---2026-10-31): what paid flaky-test and test-analytics tools do that Testosterone doesn't yet, ranked with effort, and the bugs a new user hits in the first ten minutes, 2026-10-31
 - [UI Design Review](UI-Design-Review---2026-10-31): the web UI as a piece of design (hierarchy, consistency, copy, charts, states, accessibility), ranked findings with annotated screenshots, 2026-10-31
+- [Engine and CLI Bug Hunt](engine-cli-review): reproduced bugs in `testo`, config parsing, the engine, storage and the importers, what was fixed, and ranked proposals for the rest, 2026-10-31
 - [Agent Context Guide](Agent-Context-Guide): which note to read before changing what (for AI coding agents)
 
 ## The vault itself

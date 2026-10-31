@@ -139,6 +139,10 @@ Added [Feature Gaps and Quick Wins - 2026-10-31](Feature-Gaps-and-Quick-Wins---2
 
 Added [UI Design Review - 2026-10-31](UI-Design-Review---2026-10-31) to Specs & ADRs with annotated screenshots under `assets/ui-review-2026-10-31/`, linked from its README, the Index and the docs site menu.
 
+## 2026-10-31: engine and CLI bug hunt
+
+Added [Engine and CLI Bug Hunt](engine-cli-review) (reproduced bugs, fixes, ranked proposals), linked from the [Index](Home) and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
