@@ -65,6 +65,7 @@
 - [Scale Runs and Stages - 2026-10-24](Scale-Runs-and-Stages---2026-10-24)
 - [Switchable Team Features - 2026-10-24](Switchable-Team-Features---2026-10-24)
 - [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24)
+- [UI Design Review - 2026-10-31](UI-Design-Review---2026-10-31)
 - [UI Restyle - 2026-10-19](UI-Restyle---2026-10-19)
 
 **Testing Workflows**
