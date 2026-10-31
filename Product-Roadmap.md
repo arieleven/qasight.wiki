@@ -23,7 +23,7 @@ Where Testosterone (`testo-core`, CLI `testo`) stands today and what comes next.
 
 The product-side priorities are the Now / Next / Later roadmap in the [Product Review](product-review) (2026-10-24): failing tests first on the run page, the UI shipped in the wheel (`testo ui`), a main-branch baseline for diffs and the PR comment, and a per-test page. Since this note was last updated, ingest, the team server, parallel stages (`max_parallel_stages`), the API run queue and the security switches all shipped; see the [Specs & ADRs](Specs-and-ADRs).
 
-The next ranked list is [Feature Gaps and Quick Wins](Feature-Gaps-and-Quick-Wins---2026-10-31) (2026-10-31): sixteen small fixes from a new user's first ten minutes, and fourteen gaps against Trunk, Datadog, ReportPortal, Allure TestOps, Currents and others, led by a better flaky signal, quarantine from the UI, issues for flaky tests and an MCP server.
+The next ranked list is [Feature Gaps and Quick Wins](Feature-Gaps-and-Quick-Wins---2026-10-31) (2026-10-31): sixteen small fixes from a new user's first ten minutes, and fourteen gaps against Trunk, Datadog, ReportPortal, Allure TestOps, Currents and others, led by a better flaky signal, quarantine from the UI, issues for flaky tests and an MCP server. [Paid Features to Offer Free](Paid-Features-to-Offer-Free---2026-10-31) adds what competitors charge for that Testosterone could give away, led by code coverage history, a weekly digest and redaction before storing.
 
 Still open from the earlier list:
 
