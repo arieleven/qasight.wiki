@@ -45,6 +45,7 @@
 - [Engine Fixes - 2026-11-01](Engine-Fixes---2026-11-01)
 - [Engineering Health Review - 2026-10-31](Engineering-Health-Review---2026-10-31)
 - [Flaky Test Quarantine - 2026-10-22](Flaky-Test-Quarantine---2026-10-22)
+- [Free Copies of Paid Features - 2026-11-01](Free-Copies-of-Paid-Features---2026-11-01)
 - [GitHub Action PR Comment - 2026-10-19](GitHub-Action-PR-Comment---2026-10-19)
 - [Human-Run Resource Provider - 2026-10-30](Human-Run-Resource-Provider---2026-10-30)
 - [Importer and Integration Bug Hunt - 2026-10-31](Importer-and-Integration-Bug-Hunt---2026-10-31)

@@ -176,6 +176,10 @@ Added [Easy Setup - 2026-11-01](Easy-Setup---2026-11-01) to Specs & ADRs (`testo
 
 Added [Setup Snippets](Setup-Snippets) to Processes & Guides (generated copy-paste CI setup per runner and CI system), linked from the Index, Getting Started, CI-CD Pipeline Setup and the docs site menu.
 
+## 2026-11-01: free copies of paid features
+
+Added [Free Copies of Paid Features - 2026-11-01](Free-Copies-of-Paid-Features---2026-11-01) to Specs & ADRs (coverage on the PR comment, weekly digest, redaction before storing, backup and restore, failed-first ordering), linked from its README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
