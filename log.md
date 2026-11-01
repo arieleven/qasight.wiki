@@ -155,6 +155,10 @@ Added [Paid Features to Offer Free - 2026-10-31](Paid-Features-to-Offer-Free---2
 
 Added [UI Review Fixes - 2026-11-01](UI-Review-Fixes---2026-11-01) to Specs & ADRs (the five proposals built from the UI design review), linked from its README, the Index and the docs site menu.
 
+## 2026-11-01: engine fixes
+
+Added [Engine Fixes - 2026-11-01](Engine-Fixes---2026-11-01) to Specs & ADRs (what each approved bug-hunt proposal changed), linked from its README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
