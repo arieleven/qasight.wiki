@@ -157,6 +157,9 @@ Added [Importer and Integration Bug Hunt - 2026-10-31](Importer-and-Integration-
 
 Added [Paid Features to Offer Free - 2026-10-31](Paid-Features-to-Offer-Free---2026-10-31) to Roadmap & Strategy (competitor paywalls, twelve ranked ideas, licence and trademark rules), linked from the Index, the Product Roadmap and the docs site menu.
 
+## 2026-10-31: security and install review
+
+Added [Security and Install Review - 2026-10-31](Security-and-Install-Review---2026-10-31) to Specs & ADRs (findings R1 to R18, what was fixed, proposals P1 to P4), linked from its README and the docs site menu.
 ## 2026-11-01: UI review fixes
 
 Added [UI Review Fixes - 2026-11-01](UI-Review-Fixes---2026-11-01) to Specs & ADRs (the five proposals built from the UI design review), linked from its README, the Index and the docs site menu.
