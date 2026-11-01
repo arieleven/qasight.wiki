@@ -168,6 +168,10 @@ Added [UI Review Fixes - 2026-11-01](UI-Review-Fixes---2026-11-01) to Specs & AD
 
 Added [Engine Fixes - 2026-11-01](Engine-Fixes---2026-11-01) to Specs & ADRs (what each approved bug-hunt proposal changed), linked from its README and the docs site menu.
 
+## 2026-11-01: easy setup
+
+Added [Easy Setup - 2026-11-01](Easy-Setup---2026-11-01) to Specs & ADRs (`testo init` that detects the stack, and the follow-ups for the Action, CI snippets and a PR comment preview), linked from its README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

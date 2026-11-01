@@ -40,6 +40,7 @@
 - [Delta Comparison Policy](Delta-Comparison-Policy)
 - [Docs Site - 2026-10-19](Docs-Site---2026-10-19)
 - [Docs Vault and Wiki Sync - 2026-10-07](Docs-Vault-and-Wiki-Sync---2026-10-07)
+- [Easy Setup - 2026-11-01](Easy-Setup---2026-11-01)
 - [Engine Fixes - 2026-11-01](Engine-Fixes---2026-11-01)
 - [Engineering Health Review - 2026-10-31](Engineering-Health-Review---2026-10-31)
 - [Flaky Test Quarantine - 2026-10-22](Flaky-Test-Quarantine---2026-10-22)
