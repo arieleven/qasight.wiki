@@ -128,6 +128,8 @@ pip install testo-core
 testo ingest 'reports/**/*.xml' --cycle web-unit
 ```
 
+Before touching CI, `testo try` shows the pull request comment your latest results would get, without recording anything (`--from-github` uses your last GitHub Actions run's artifacts).
+
 Copy-paste versions for each runner and each CI system (GitHub Actions, GitLab CI, Jenkins, CircleCI) are in [Setup Snippets](Setup-Snippets).
 
 With no arguments, `testo ingest` finds the result files itself and names the cycle after the folder. In GitHub Actions, the action does the same when the repository has no `testosterone.yaml`: put `- uses: taltal-beep/testosterone@v1` with `if: ${{ !cancelled() }}` after your test step and it records the results, keeps the history in the Actions cache and comments on the pull request ([details](CI-CD-Pipeline-Setup#github-action)).
