@@ -15,6 +15,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | Navy glass look and sidebar | [UI Restyle - 2026-10-19](UI-Restyle---2026-10-19) |
 | One engine, generated API types, blocking type checks | [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06) |
 | Architecture review: read-side scaling, migrations, layering enforcement (proposals only) | [Architecture Review - 2026-10-31](Architecture-Review---2026-10-31) |
+| Better flaky signal: retries, same-commit results, flips per branch, broken kept apart | [Better Flaky Signal - 2026-11-01](Better-Flaky-Signal---2026-11-01) |
 | Importer and integration bug hunt: ranked findings, fixes and proposals | [Importer and Integration Bug Hunt - 2026-10-31](Importer-and-Integration-Bug-Hunt---2026-10-31) |
 | Engine fixes from the bug hunt: one run of a cycle at a time, and the other proposals | [Engine Fixes - 2026-11-01](Engine-Fixes---2026-11-01) |
 | Interview-readiness batch (pull requests 67 to 91, v1.1.0) | [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07) |
@@ -25,6 +26,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | Third-party frameworks and reporters through entry points | [Plugin API - 2026-10-19](Plugin-API---2026-10-19) |
 | Playwright as its own equipment | [Playwright Adapter - 2026-10-19](Playwright-Adapter---2026-10-19) |
 | Quarantining flaky tests so they don't fail the run | [Flaky Test Quarantine - 2026-10-22](Flaky-Test-Quarantine---2026-10-22) |
+| Quarantine from the UI, API or `testo quarantine`, kept on the server and applied to ingest and `pytest --testo` too | [Quarantine From the UI - 2026-11-01](Quarantine-From-the-UI---2026-11-01) |
 | Running only the tests a change can affect (`testo affected`, `pytest --testo-affected`) | [Affected Test Selection - 2026-10-30](Affected-Test-Selection---2026-10-30) |
 | Pools of keys (VMs, devices, accounts) leased to parallel workers | [Resource Pools and Leases - 2026-10-26](Resource-Pools-and-Leases---2026-10-26) |
 | Checking keys, clean releases and a delay before reusing an expired key | [Resource Lifecycle Hooks - 2026-10-26](Resource-Lifecycle-Hooks---2026-10-26) |
@@ -33,9 +35,11 @@ Design decisions that still describe the code. The code is the source of truth; 
 | One-command setup for existing projects: `testo init`, the zero-config Action, per-CI snippets, a PR comment preview | [Easy Setup - 2026-11-01](Easy-Setup---2026-11-01) |
 | Reading Jest/Vitest, .NET, Go, Robot, RSpec, k6, XCTest, Android and Allure results in their own formats | [Runner Coverage - 2026-10-26](Runner-Coverage---2026-10-26) |
 | Runs, stages and tests as OpenTelemetry traces (OTLP), off by default | [OpenTelemetry Export - 2026-10-30](OpenTelemetry-Export---2026-10-30) |
+| The run history as an MCP server for coding agents (`testo mcp`), read-only by default | [MCP Server - 2026-11-01](MCP-Server---2026-11-01) |
 | Coverage on the PR comment, weekly digest, secrets hidden in stored results, backup and restore, failed-first ordering | [Free Copies of Paid Features - 2026-11-01](Free-Copies-of-Paid-Features---2026-11-01) |
 | Security and fresh-install review: findings R1 to R18, fixes and proposals | [Security and Install Review - 2026-10-31](Security-and-Install-Review---2026-10-31) |
 | Slack and Teams alerts, failure annotations on the diff, flaky test issues | [Alerts Where Developers Look - 2026-10-22](Alerts-Where-Developers-Look---2026-10-22) |
+| A GitHub issue per test that turns flaky, assigned from CODEOWNERS and closed once it is stable | [Flaky Test Issues - 2026-11-01](Flaky-Test-Issues---2026-11-01) |
 | BehaveX HTML report plus Allure results | [BehaveX Reports - 2026-10-21](BehaveX-Reports---2026-10-21) |
 | JSON Schema for `testosterone.yaml` (editor autocomplete) | [Config JSON Schema - 2026-10-22](Config-JSON-Schema---2026-10-22) |
 | Record results from any CI (`testo ingest`) and a shared team server | [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22) |

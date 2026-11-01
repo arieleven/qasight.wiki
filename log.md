@@ -168,6 +168,21 @@ Added [UI Review Fixes - 2026-11-01](UI-Review-Fixes---2026-11-01) to Specs & AD
 
 Added [Engine Fixes - 2026-11-01](Engine-Fixes---2026-11-01) to Specs & ADRs (what each approved bug-hunt proposal changed), linked from its README and the docs site menu.
 
+## 2026-11-01: better flaky signal
+
+Added [Better Flaky Signal - 2026-11-01](Better-Flaky-Signal---2026-11-01) to Specs & ADRs (gap G1), linked from its README, the Index and the docs site menu.
+
+## 2026-11-01: flaky test issues
+
+Added [Flaky Test Issues - 2026-11-01](Flaky-Test-Issues---2026-11-01) to Specs & ADRs (`TESTO_ISSUES=github`, `testo issues sync`), linked from its README and the docs site menu.
+
+## 2026-11-01: MCP server
+
+Added [MCP Server - 2026-11-01](MCP-Server---2026-11-01) to Specs & ADRs (`testo mcp`), linked from its README and the docs site menu.
+
+## 2026-11-01: quarantine from the UI
+
+Added [Quarantine From the UI - 2026-11-01](Quarantine-From-the-UI---2026-11-01) to Specs & ADRs (gap G2, quick win Q8), linked from its README, the Index and the docs site menu; [Flaky Test Quarantine - 2026-10-22](Flaky-Test-Quarantine---2026-10-22) now points to it.
 ## 2026-11-01: easy setup
 
 Added [Easy Setup - 2026-11-01](Easy-Setup---2026-11-01) to Specs & ADRs (`testo init` that detects the stack, and the follow-ups for the Action, CI snippets and a PR comment preview), linked from its README and the docs site menu.
