@@ -26,6 +26,7 @@
 
 **Roadmap & Strategy**
 - [Feature Gaps and Quick Wins - 2026-10-31](Feature-Gaps-and-Quick-Wins---2026-10-31)
+- [New User Journey Audit - 2026-11-01](New-User-Journey-Audit---2026-11-01)
 - [Paid Features to Offer Free - 2026-10-31](Paid-Features-to-Offer-Free---2026-10-31)
 - [Product Roadmap](Product-Roadmap)
 

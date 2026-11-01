@@ -180,6 +180,10 @@ Added [Setup Snippets](Setup-Snippets) to Processes & Guides (generated copy-pas
 
 Added [Free Copies of Paid Features - 2026-11-01](Free-Copies-of-Paid-Features---2026-11-01) to Specs & ADRs (coverage on the PR comment, weekly digest, redaction before storing, backup and restore, failed-first ordering), linked from its README and the docs site menu.
 
+## 2026-11-01: new user journey audit
+
+Added [New User Journey Audit - 2026-11-01](New-User-Journey-Audit---2026-11-01) to Roadmap & Strategy (manual steps, automation and ranked proposals for each step of a new user's path), linked from the Index, the Product Roadmap and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
