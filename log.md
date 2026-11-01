@@ -139,6 +139,9 @@ Added [Feature Gaps and Quick Wins - 2026-10-31](Feature-Gaps-and-Quick-Wins---2
 
 Added [UI Design Review - 2026-10-31](UI-Design-Review---2026-10-31) to Specs & ADRs with annotated screenshots under `assets/ui-review-2026-10-31/`, linked from its README, the Index and the docs site menu.
 
+## 2026-10-31: engineering health review
+
+Added [Engineering Health Review - 2026-10-31](Engineering-Health-Review---2026-10-31) to Specs & ADRs (tests, CI, docs accuracy, dependencies), linked from its README, the Index and the docs site menu.
 ## 2026-10-31: engine and CLI bug hunt
 
 Added [Engine and CLI Bug Hunt](engine-cli-review) (reproduced bugs, fixes, ranked proposals), linked from the [Index](Home) and the docs site menu.
