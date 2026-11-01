@@ -69,6 +69,7 @@
 - [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24)
 - [UI Design Review - 2026-10-31](UI-Design-Review---2026-10-31)
 - [UI Restyle - 2026-10-19](UI-Restyle---2026-10-19)
+- [UI Review Fixes - 2026-11-01](UI-Review-Fixes---2026-11-01)
 
 **Testing Workflows**
 - [QA Strategies](QA-Strategies)
