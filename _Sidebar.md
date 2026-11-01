@@ -36,6 +36,7 @@
 - [BehaveX Reports - 2026-10-21](BehaveX-Reports---2026-10-21)
 - [Command Adapter and JUnit Import - 2026-09-25](Command-Adapter-and-JUnit-Import---2026-09-25)
 - [Config JSON Schema - 2026-10-22](Config-JSON-Schema---2026-10-22)
+- [Crash Detection - 2026-10-31](Crash-Detection---2026-10-31)
 - [Delta Comparison Policy](Delta-Comparison-Policy)
 - [Docs Site - 2026-10-19](Docs-Site---2026-10-19)
 - [Docs Vault and Wiki Sync - 2026-10-07](Docs-Vault-and-Wiki-Sync---2026-10-07)

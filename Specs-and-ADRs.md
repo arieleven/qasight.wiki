@@ -44,6 +44,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | Product review second pass: every area except trust toward 10 | [Product to Ten - 2026-10-25](Product-to-Ten---2026-10-25) |
 | Project health page: a repeatable test health score and an optional AI review of the tests | [Project Health - 2026-10-26](Project-Health---2026-10-26) |
 | README badge, asking about your tests, Jira issues from failures (and what was not built) | [Qualflare Follow-ups - 2026-10-26](Qualflare-Follow-ups---2026-10-26) |
+| Naming stack overflows and crashes on failing stages and tests | [Crash Detection - 2026-10-31](Crash-Detection---2026-10-31) |
 | UI design review: ranked design and UX findings with annotated screenshots, 7.5 / 10 | [UI Design Review - 2026-10-31](UI-Design-Review---2026-10-31) |
 | Engineering health review: tests, CI, docs accuracy and dependencies, fixes in #222 and ranked proposals | [Engineering Health Review - 2026-10-31](Engineering-Health-Review---2026-10-31) |
 | UI review fixes: cycle results, run labels, Compare test list, test page charts, quieter cards | [UI Review Fixes - 2026-11-01](UI-Review-Fixes---2026-11-01) |
