@@ -16,6 +16,7 @@
 - [Publishing Docker Images](Publishing-Docker-Images)
 - [Publishing to Artifactory](Publishing-to-Artifactory)
 - [Publishing to PyPI](Publishing-to-PyPI)
+- [Setup Snippets](Setup-Snippets)
 - [Shared Resource Pools](Shared-Resource-Pools)
 - [Team Server](Team-Server)
 

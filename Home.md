@@ -23,6 +23,7 @@ The notes are plain markdown. They open as an Obsidian vault, and are published 
 ## Testing and CI
 
 - [QA Strategies](QA-Strategies): how runs are defined, triggered, logged, and how the orchestrator tests itself
+- [Setup Snippets](Setup-Snippets): copy-paste CI setup for each runner (pytest, Jest, Vitest, Playwright, Go, .NET, Maven, Gradle, RSpec, PHPUnit) on GitHub Actions, GitLab CI, Jenkins and CircleCI, no config file needed
 - [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup): GitHub Action, GitLab template, runner image, test tiers
 - [Team Server](Team-Server): one shared history for every CI job, with `testo ingest --server`, the UI and Postgres in Docker
 - [Shared Resource Pools](Shared-Resource-Pools): give each parallel worker its own VM, device or test account with `testo lease`, safely across laptops

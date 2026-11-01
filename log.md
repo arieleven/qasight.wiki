@@ -172,6 +172,10 @@ Added [Engine Fixes - 2026-11-01](Engine-Fixes---2026-11-01) to Specs & ADRs (wh
 
 Added [Easy Setup - 2026-11-01](Easy-Setup---2026-11-01) to Specs & ADRs (`testo init` that detects the stack, and the follow-ups for the Action, CI snippets and a PR comment preview), linked from its README and the docs site menu.
 
+## 2026-11-01: setup snippets
+
+Added [Setup Snippets](Setup-Snippets) to Processes & Guides (generated copy-paste CI setup per runner and CI system), linked from the Index, Getting Started, CI-CD Pipeline Setup and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
