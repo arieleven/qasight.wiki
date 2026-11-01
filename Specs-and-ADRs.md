@@ -55,6 +55,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | UI design review: ranked design and UX findings with annotated screenshots, 7.5 / 10 | [UI Design Review - 2026-10-31](UI-Design-Review---2026-10-31) |
 | Engineering health review: tests, CI, docs accuracy and dependencies, fixes in #222 and ranked proposals | [Engineering Health Review - 2026-10-31](Engineering-Health-Review---2026-10-31) |
 | UI review fixes: cycle results, run labels, Compare test list, test page charts, quieter cards | [UI Review Fixes - 2026-11-01](UI-Review-Fixes---2026-11-01) |
+| Automating the new user journey: setup pull request, fork comments, AI summaries in CI, automatic quarantine, MCP install, backups | [New User Journey Automation - 2026-11-01](New-User-Journey-Automation---2026-11-01) |
 
 Older plans and incident write-ups (Allure 3 migration plan, reporters port, report-links fix, CLI–UI parity, the `doctor`/`clean`/`watch`/`init` restore) are in the [Archive](Archive).
 
