@@ -41,6 +41,8 @@ GitLab external:
 - `TESTO_E2E_GITLAB_GROUP_ID`
 - `TESTO_E2E_GITLAB_BASE_URL` (optional, defaults to `https://gitlab.com/api/v4`)
 
+The scheduled `nightly-external.yml` job also needs the repository variable (not secret) `TESTO_E2E_ENABLED=true`. Without it the run shows as skipped, so a green nightly always means the suite ran.
+
 ## Isolation and naming
 
 - Ephemeral resources are named using `testo-e2e-<run-id>-<provider>-<scenario>`.
