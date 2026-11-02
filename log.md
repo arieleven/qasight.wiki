@@ -207,6 +207,10 @@ New ADR [New User Journey Automation - 2026-11-01](New-User-Journey-Automation--
 
 New ADR [Test Source in AI Summaries - 2026-11-01](Test-Source-in-AI-Summaries---2026-11-01) (opt-in failing test source in the AI failure summary), linked from the Specs README, Phase 4 BYOK and Failure Analysis, the Command Reference and the docs site menu.
 
+## 2026-11-02: run deletion and stop
+
+New ADR [Run Deletion and Stop - 2026-11-02](Run-Deletion-and-Stop---2026-11-02) (delete chosen runs, a Stop button with a stop scope per run, run settings on the Runs page), linked from the Specs README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

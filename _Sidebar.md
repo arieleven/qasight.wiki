@@ -76,6 +76,7 @@
 - [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor)
 - [Resource Lifecycle Hooks - 2026-10-26](Resource-Lifecycle-Hooks---2026-10-26)
 - [Resource Pools and Leases - 2026-10-26](Resource-Pools-and-Leases---2026-10-26)
+- [Run Deletion and Stop - 2026-11-02](Run-Deletion-and-Stop---2026-11-02)
 - [Runner Coverage - 2026-10-26](Runner-Coverage---2026-10-26)
 - [Scale Runs and Stages - 2026-10-24](Scale-Runs-and-Stages---2026-10-24)
 - [Security and Install Review - 2026-10-31](Security-and-Install-Review---2026-10-31)

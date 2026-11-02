@@ -28,6 +28,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | Playwright as its own equipment | [Playwright Adapter - 2026-10-19](Playwright-Adapter---2026-10-19) |
 | Time to fix failing tests, suite and CI time, default-branch red time, and the waves of report metrics after them | [Test Delivery Metrics - 2026-11-02](Test-Delivery-Metrics---2026-11-02) |
 | Getting results out: copy menus, a manager report, PDF, PNG, CSV, XLSX and PowerPoint | [Exporting Results - 2026-11-01](Exporting-Results---2026-11-01) |
+| Deleting chosen runs, stopping a run from the UI, and showing how long runs are kept | [Run Deletion and Stop - 2026-11-02](Run-Deletion-and-Stop---2026-11-02) |
 | Quarantining flaky tests so they don't fail the run | [Flaky Test Quarantine - 2026-10-22](Flaky-Test-Quarantine---2026-10-22) |
 | Quarantine from the UI, API or `testo quarantine`, kept on the server and applied to ingest and `pytest --testo` too | [Quarantine From the UI - 2026-11-01](Quarantine-From-the-UI---2026-11-01) |
 | Running only the tests a change can affect (`testo affected`, `pytest --testo-affected`) | [Affected Test Selection - 2026-10-30](Affected-Test-Selection---2026-10-30) |
