@@ -211,6 +211,10 @@ New ADR [Test Source in AI Summaries - 2026-11-01](Test-Source-in-AI-Summaries--
 
 New ADR [Run Deletion and Stop - 2026-11-02](Run-Deletion-and-Stop---2026-11-02) (delete chosen runs, a Stop button with a stop scope per run, run settings on the Runs page), linked from the Specs README and the docs site menu.
 
+## 2026-11-02: lifecycle fixes
+
+New ADR [Lifecycle Fixes - 2026-11-02](Lifecycle-Fixes---2026-11-02) (storage limits and visibility, unfinished runs, token rotation), linked from the Specs README, Team Server and the docs site menu. Team Server gains Storage and Rotating the token sections.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

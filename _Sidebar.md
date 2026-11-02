@@ -56,6 +56,7 @@
 - [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22)
 - [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07)
 - [Library Packaging](Library-Packaging)
+- [Lifecycle Fixes - 2026-11-02](Lifecycle-Fixes---2026-11-02)
 - [MCP Server - 2026-11-01](MCP-Server---2026-11-01)
 - [New User Journey Automation - 2026-11-01](New-User-Journey-Automation---2026-11-01)
 - [Open Source Features - 2026-10-19](Open-Source-Features---2026-10-19)
