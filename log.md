@@ -203,6 +203,10 @@ Added [New User Journey Audit - 2026-11-01](New-User-Journey-Audit---2026-11-01)
 
 New ADR [New User Journey Automation - 2026-11-01](New-User-Journey-Automation---2026-11-01), linked from the Specs README, the audit's Status section and the docs site menu (#278).
 
+## 2026-11-01: test source in AI summaries
+
+New ADR [Test Source in AI Summaries - 2026-11-01](Test-Source-in-AI-Summaries---2026-11-01) (opt-in failing test source in the AI failure summary), linked from the Specs README, Phase 4 BYOK and Failure Analysis, the Command Reference and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

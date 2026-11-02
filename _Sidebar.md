@@ -79,6 +79,7 @@
 - [Scale Runs and Stages - 2026-10-24](Scale-Runs-and-Stages---2026-10-24)
 - [Security and Install Review - 2026-10-31](Security-and-Install-Review---2026-10-31)
 - [Switchable Team Features - 2026-10-24](Switchable-Team-Features---2026-10-24)
+- [Test Source in AI Summaries - 2026-11-01](Test-Source-in-AI-Summaries---2026-11-01)
 - [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24)
 - [UI Design Review - 2026-10-31](UI-Design-Review---2026-10-31)
 - [UI Restyle - 2026-10-19](UI-Restyle---2026-10-19)
