@@ -25,6 +25,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | Getting Started guide and the MkDocs docs site | [Docs Site - 2026-10-19](Docs-Site---2026-10-19) |
 | Third-party frameworks and reporters through entry points | [Plugin API - 2026-10-19](Plugin-API---2026-10-19) |
 | Playwright as its own equipment | [Playwright Adapter - 2026-10-19](Playwright-Adapter---2026-10-19) |
+| Getting results out: copy menus, a manager report, PDF, PNG, CSV, XLSX and PowerPoint | [Exporting Results - 2026-11-01](Exporting-Results---2026-11-01) |
 | Quarantining flaky tests so they don't fail the run | [Flaky Test Quarantine - 2026-10-22](Flaky-Test-Quarantine---2026-10-22) |
 | Quarantine from the UI, API or `testo quarantine`, kept on the server and applied to ingest and `pytest --testo` too | [Quarantine From the UI - 2026-11-01](Quarantine-From-the-UI---2026-11-01) |
 | Running only the tests a change can affect (`testo affected`, `pytest --testo-affected`) | [Affected Test Selection - 2026-10-30](Affected-Test-Selection---2026-10-30) |
