@@ -1,7 +1,7 @@
 
 # Archive
 
-These are the project's working notes from mid-2026, when it was still called UQO. They cover the phase-by-phase release checklists, dated audits and readiness assessments, migration plans (Streamlit → React, Allure 2 → 3, the v1.0.0 publish plan), and write-ups of fixes and ports. They are kept as a record of how the design got to where it is. They describe the code as it was then and are not maintained, so names, paths and commands in them (`uqo run --config`, ghost mode, the `uqo-runner` image, Streamlit, MinIO, `runners.py`) may no longer exist. For the current design start at [Index](Home) and [ARCHITECTURE.md](https://github.com/taltal-beep/testosterone/blob/main/ARCHITECTURE.md).
+These are the project's working notes from mid-2026, when it was still called UQO. They cover the phase-by-phase release checklists, dated audits and readiness assessments, migration plans (Streamlit → React, Allure 2 → 3, the v1.0.0 publish plan), and write-ups of fixes and ports. They are kept as a record of how the design got to where it is. They describe the code as it was then and are not maintained, so names, paths and commands in them (`uqo run --config`, ghost mode, the `uqo-runner` image, Streamlit, MinIO, `runners.py`) may no longer exist. For the current design start at [Index](Home) and [ARCHITECTURE.md](https://github.com/arieleven/qasight/blob/main/ARCHITECTURE.md).
 
 | Kind | Notes |
 |------|-------|
@@ -13,4 +13,4 @@ These are the project's working notes from mid-2026, when it was still called UQ
 
 ---
 
-_Generated from [`docs/Archive/README.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/README.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/README.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/README.md). Edit it there; changes made in the wiki are overwritten._

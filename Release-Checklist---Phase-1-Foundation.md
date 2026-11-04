@@ -49,4 +49,4 @@ This checklist is the required gate before starting any Phase-2 work.
 
 ---
 
-_Generated from [`docs/Archive/Release Checklist - Phase 1 Foundation.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%201%20Foundation.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Release Checklist - Phase 1 Foundation.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%201%20Foundation.md). Edit it there; changes made in the wiki are overwritten._

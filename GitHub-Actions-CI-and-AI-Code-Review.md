@@ -132,4 +132,4 @@ Manual `workflow_dispatch` only, 45-minute timeout. Same external suite as night
 
 ---
 
-_Generated from [`docs/Archive/GitHub Actions CI and AI Code Review.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/GitHub%20Actions%20CI%20and%20AI%20Code%20Review.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/GitHub Actions CI and AI Code Review.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/GitHub%20Actions%20CI%20and%20AI%20Code%20Review.md). Edit it there; changes made in the wiki are overwritten._

@@ -47,4 +47,4 @@ The original mascot (rounded all-blue flex glyph in `frontend/src/components/mas
 
 ---
 
-_Generated from [`docs/Archive/Mascot Pixel Animation Set.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Mascot%20Pixel%20Animation%20Set.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Mascot Pixel Animation Set.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Mascot%20Pixel%20Animation%20Set.md). Edit it there; changes made in the wiki are overwritten._

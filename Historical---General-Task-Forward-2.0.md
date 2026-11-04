@@ -21,4 +21,4 @@ Early infrastructure backlog (Docker compose, Postgres/MinIO migration, pluggy p
 
 ---
 
-_Generated from [`docs/Archive/Historical - General Task Forward 2.0.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Historical%20-%20General%20Task%20Forward%202.0.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Historical - General Task Forward 2.0.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Historical%20-%20General%20Task%20Forward%202.0.md). Edit it there; changes made in the wiki are overwritten._

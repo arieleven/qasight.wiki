@@ -54,4 +54,4 @@ Ensure these docs are updated and accurate:
 
 ---
 
-_Generated from [`docs/Archive/Release Checklist - Phase 3 Frontend Migration.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%203%20Frontend%20Migration.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Release Checklist - Phase 3 Frontend Migration.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%203%20Frontend%20Migration.md). Edit it there; changes made in the wiki are overwritten._

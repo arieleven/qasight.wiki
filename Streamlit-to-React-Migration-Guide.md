@@ -85,4 +85,4 @@ React must support the same baseline user journeys as Streamlit before enhanceme
 
 ---
 
-_Generated from [`docs/Archive/Streamlit to React Migration Guide.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Streamlit%20to%20React%20Migration%20Guide.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Streamlit to React Migration Guide.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Streamlit%20to%20React%20Migration%20Guide.md). Edit it there; changes made in the wiki are overwritten._

@@ -149,4 +149,4 @@ Corresponds to [V1 Release Roadmap](V1-Release-Roadmap) Workstreams 6–10; Work
 
 ---
 
-_Generated from [`docs/Archive/Publish Readiness Assessment - 2026-07-24.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Publish%20Readiness%20Assessment%20-%202026-07-24.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Publish Readiness Assessment - 2026-07-24.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Publish%20Readiness%20Assessment%20-%202026-07-24.md). Edit it there; changes made in the wiki are overwritten._

@@ -400,4 +400,4 @@ The recommended execution order groups tasks into sprints:
 
 ---
 
-_Generated from [`docs/Archive/V1 Release Roadmap.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/V1%20Release%20Roadmap.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/V1 Release Roadmap.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/V1%20Release%20Roadmap.md). Edit it there; changes made in the wiki are overwritten._

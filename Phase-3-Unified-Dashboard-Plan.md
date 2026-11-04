@@ -11,7 +11,7 @@ Consolidate scattered Allure and framework report links into one health-first ov
 
 | Layer | Detail |
 |-------|--------|
-| Aggregation | `testo_core/services/dashboard_service.py` |
+| Aggregation | `qasight/services/dashboard_service.py` |
 | API | `GET /api/v1/dashboard/overview` |
 | UI | `frontend/src/features/dashboard/DashboardPage.tsx` — primary `/` route |
 | Delta semantics | Reuses [Delta Comparison Policy](Delta-Comparison-Policy) classifications in rollups |
@@ -25,4 +25,4 @@ Consolidate scattered Allure and framework report links into one health-first ov
 
 ---
 
-_Generated from [`docs/Specs & ADRs/Phase 3 Unified Dashboard Plan.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Specs%20%26%20ADRs/Phase%203%20Unified%20Dashboard%20Plan.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Specs & ADRs/Phase 3 Unified Dashboard Plan.md`](https://github.com/arieleven/qasight/blob/main/docs/Specs%20%26%20ADRs/Phase%203%20Unified%20Dashboard%20Plan.md). Edit it there; changes made in the wiki are overwritten._

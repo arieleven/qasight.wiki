@@ -31,4 +31,4 @@ Reorganized from Notion **2026-05-12**. Living edits may still occur in Notion u
 
 ---
 
-_Generated from [`docs/Archive/UQO Engineering Hub.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/UQO%20Engineering%20Hub.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/UQO Engineering Hub.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/UQO%20Engineering%20Hub.md). Edit it there; changes made in the wiki are overwritten._

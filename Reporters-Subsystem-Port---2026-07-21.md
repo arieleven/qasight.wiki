@@ -82,4 +82,4 @@ Verified live: ran `sample-all-frameworks-stochastic`, Run Detail page showed `b
 
 ---
 
-_Generated from [`docs/Archive/Reporters Subsystem Port - 2026-07-21.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Reporters%20Subsystem%20Port%20-%202026-07-21.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Reporters Subsystem Port - 2026-07-21.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Reporters%20Subsystem%20Port%20-%202026-07-21.md). Edit it there; changes made in the wiki are overwritten._

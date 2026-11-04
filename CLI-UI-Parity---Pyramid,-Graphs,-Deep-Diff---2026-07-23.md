@@ -57,4 +57,4 @@ Separately, two API endpoints existed but were never called from the UI: `GET /a
 
 ---
 
-_Generated from [`docs/Archive/CLI-UI Parity - Pyramid, Graphs, Deep Diff - 2026-07-23.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/CLI-UI%20Parity%20-%20Pyramid%2C%20Graphs%2C%20Deep%20Diff%20-%202026-07-23.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/CLI-UI Parity - Pyramid, Graphs, Deep Diff - 2026-07-23.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/CLI-UI%20Parity%20-%20Pyramid%2C%20Graphs%2C%20Deep%20Diff%20-%202026-07-23.md). Edit it there; changes made in the wiki are overwritten._

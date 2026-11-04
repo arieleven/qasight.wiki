@@ -127,4 +127,4 @@ Before adding templates, read the [Agent Context Guide](Agent-Context-Guide) for
 
 ---
 
-_Generated from [`docs/Archive/AI Prompt Engineering Lab.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/AI%20Prompt%20Engineering%20Lab.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/AI Prompt Engineering Lab.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/AI%20Prompt%20Engineering%20Lab.md). Edit it there; changes made in the wiki are overwritten._

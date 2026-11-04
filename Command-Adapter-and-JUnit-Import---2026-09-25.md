@@ -7,8 +7,8 @@ The first external adopter, CarBiz (an Expo app with a Python/AWS backend), want
 
 ## Decision
 
-1. **New equipment `command`** (`testo_core/frameworks/command_adapter.py`). `args` is the complete argv, run verbatim in `target_repo`. Nothing is injected (these runners have no Allure flag). `TESTO_SHARED_ALLURE_RESULTS_DIR` is still exported for runners that can write Allure JSON themselves. `args` is required at load time. The default tier is `unit`; set `tier:` explicitly for e2e suites.
-2. **New stage key `junit_xml`** (string or list of globs, relative to `target_repo`, valid on every equipment). After the process exits, the executor converts each matching file into one Allure `*-result.json` per `<testcase>` (`testo_core/reporting/junit_import.py`):
+1. **New equipment `command`** (`qasight/frameworks/command_adapter.py`). `args` is the complete argv, run verbatim in `target_repo`. Nothing is injected (these runners have no Allure flag). `TESTO_SHARED_ALLURE_RESULTS_DIR` is still exported for runners that can write Allure JSON themselves. `args` is required at load time. The default tier is `unit`; set `tier:` explicitly for e2e suites.
+2. **New stage key `junit_xml`** (string or list of globs, relative to `target_repo`, valid on every equipment). After the process exits, the executor converts each matching file into one Allure `*-result.json` per `<testcase>` (`qasight/reporting/junit_import.py`):
    - Status: `<failure>` → failed, `<error>` → broken, `<skipped>` → skipped, otherwise passed.
    - `statusDetails` carries the message and a trace capped at 20k characters.
    - `historyId` = sha256(stage name + full name), so trends line up across runs.
@@ -29,7 +29,7 @@ The first external adopter, CarBiz (an Expo app with a Python/AWS backend), want
 
 - `SUPPORTED_FRAMEWORKS` gains `command`, and `Stage` gains `junit_xml` (default `()`, so existing configs are unchanged).
 - Docs updated in the same change: [Architecture Overview](Architecture-Overview) (adapter list), [Deep Dive - Execution Logic](Deep-Dive---Execution-Logic) (post-stage hook), [QA Strategies](QA-Strategies) (config example), `CHANGELOG.md`.
-- Tests: `tests/unit/testo_core/test_command_adapter.py`, 14 cases covering config validation, the adapter, the status and label mapping, malformed, stale and escaping files, and real subprocess stages through `run_stage`.
+- Tests: `tests/unit/qasight/test_command_adapter.py`, 14 cases covering config validation, the adapter, the status and label mapping, malformed, stale and escaping files, and real subprocess stages through `run_stage`.
 
 ## Follow-ups
 
@@ -38,4 +38,4 @@ The first external adopter, CarBiz (an Expo app with a Python/AWS backend), want
 
 ---
 
-_Generated from [`docs/Specs & ADRs/Command Adapter and JUnit Import - 2026-09-25.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Specs%20%26%20ADRs/Command%20Adapter%20and%20JUnit%20Import%20-%202026-09-25.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Specs & ADRs/Command Adapter and JUnit Import - 2026-09-25.md`](https://github.com/arieleven/qasight/blob/main/docs/Specs%20%26%20ADRs/Command%20Adapter%20and%20JUnit%20Import%20-%202026-09-25.md). Edit it there; changes made in the wiki are overwritten._

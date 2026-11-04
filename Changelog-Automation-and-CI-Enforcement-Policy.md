@@ -44,4 +44,4 @@ The `## [0.1.0]` entry was adopted from `sprint-4/publish-and-document` (commit 
 
 ---
 
-_Generated from [`docs/Archive/Changelog Automation and CI Enforcement Policy.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Changelog%20Automation%20and%20CI%20Enforcement%20Policy.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Changelog Automation and CI Enforcement Policy.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Changelog%20Automation%20and%20CI%20Enforcement%20Policy.md). Edit it there; changes made in the wiki are overwritten._

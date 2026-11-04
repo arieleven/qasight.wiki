@@ -9,4 +9,4 @@ This stub exists only to catch old links. Do not edit except to delete once no e
 
 ---
 
-_Generated from [`docs/Archive/SUPERSEDED Phase-1 Foundation Plan.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/SUPERSEDED%20Phase-1%20Foundation%20Plan.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/SUPERSEDED Phase-1 Foundation Plan.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/SUPERSEDED%20Phase-1%20Foundation%20Plan.md). Edit it there; changes made in the wiki are overwritten._

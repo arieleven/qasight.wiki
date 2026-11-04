@@ -74,6 +74,7 @@
 - [Qualflare Follow-ups - 2026-10-26](Qualflare-Follow-ups---2026-10-26)
 - [Quarantine From the UI - 2026-11-01](Quarantine-From-the-UI---2026-11-01)
 - [Specs & ADRs](Specs-and-ADRs)
+- [Rename to QASight - 2026-11-04](Rename-to-QASight---2026-11-04)
 - [Repository Pattern - Database-Agnostic Refactor](Repository-Pattern---Database-Agnostic-Refactor)
 - [Resource Lifecycle Hooks - 2026-10-26](Resource-Lifecycle-Hooks---2026-10-26)
 - [Resource Pools and Leases - 2026-10-26](Resource-Pools-and-Leases---2026-10-26)

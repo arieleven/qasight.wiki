@@ -77,4 +77,4 @@ On failed heavy/external runs, upload:
 
 ---
 
-_Generated from [`docs/Processes & Guides/E2E Harness Operations Guide.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Processes%20%26%20Guides/E2E%20Harness%20Operations%20Guide.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Processes & Guides/E2E Harness Operations Guide.md`](https://github.com/arieleven/qasight/blob/main/docs/Processes%20%26%20Guides/E2E%20Harness%20Operations%20Guide.md). Edit it there; changes made in the wiki are overwritten._

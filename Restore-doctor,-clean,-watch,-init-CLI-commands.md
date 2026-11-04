@@ -41,4 +41,4 @@ Shell completion, top-level `--version`, help-panel grouping/emoji (`rich_help_p
 
 ---
 
-_Generated from [`docs/Archive/Restore doctor, clean, watch, init CLI commands.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Restore%20doctor%2C%20clean%2C%20watch%2C%20init%20CLI%20commands.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Restore doctor, clean, watch, init CLI commands.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Restore%20doctor%2C%20clean%2C%20watch%2C%20init%20CLI%20commands.md). Edit it there; changes made in the wiki are overwritten._

@@ -56,4 +56,4 @@ everything shipped up to then rather than being split across invented historical
 
 ---
 
-_Generated from [`docs/changelog_automation_policy.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/changelog_automation_policy.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/changelog_automation_policy.md`](https://github.com/arieleven/qasight/blob/main/docs/changelog_automation_policy.md). Edit it there; changes made in the wiki are overwritten._

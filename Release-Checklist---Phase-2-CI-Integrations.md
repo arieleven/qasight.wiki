@@ -67,4 +67,4 @@ This is the go/no-go gate before assigning/re-pointing `v1` for the GitHub actio
 
 ---
 
-_Generated from [`docs/Archive/Release Checklist - Phase 2 CI Integrations.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%202%20CI%20Integrations.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Release Checklist - Phase 2 CI Integrations.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%202%20CI%20Integrations.md). Edit it there; changes made in the wiki are overwritten._

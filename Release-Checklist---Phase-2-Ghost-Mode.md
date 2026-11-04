@@ -46,4 +46,4 @@ This checklist is the release gate for Ghost Mode CI auto-detection, non-interac
 
 ---
 
-_Generated from [`docs/Archive/Release Checklist - Phase 2 Ghost Mode.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%202%20Ghost%20Mode.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Release Checklist - Phase 2 Ghost Mode.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%202%20Ghost%20Mode.md). Edit it there; changes made in the wiki are overwritten._

@@ -41,7 +41,7 @@ Severity is how much the item costs a user who looks at the page every day, not 
 
 ### U1 High: the Cycles grid shows no result
 
-![Cycles grid: nine cards with name, description, stage count and a Run button, no status](https://raw.githubusercontent.com/taltal-beep/testosterone/main/docs/assets/ui-review-2026-10-31/cycles.png)
+![Cycles grid: nine cards with name, description, stage count and a Run button, no status](https://raw.githubusercontent.com/arieleven/qasight/main/docs/assets/ui-review-2026-10-31/cycles.png)
 
 Nine cards, and a cycle that has been red for four runs looks exactly like one that is green. The only data on a card is the stage count and the equipment, which never change. The one coloured element is the `Run` button, so the page reads as a launcher, while most of the time the user comes here to ask "which of these is red?".
 
@@ -50,7 +50,7 @@ Nine cards, and a cycle that has been red for four runs looks exactly like one t
 
 ### U2 High: Compare hides the regressed tests
 
-![Compare page with four annotations: counts that are not links, two identical performance rows, the test-level section collapsed, and the highlights list](https://raw.githubusercontent.com/taltal-beep/testosterone/main/docs/assets/ui-review-2026-10-31/compare.png)
+![Compare page with four annotations: counts that are not links, two identical performance rows, the test-level section collapsed, and the highlights list](https://raw.githubusercontent.com/arieleven/qasight/main/docs/assets/ui-review-2026-10-31/compare.png)
 
 The question Compare answers is "which tests regressed?". The page shows the count (`3 regressions`) at the top as a pill that goes nowhere, then Outcome mix, Reliability, Performance and Per-stage health, all totals, and only then `Test-Level Changes`, collapsed, with a caption about artifact snapshots. The user has to scroll past four cards and click to see the three test names. On a phone that is two screens.
 
@@ -70,11 +70,11 @@ The `Highlights` card on Compare and the top highlights on the dashboard read:
 Five lines, two of them the same number under two names, milliseconds with two decimals, "1 tests", and "health percentage" on a product that now calls this pass rate. This is the one card that is meant to be read aloud in a standup, and it is the least readable thing on the page.
 
 **Fix:** format in `delta_service._build_highlights`: durations through the same rule the UI uses (`6.9 s`, `265 ms`), counts with the right plural ("1 more test passed", "5 more tests failed"), pass rate as "Pass rate up 3.8 points", and skip `Metrics duration` when its delta equals the wall-duration delta. Five lines becomes three.
-**Where:** `testo_core/services/delta_service.py` lines 273 to 294, with the contract tests that pin the strings. Fixed in the polish pull request that accompanies this note.
+**Where:** `qasight/services/delta_service.py` lines 273 to 294, with the contract tests that pin the strings. Fixed in the polish pull request that accompanies this note.
 
 ### U4 Medium: every run has the same label
 
-![Dashboard with three annotations: eight runs with the same label, five of 26 tests marked slower, the TESTO wordmark](https://raw.githubusercontent.com/taltal-beep/testosterone/main/docs/assets/ui-review-2026-10-31/dashboard.png)
+![Dashboard with three annotations: eight runs with the same label, five of 26 tests marked slower, the TESTO wordmark](https://raw.githubusercontent.com/arieleven/qasight/main/docs/assets/ui-review-2026-10-31/dashboard.png)
 
 Runs are labelled `cycle · Oct 31 10:33`, to the minute, with the short id in monospace as the only thing that tells two runs apart. Eight runs on the dashboard carry four distinct labels. Runs in CI land minutes apart, so this is the normal case, not a test artifact. The id is the least human thing on the row and it is doing all the work.
 
@@ -83,14 +83,14 @@ Runs are labelled `cycle · Oct 31 10:33`, to the minute, with the short id in m
 
 ### U5 Medium: the breadcrumb never names the thing
 
-The breadcrumb is always `Testo / Section`: on the `web` cycle page it says `Testo / Cycles`, on a run `Testo / Runs`, on a test `Testo / Cycles`. The back link on a run says `Back to runs`, so a user who arrived from a cycle page loses the cycle. And `Testo` is not the product's name: the name decision of 2026-10-26 kept "Testosterone", and the README, PyPI and docs say so.
+The breadcrumb is always `Testo / Section`: on the `web` cycle page it says `Testo / Cycles`, on a run `Testo / Runs`, on a test `Testo / Cycles`. The back link on a run says `Back to runs`, so a user who arrived from a cycle page loses the cycle. And `Testo` is not the product's name: the name decision of 2026-10-26 kept "QASight", and the README, PyPI and docs say so.
 
 **Fix:** `Cycles / web`, `Cycles / web / test_search_pagination`, `Runs / web · Oct 31 10:33`, each segment a link. The cycle and test names are in the URL, so the shell can do this without loading data; the run label needs the run, so the run page passes it up or the crumb shows the short id. Fixed for the path-based cases in the polish pull request.
 **Where:** `frontend/src/app/AppShell.tsx` (`sectionLabel`).
 
 ### U6 Medium: the test page's charts are not finished
 
-![Test page with three annotations: a duration chart a third of the card wide, six identical blue blocks under Flakiness over time, lowercase status pills](https://raw.githubusercontent.com/taltal-beep/testosterone/main/docs/assets/ui-review-2026-10-31/test-page.png)
+![Test page with three annotations: a duration chart a third of the card wide, six identical blue blocks under Flakiness over time, lowercase status pills](https://raw.githubusercontent.com/arieleven/qasight/main/docs/assets/ui-review-2026-10-31/test-page.png)
 
 - `Duration` draws seven bars in the left third of the card, with a y-axis of two ticks, no x labels and no link from a bar to its run. The caption `Median 970 ms` is the only readable number.
 - `Flakiness over time` is six identical blue blocks after a short stub. There is no axis, no value, no colour change; the sentence under it says 100 % and the blocks say nothing. A reader cannot tell if this is a chart or a loading skeleton.
@@ -106,13 +106,13 @@ With durations jittered uniformly between 50 ms and 1.5 s, 15 of the 26 `web` te
 The jitter in this data is wider than most suites show, so the threshold may be fine on real runs. This is handed to the bug thread to check against `fake-api` history; the design fix stands either way.
 
 **Fix:** cap the list at three with "and N more" linking to the cycle page's `Got slower` section; show the test's median next to the delta ("+524 ms on 760 ms"), so a reader can judge it; sort by absolute delta, not percent, so a 300 ms change on a 400 ms test does not outrank a 2 s change on a 10 s test.
-**Where:** `frontend/src/features/dashboard/NeedsAttention.tsx`, `frontend/src/features/cycles/CycleTestsCard.tsx`, `testo_core/services/test_history.py` (noise floor).
+**Where:** `frontend/src/features/dashboard/NeedsAttention.tsx`, `frontend/src/features/cycles/CycleTestsCard.tsx`, `qasight/services/test_history.py` (noise floor).
 
 ### U8 Medium: cards that judge, and cards that are empty
 
-![Run page with three annotations: Test mix lecturing a one-tier cycle, an empty Reports card, a breadcrumb that names neither cycle nor run](https://raw.githubusercontent.com/taltal-beep/testosterone/main/docs/assets/ui-review-2026-10-31/run.png)
+![Run page with three annotations: Test mix lecturing a one-tier cycle, an empty Reports card, a breadcrumb that names neither cycle nor run](https://raw.githubusercontent.com/arieleven/qasight/main/docs/assets/ui-review-2026-10-31/run.png)
 
-- `Test mix` on a run page says `Top-heavy` in red and "More end-to-end tests than unit tests: slow and brittle" for a cycle that was ingested with a single `--tier e2e` stage. Every ingested run has one tier, because `testo ingest` takes one `--tier`, so the card scolds the most common kind of run for a shape it cannot have chosen.
+- `Test mix` on a run page says `Top-heavy` in red and "More end-to-end tests than unit tests: slow and brittle" for a cycle that was ingested with a single `--tier e2e` stage. Every ingested run has one tier, because `qasight ingest` takes one `--tier`, so the card scolds the most common kind of run for a shape it cannot have chosen.
 - `Reports` shows a card whose whole content is "No reports for this run." Same for `Stages (1)` on a recorded cycle's page, which repeats the one stage name the header already implies.
 
 **Fix:** hide Test mix when the run has one tier, or make it informational (no colour, no verdict) and keep the verdict for runs with two or more tiers; fold "No reports" into the `Details` key-value list as a row, and drop the `Stages` card on history-only cycles.
@@ -120,13 +120,13 @@ The jitter in this data is wider than most suites show, so the threshold may be 
 
 ### U9 Low: the phone menu lets the page show through
 
-![Phone menu open: the dashboard text is faintly visible through the navigation panel](https://raw.githubusercontent.com/taltal-beep/testosterone/main/docs/assets/ui-review-2026-10-31/menu.png)
+![Phone menu open: the dashboard text is faintly visible through the navigation panel](https://raw.githubusercontent.com/arieleven/qasight/main/docs/assets/ui-review-2026-10-31/menu.png)
 
 The disclosure menu is 95 % navy with a backdrop blur. In Chromium headless the blur does not render and the dashboard's headings show through the menu; on a phone that can't do `backdrop-filter` it is the same. Fixed in the polish pull request by making the panel opaque.
 
 ### U10 Low: `health 96 %` on Runs, `96 % passed` on the dashboard
 
-![Runs list: each row ends with "health 96%"](https://raw.githubusercontent.com/taltal-beep/testosterone/main/docs/assets/ui-review-2026-10-31/runs.png)
+![Runs list: each row ends with "health 96%"](https://raw.githubusercontent.com/arieleven/qasight/main/docs/assets/ui-review-2026-10-31/runs.png)
 
 Since #191 "health" is the project score and the per-run figure is the pass rate, which the dashboard and the run page already say. The Runs list still prints `health 96%`. Fixed in the polish pull request.
 
@@ -152,7 +152,7 @@ Opening `Artifacts` on a run prints 29 paths, 26 of them `e2e/allure-results/jun
 The navy glass theme is well done and nothing on it is wrong. Three things about it are decisions rather than defects, and they are Taltal's:
 
 - **Dark only.** Most CI dashboards offer both. Teams that run light-mode IDEs will screenshot a black box into a light Slack. Tokens already live in `tailwind.config.ts`, so a light theme is a second palette, not a rewrite. Proposal only.
-- **The `TESTO` wordmark.** The sidebar and top bar say `TESTO`; everything else says Testosterone. One name.
+- **The `TESTO` wordmark.** The sidebar and top bar say `TESTO`; everything else says QASight. One name.
 - **The syringes.** The background art (vials, a syringe, a steroid molecule) is a good joke at low opacity behind data. On the Quick run, Try and Resources pages, where there is no data, it is the whole screen, and the joke is what a manager sees in a screenshot. Lower its opacity on empty pages, or swap those pages to the molecule only.
 
 ## What the polish pull request does
@@ -167,4 +167,4 @@ Small, safe, no behaviour change beyond labels: U3 (highlight sentences), U5 (br
 
 ---
 
-_Generated from [`docs/Specs & ADRs/UI Design Review - 2026-10-31.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Specs%20%26%20ADRs/UI%20Design%20Review%20-%202026-10-31.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Specs & ADRs/UI Design Review - 2026-10-31.md`](https://github.com/arieleven/qasight/blob/main/docs/Specs%20%26%20ADRs/UI%20Design%20Review%20-%202026-10-31.md). Edit it there; changes made in the wiki are overwritten._

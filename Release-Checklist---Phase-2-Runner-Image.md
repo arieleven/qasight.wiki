@@ -42,4 +42,4 @@ This checklist gates publication of the `uqo-runner` prebuilt image used by CI a
 
 ---
 
-_Generated from [`docs/Archive/Release Checklist - Phase 2 Runner Image.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%202%20Runner%20Image.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Release Checklist - Phase 2 Runner Image.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%202%20Runner%20Image.md). Edit it there; changes made in the wiki are overwritten._

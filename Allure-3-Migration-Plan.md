@@ -44,7 +44,7 @@ flowchart TB
 
 | Topic | Note |
 |-------|------|
-| CLI flags & `testo report` | [Command Reference § `testo report`](Command-Reference#testo-report) |
+| CLI flags & `testo report` | [Command Reference § `testo report`](Command-Reference#qasight-report) |
 | Exit codes & Allure missing | [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes) |
 | Post-run reporters | [QA Strategies § Post-run reporters](QA-Strategies#reporters-after-run) |
 | UQO compose stack (today) | `ARCHITECTURE.md`, `docker-compose.yml` |
@@ -369,4 +369,4 @@ Per `.cursorrules`, any CLI/error-code change must update:
 
 ---
 
-_Generated from [`docs/Archive/Allure 3 Migration Plan.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Allure%203%20Migration%20Plan.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Allure 3 Migration Plan.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Allure%203%20Migration%20Plan.md). Edit it there; changes made in the wiki are overwritten._

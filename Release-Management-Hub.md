@@ -18,4 +18,4 @@ Related: [Index](Home), [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup), [QA Strate
 
 ---
 
-_Generated from [`docs/Archive/Release Management Hub.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Release%20Management%20Hub.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Release Management Hub.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Release%20Management%20Hub.md). Edit it there; changes made in the wiki are overwritten._

@@ -1,15 +1,15 @@
 
 # Agent Context Guide
 
-Map for AI coding agents working on Testosterone (`testo-core`, CLI `testo`): which note to read before touching what, so you don't have to scan the whole codebase. Adopting Testosterone in another project instead? Use the [Setup Prompts](Setup-Prompts).
+Map for AI coding agents working on QASight (`qasight`, CLI `qasight`): which note to read before touching what, so you don't have to scan the whole codebase. Adopting QASight in another project instead? Use the [Setup Prompts](Setup-Prompts).
 
 ## Where to look
 
 * **Architecture & flow:** [System Diagram](System-Diagram) is the one-picture view. Before changing execution logic, runtime state or core modules, read [Architecture Overview](Architecture-Overview) and [Deep Dive - Execution Logic](Deep-Dive---Execution-Logic). Don't guess the lifecycle phases.
-* **CLI changes:** before adding or changing a command, flag or exit code, read [Command Reference](Command-Reference) and [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes). `tests/contract/testo_core/test_cli_docs_drift.py` fails if the reference documents a command that doesn't exist. A new `testosterone.yaml` key also goes in `testo_core/config/json_schema.py` (then run `python scripts/export_config_schema.py`).
+* **CLI changes:** before adding or changing a command, flag or exit code, read [Command Reference](Command-Reference) and [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes). `tests/contract/qasight/test_cli_docs_drift.py` fails if the reference documents a command that doesn't exist. A new `qasight.yaml` key also goes in `qasight/config/json_schema.py` (then run `python scripts/export_config_schema.py`).
 * **CI and releases:** [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup), [QA Strategies § CI and streaming output](QA-Strategies#ci-and-streaming-output), and the publishing guides ([PyPI](Publishing-to-PyPI), [Docker images](Publishing-Docker-Images), [Artifactory](Publishing-to-Artifactory)).
-* **Team server and `testo ingest`:** [Team Server](Team-Server) and [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22). `Dockerfile.testo-server`, `deploy/server/` and `scripts/team_server_smoke.sh` change together. Where a stage's process runs (host or the container runner service) is `testo_core/engine/backends/`; read [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24) before touching it or `Dockerfile.testo-runner-service`.
-* **Resource pools and `testo lease`:** [Shared Resource Pools](Shared-Resource-Pools) and [Resource Pools and Leases - 2026-10-26](Resource-Pools-and-Leases---2026-10-26). Code in `testo_core/resources/`, the API in `testo_api/routes/resources.py`.
+* **Team server and `qasight ingest`:** [Team Server](Team-Server) and [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22). `Dockerfile.qasight-server`, `deploy/server/` and `scripts/team_server_smoke.sh` change together. Where a stage's process runs (host or the container runner service) is `qasight/engine/backends/`; read [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24) before touching it or `Dockerfile.qasight-runner-service`.
+* **Resource pools and `qasight lease`:** [Shared Resource Pools](Shared-Resource-Pools) and [Resource Pools and Leases - 2026-10-26](Resource-Pools-and-Leases---2026-10-26). Code in `qasight/resources/`, the API in `qasight_api/routes/resources.py`.
 * **Pages demo:** [GitLab Pages Demo](GitLab-Pages-Demo) (covers GitHub Pages too).
 * **Reporting:** [QA Strategies § How results are logged and surfaced](QA-Strategies#how-results-are-logged-and-surfaced) and the reporter section of [Command Reference](Command-Reference).
 * **E2E harness:** [E2E Harness Operations Guide](E2E-Harness-Operations-Guide).
@@ -32,4 +32,4 @@ The full conventions (frontmatter, ingest / query / lint, the log) are in the [v
 
 ---
 
-_Generated from [`docs/Prompts & Snippets/Agent Context Guide.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Prompts%20%26%20Snippets/Agent%20Context%20Guide.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Prompts & Snippets/Agent Context Guide.md`](https://github.com/arieleven/qasight/blob/main/docs/Prompts%20%26%20Snippets/Agent%20Context%20Guide.md). Edit it there; changes made in the wiki are overwritten._

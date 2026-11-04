@@ -206,4 +206,4 @@ See [V1 Release Roadmap](V1-Release-Roadmap) for the full task breakdown with 11
 
 ---
 
-_Generated from [`docs/Archive/Project Audit - 2026-06-24.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Project%20Audit%20-%202026-06-24.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Project Audit - 2026-06-24.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Project%20Audit%20-%202026-06-24.md). Edit it there; changes made in the wiki are overwritten._

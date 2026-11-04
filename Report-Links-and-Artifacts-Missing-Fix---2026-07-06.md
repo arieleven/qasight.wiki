@@ -33,4 +33,4 @@ Verified via CLI (`testo run --cycle sample-all-frameworks`, repeated) and live 
 
 ---
 
-_Generated from [`docs/Archive/Report Links and Artifacts Missing Fix - 2026-07-06.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Report%20Links%20and%20Artifacts%20Missing%20Fix%20-%202026-07-06.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Report Links and Artifacts Missing Fix - 2026-07-06.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Report%20Links%20and%20Artifacts%20Missing%20Fix%20-%202026-07-06.md). Edit it there; changes made in the wiki are overwritten._

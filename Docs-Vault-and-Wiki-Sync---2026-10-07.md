@@ -7,14 +7,14 @@ The project's notes existed in three places that drifted apart: `docs/` in the r
 
 ## Decision
 
-Introduced in [#86](https://github.com/taltal-beep/testosterone/pull/86), on top of the vault restructure in [#74](https://github.com/taltal-beep/testosterone/pull/74):
+Introduced in [#86](https://github.com/arieleven/qasight/pull/86), on top of the vault restructure in [#74](https://github.com/arieleven/qasight/pull/74):
 
 | Change | Where |
 |--------|-------|
 | `docs/` is the one source; the vault and the wiki are views of it | [Vault schema § Sync](CLAUDE#sync) |
 | A schema for the vault: layers, frontmatter, writing rules, ingest / query / lint / log | [Vault schema](CLAUDE) |
 | Frontmatter (`type`, `status`, `created`, `updated`) on every note; append-only [log](log) | every note |
-| `scripts/docs_vault.py lint` checks frontmatter, broken links, wikilinks, orphans and stale `updated` dates; runs in CI and as a contract test | `scripts/docs_vault.py`, `tests/contract/testo_core/test_docs_vault.py` |
+| `scripts/docs_vault.py lint` checks frontmatter, broken links, wikilinks, orphans and stale `updated` dates; runs in CI and as a contract test | `scripts/docs_vault.py`, `tests/contract/qasight/test_docs_vault.py` |
 | `.github/workflows/wiki-sync.yml` regenerates the wiki from `docs/` on every push to `main` that touches the vault | [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup) |
 | Six "second brain" rules in the root `CLAUDE.md`: vault first, docs in sync, point don't paste, architectural consistency, document significant work, archive don't rewrite | `CLAUDE.md` |
 
@@ -29,4 +29,4 @@ The wiki export flattens note paths into page names (`Specs & ADRs/README.md` be
 
 ---
 
-_Generated from [`docs/Specs & ADRs/Docs Vault and Wiki Sync - 2026-10-07.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Specs%20%26%20ADRs/Docs%20Vault%20and%20Wiki%20Sync%20-%202026-10-07.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Specs & ADRs/Docs Vault and Wiki Sync - 2026-10-07.md`](https://github.com/arieleven/qasight/blob/main/docs/Specs%20%26%20ADRs/Docs%20Vault%20and%20Wiki%20Sync%20-%202026-10-07.md). Edit it there; changes made in the wiki are overwritten._

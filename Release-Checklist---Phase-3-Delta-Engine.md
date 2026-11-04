@@ -53,4 +53,4 @@ Confirm these documents are updated and internally consistent:
 
 ---
 
-_Generated from [`docs/Archive/Release Checklist - Phase 3 Delta Engine.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%203%20Delta%20Engine.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Release Checklist - Phase 3 Delta Engine.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%203%20Delta%20Engine.md). Edit it there; changes made in the wiki are overwritten._

@@ -64,4 +64,4 @@ Ensure these are updated and internally consistent:
 
 ---
 
-_Generated from [`docs/Archive/Release Checklist - Phase 4 AI and Failure Analysis.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%204%20AI%20and%20Failure%20Analysis.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Release Checklist - Phase 4 AI and Failure Analysis.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Release%20Checklist%20-%20Phase%204%20AI%20and%20Failure%20Analysis.md). Edit it there; changes made in the wiki are overwritten._

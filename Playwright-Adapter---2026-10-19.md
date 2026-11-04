@@ -9,7 +9,7 @@ Playwright already ran as a `command` stage, but only if the user knew to add `-
 
 ## Decision
 
-- `equipment: playwright` maps to `PlaywrightAdapter` (`testo_core/frameworks/playwright_adapter.py`). It runs `npx playwright test <args>` and adds `--reporter=list,junit,html` and `--workers=N`, each only when `args` don't already set it.
+- `equipment: playwright` maps to `PlaywrightAdapter` (`qasight/frameworks/playwright_adapter.py`). It runs `npx playwright test <args>` and adds `--reporter=list,junit,html` and `--workers=N`, each only when `args` don't already set it.
 - Two optional adapter hooks, read with `getattr` by the executor so other adapters are unaffected:
   - `stage_env(target_repo=, results_dir=)` returns env that depends on the stage's paths. Playwright uses it for `PLAYWRIGHT_JUNIT_OUTPUT_FILE`, `PLAYWRIGHT_HTML_OUTPUT_DIR` (the stage's artifacts dir) and `PLAYWRIGHT_HTML_OPEN=never`. The stage's own `extra_env` still wins.
   - `default_junit_xml` gives the JUnit globs to import when the stage sets no `junit_xml`. The import is the same one `command` stages use ([Command Adapter and JUnit Import](Command-Adapter-and-JUnit-Import---2026-09-25)).
@@ -18,12 +18,12 @@ Playwright already ran as a `command` stage, but only if the user knew to add `-
 
 ## Consequences
 
-- The target project installs `@playwright/test` and its browsers itself; Testosterone adds no Node dependency.
+- The target project installs `@playwright/test` and its browsers itself; QASight adds no Node dependency.
 - `workers` (default 4) overrides `workers` in `playwright.config`. Put `--workers` in `args` to keep the config's value.
 - The JUnit file is written to `test-results/testo-junit.xml` in the target repo, Playwright's own output folder, which projects usually ignore already.
 
-Usage: [Architecture Overview § frameworks](Architecture-Overview#testo_coreframeworks).
+Usage: [Architecture Overview § frameworks](Architecture-Overview#qasightframeworks).
 
 ---
 
-_Generated from [`docs/Specs & ADRs/Playwright Adapter - 2026-10-19.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Specs%20%26%20ADRs/Playwright%20Adapter%20-%202026-10-19.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Specs & ADRs/Playwright Adapter - 2026-10-19.md`](https://github.com/arieleven/qasight/blob/main/docs/Specs%20%26%20ADRs/Playwright%20Adapter%20-%202026-10-19.md). Edit it there; changes made in the wiki are overwritten._

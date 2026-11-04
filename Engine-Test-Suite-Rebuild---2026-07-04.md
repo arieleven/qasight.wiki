@@ -29,4 +29,4 @@ Both fixes are locked by `tests/contract/testo_core/test_exit_code_contract.py`.
 
 ---
 
-_Generated from [`docs/Archive/Engine Test Suite Rebuild - 2026-07-04.md`](https://github.com/taltal-beep/testosterone/blob/main/docs/Archive/Engine%20Test%20Suite%20Rebuild%20-%202026-07-04.md). Edit it there; changes made in the wiki are overwritten._
+_Generated from [`docs/Archive/Engine Test Suite Rebuild - 2026-07-04.md`](https://github.com/arieleven/qasight/blob/main/docs/Archive/Engine%20Test%20Suite%20Rebuild%20-%202026-07-04.md). Edit it there; changes made in the wiki are overwritten._
