@@ -3,7 +3,7 @@
 
 [Architecture Overview](Architecture-Overview)
 
-This note maps how **Testo** (`qasight run`) initializes a test session, executes it stage-by-stage on the host, preserves state, and tears down. It is the implementation companion to [Architecture Overview](Architecture-Overview) and [QA Strategies](QA-Strategies).
+This note maps how **QASight** (`qasight run`) initializes a test session, executes it stage-by-stage on the host, preserves state, and tears down. It is the implementation companion to [Architecture Overview](Architecture-Overview) and [QA Strategies](QA-Strategies).
 
 Every run uses **host subprocesses** — no Docker. The Docker-based execution stack (the project's original "UQO" design) that existed until v1.1 is summarized at the end.
 

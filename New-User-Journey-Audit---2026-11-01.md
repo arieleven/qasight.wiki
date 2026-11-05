@@ -27,7 +27,7 @@ Two small bugs found on the way, worth fixing whatever is picked: the header tha
 
 - **By hand:** read the README, find the right path for their runner, decide between `pytest --qasight`, `qasight ingest`, `qasight run` and `qasight init`.
 - **Already automated:** the [`/try`](https://arieleven.github.io/qasight/try) page reads a JUnit file in the browser; the live demo; `qasight demo` records eight sample runs and opens the UI.
-- **Friction:** four ways in, and the one that does the most for you (`qasight init`) isn't among the first three the README shows. The UI's first-run guide (`frontend/src/features/dashboard/DashboardPage.tsx`) says `qasight config init` and greets with "Welcome to Testo" (the name stays QASight). The `/try` page ends with an ingest snippet, not "set this up for my repository". [Setup Prompts](Setup-Prompts) don't mention `qasight init`.
+- **Friction:** four ways in, and the one that does the most for you (`qasight init`) isn't among the first three the README shows. The UI's first-run guide (`frontend/src/features/dashboard/DashboardPage.tsx`) says `qasight config init` and greets with "Welcome to QASight" (the name stays QASight). The `/try` page ends with an ingest snippet, not "set this up for my repository". [Setup Prompts](Setup-Prompts) don't mention `qasight init`.
 - **Proposals:**
   - **D1 (High, S).** Make `qasight init` the headline everywhere: README hero and Quickstart, Getting Started step 1, the first-run guide, Setup Prompts (the prompt becomes "run `qasight init --dry-run`, check it, then `qasight init`").
   - **D2 (Med, S).** On `/try`, after a file is read: a "Get this on every pull request" card with `pipx run --spec qasight qasight init` (or the `pip install` pair) and the workflow `qasight init` would write.
@@ -112,7 +112,7 @@ Two small bugs found on the way, worth fixing whatever is picked: the header tha
 - **Already automated:** the server image with the UI built in, schema migrations at startup, history retention, a protected-reads default, login throttling, a queued-run table, the runner service, a CI smoke test of the whole compose file.
 - **Friction:** every item in "by hand" is a separate page section; a small team without an ops person stops at HTTPS.
 - **Proposals:**
-  - **T1 (Med, M).** `qasight server init [--domain testo.example.com]`: writes `docker-compose.yml` and `.env` with a generated token, an optional Caddy service that gets a certificate on its own, the first admin from `TESTO_ADMIN_USER` / `TESTO_ADMIN_PASSWORD` on first start, and prints the CI lines to paste (or sets them with `gh`, C2).
+  - **T1 (Med, M).** `qasight server init [--domain qasight.example.com]`: writes `docker-compose.yml` and `.env` with a generated token, an optional Caddy service that gets a certificate on its own, the first admin from `TESTO_ADMIN_USER` / `TESTO_ADMIN_PASSWORD` on first start, and prints the CI lines to paste (or sets them with `gh`, C2).
   - **T2 (Med, S, after #248).** A backup service in the compose file running `qasight backup` nightly with a kept count.
   - **T3 (Low, S).** Fix the stale "Limits today" bullet in [Team Server](Team-Server).
 
