@@ -223,6 +223,10 @@ New ADR [Rename to QASight - 2026-11-04](Rename-to-QASight---2026-11-04), linked
 
 New ADR [QASight Logo - 2026-11-05](QASight-Logo---2026-11-05) (the eye and name, rendered by `scripts/render_logo.js`), linked from the Specs README and the docs site menu.
 
+## 2026-11-05: added Tidy Cards and Demo Examples
+
+New ADR [Tidy Cards and Demo Examples - 2026-11-05](Tidy-Cards-and-Demo-Examples---2026-11-05): collapsible cards, 3-row lists, and the live demo's marked fake examples.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

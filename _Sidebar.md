@@ -88,6 +88,7 @@
 - [Test Labels, Environments and Releases - 2026-11-02](Test-Labels,-Environments-and-Releases---2026-11-02)
 - [Test Source in AI Summaries - 2026-11-01](Test-Source-in-AI-Summaries---2026-11-01)
 - [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24)
+- [Tidy Cards and Demo Examples - 2026-11-05](Tidy-Cards-and-Demo-Examples---2026-11-05)
 - [UI Design Review - 2026-10-31](UI-Design-Review---2026-10-31)
 - [UI Restyle - 2026-10-19](UI-Restyle---2026-10-19)
 - [UI Review Fixes - 2026-11-01](UI-Review-Fixes---2026-11-01)
