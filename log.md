@@ -219,6 +219,10 @@ New ADR [Lifecycle Fixes - 2026-11-02](Lifecycle-Fixes---2026-11-02) (storage li
 
 New ADR [Rename to QASight - 2026-11-04](Rename-to-QASight---2026-11-04), linked from the Specs README, Publishing to PyPI and the docs site menu. Every current note now says QASight, `qasight` and `qasight.yaml`, with links to `github.com/arieleven/qasight` and `arieleven.github.io/qasight`; archived notes keep the old names.
 
+## 2026-11-05: QASight logo
+
+New ADR [QASight Logo - 2026-11-05](QASight-Logo---2026-11-05) (the eye and name, rendered by `scripts/render_logo.js`), linked from the Specs README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

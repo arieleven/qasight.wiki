@@ -71,6 +71,7 @@
 - [Product Roadmap Work - 2026-10-25](Product-Roadmap-Work---2026-10-25)
 - [Product to Ten - 2026-10-25](Product-to-Ten---2026-10-25)
 - [Project Health - 2026-10-26](Project-Health---2026-10-26)
+- [QASight Logo - 2026-11-05](QASight-Logo---2026-11-05)
 - [Qualflare Follow-ups - 2026-10-26](Qualflare-Follow-ups---2026-10-26)
 - [Quarantine From the UI - 2026-11-01](Quarantine-From-the-UI---2026-11-01)
 - [Specs & ADRs](Specs-and-ADRs)
