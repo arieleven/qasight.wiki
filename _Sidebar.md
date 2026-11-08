@@ -90,6 +90,7 @@
 - [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24)
 - [Tidy Cards and Demo Examples - 2026-11-05](Tidy-Cards-and-Demo-Examples---2026-11-05)
 - [UI Design Review - 2026-10-31](UI-Design-Review---2026-10-31)
+- [UI Polish - 2026-11-08](UI-Polish---2026-11-08)
 - [UI Restyle - 2026-10-19](UI-Restyle---2026-10-19)
 - [UI Review Fixes - 2026-11-01](UI-Review-Fixes---2026-11-01)
 

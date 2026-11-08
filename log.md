@@ -227,6 +227,10 @@ New ADR [QASight Logo - 2026-11-05](QASight-Logo---2026-11-05) (the eye and name
 
 New ADR [Tidy Cards and Demo Examples - 2026-11-05](Tidy-Cards-and-Demo-Examples---2026-11-05): collapsible cards, 3-row lists, and the live demo's marked fake examples.
 
+## 2026-11-08: added UI Polish
+
+New ADR [UI Polish - 2026-11-08](UI-Polish---2026-11-08): the small touches from the Vision UI reference and its licence check, with screenshots in `docs/assets/ui-polish-2026-11-08/`. Linked from the Specs README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

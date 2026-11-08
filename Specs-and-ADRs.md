@@ -61,6 +61,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | Engineering health review: tests, CI, docs accuracy and dependencies, fixes in #222 and ranked proposals | [Engineering Health Review - 2026-10-31](Engineering-Health-Review---2026-10-31) |
 | UI review fixes: cycle results, run labels, Compare test list, test page charts, quieter cards | [UI Review Fixes - 2026-11-01](UI-Review-Fixes---2026-11-01) |
 | Collapsible cards, 3-row lists, made-up examples in the live demo | [Tidy Cards and Demo Examples - 2026-11-05](Tidy-Cards-and-Demo-Examples---2026-11-05) |
+| Small touches from the Vision UI reference: light card edges, KPI icon tiles and health ring, sticky glass top bar, help card, footer; and its MIT licence | [UI Polish - 2026-11-08](UI-Polish---2026-11-08) |
 | Automating the new user journey: setup pull request, fork comments, AI summaries in CI, automatic quarantine, MCP install, backups | [New User Journey Automation - 2026-11-01](New-User-Journey-Automation---2026-11-01) |
 | Lifecycle fixes from the year-two review: storage limits and visibility, runs that die mid-way, token rotation | [Lifecycle Fixes - 2026-11-02](Lifecycle-Fixes---2026-11-02) |
 | The rename from Testosterone (`testo-core`, `testo`) to QASight (`qasight`), and the old names that keep working | [Rename to QASight - 2026-11-04](Rename-to-QASight---2026-11-04) |
