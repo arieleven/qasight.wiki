@@ -239,6 +239,10 @@ New ADR [External Audit Tools - 2026-11-11](External-Audit-Tools---2026-11-11): 
 
 New ADR [Release Scorecard - 2026-11-12](Release-Scorecard---2026-11-12): the `qasight scorecard` tools, scores, scans of any repository and the release gate. Linked from the Index, the Specs README and the docs site menu.
 
+## 2026-11-12: added Release Gate
+
+New ADR [Release Gate - 2026-11-12](Release-Gate---2026-11-12): which third-party checks run on every pull request and which gate a release. Linked from the Specs README and the docs site menu.
+
 ## 2026-11-12: added Scorecard on MegaLinter
 
 New ADR [Scorecard on MegaLinter - 2026-11-12](Scorecard-on-MegaLinter---2026-11-12): MegaLinter as the scorecard's engine and Sonar and Codacy style scores. Linked from the Index, the Specs README and the docs site menu.

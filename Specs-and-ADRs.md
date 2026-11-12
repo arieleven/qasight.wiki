@@ -69,6 +69,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | The rename from Testosterone (`testo-core`, `testo`) to QASight (`qasight`), and the old names that keep working | [Rename to QASight - 2026-11-04](Rename-to-QASight---2026-11-04) |
 | The QASight logo: the eye and the name, where its files come from and how they are rendered | [QASight Logo - 2026-11-05](QASight-Logo---2026-11-05) |
 | External audit tools (gitleaks, pip-audit, Bandit, Semgrep, zizmor, Lighthouse): findings, the fixes, and the checks kept in CI | [External Audit Tools - 2026-11-11](External-Audit-Tools---2026-11-11) |
+| Release gate: fast third-party checks on every pull request, slow ones before every release, PyPI publish blocked without a pass | [Release Gate - 2026-11-12](Release-Gate---2026-11-12) |
 
 Older plans and incident write-ups (Allure 3 migration plan, reporters port, report-links fix, CLI–UI parity, the `doctor`/`clean`/`watch`/`init` restore) are in the [Archive](Archive).
 
