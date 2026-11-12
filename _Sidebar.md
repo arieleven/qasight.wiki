@@ -71,6 +71,7 @@
 - [Phase 5 UI Redesign - Cycles-First Navigation](Phase-5-UI-Redesign---Cycles-First-Navigation)
 - [Playwright Adapter - 2026-10-19](Playwright-Adapter---2026-10-19)
 - [Playwright JSON Import - 2026-10-22](Playwright-JSON-Import---2026-10-22)
+- [Plug and Play - 2026-11-12](Plug-and-Play---2026-11-12)
 - [Plugin API - 2026-10-19](Plugin-API---2026-10-19)
 - [Product Roadmap Work - 2026-10-25](Product-Roadmap-Work---2026-10-25)
 - [Product to Ten - 2026-10-25](Product-to-Ten---2026-10-25)

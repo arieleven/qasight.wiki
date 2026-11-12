@@ -255,6 +255,10 @@ New ADR [Adoption Blockers - 2026-11-12](Adoption-Blockers---2026-11-12) and gui
 
 New ADR [Menu by Question - 2026-11-12](Menu-by-Question---2026-11-12): the UI menu grouped by question, Project health renamed Test health and Scorecard renamed Code quality. Linked from the Specs README and the docs site menu.
 
+## 2026-11-12: added Plug and Play
+
+New ADR [Plug and Play - 2026-11-12](Plug-and-Play---2026-11-12): seven setup-friction fixes in three waves, starting with `qasight init --attach`. Linked from the Index, the Specs README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
