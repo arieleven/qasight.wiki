@@ -12,9 +12,11 @@ Design decisions that still describe the code. The code is the source of truth; 
 | Unified dashboard | [Phase 3 Unified Dashboard Plan](Phase-3-Unified-Dashboard-Plan) |
 | BYOK AI failure summaries | [Phase 4 BYOK and Failure Analysis](Phase-4-BYOK-and-Failure-Analysis) |
 | Cycles-first UI | [Phase 5 UI Redesign - Cycles-First Navigation](Phase-5-UI-Redesign---Cycles-First-Navigation) |
+| Menu grouped by question (Overview, Tests, Releases, Share, Settings); Test health and Code quality named apart | [Menu by Question - 2026-11-12](Menu-by-Question---2026-11-12) |
 | Navy glass look and sidebar | [UI Restyle - 2026-10-19](UI-Restyle---2026-10-19) |
 | One engine, generated API types, blocking type checks | [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06) |
 | Architecture review: read-side scaling, migrations, layering enforcement (proposals only) | [Architecture Review - 2026-10-31](Architecture-Review---2026-10-31) |
+| Adoption blockers: single sign-on, one-click hosting (Render, Helm), the stability promise | [Adoption Blockers - 2026-11-12](Adoption-Blockers---2026-11-12) |
 | Release scorecard: the repo review tools on any repository or version, a 0-100 score per version, compared with the last one, and a release gate | [Release Scorecard - 2026-11-12](Release-Scorecard---2026-11-12) |
 | Scorecard on MegaLinter: MegaLinter runs the linters for any language, scores follow SonarQube (worst security finding) and Codacy (issue density per 1,000 lines), new findings per version | [Scorecard on MegaLinter - 2026-11-12](Scorecard-on-MegaLinter---2026-11-12) |
 | Test labels and issue links, then environments, chosen-test runs and releases (gaps found next to Allure TestOps) | [Test Labels, Environments and Releases - 2026-11-02](Test-Labels,-Environments-and-Releases---2026-11-02) |

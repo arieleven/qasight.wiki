@@ -26,6 +26,7 @@ The notes are plain markdown. They open as an Obsidian vault, and are published 
 - [Setup Snippets](Setup-Snippets): copy-paste CI setup for each runner (pytest, Jest, Vitest, Playwright, Go, .NET, Maven, Gradle, RSpec, PHPUnit) on GitHub Actions, GitLab CI, Jenkins and CircleCI, no config file needed
 - [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup): GitHub Action, GitLab template, runner image, test tiers
 - [Team Server](Team-Server): one shared history for every CI job, with `qasight ingest --server`, the UI and Postgres in Docker
+- [Stability and Deprecation Policy](Stability-and-Deprecation-Policy): what stays stable in 1.x, and how much warning a change gets
 - [Shared Resource Pools](Shared-Resource-Pools): give each parallel worker its own VM, device or test account with `qasight lease`, safely across laptops
 - [E2E Harness Operations Guide](E2E-Harness-Operations-Guide): the external E2E harness
 - [GitLab Pages Demo](GitLab-Pages-Demo): the GitHub and GitLab Pages demo pipeline
@@ -42,6 +43,7 @@ The notes are plain markdown. They open as an Obsidian vault, and are published 
 - [Technical Debt Tracker](Technical-Debt-Tracker): open backlog
 - [Project Review](project-review): whole-repo scorecard (architecture, code, tests, security, docs, CI) and verdict, 2026-10-24
 - [Architecture Review](Architecture-Review---2026-10-31): ranked review of module boundaries, data model, scaling limits and extension points, with proposed next steps, 2026-10-31
+- [Menu by Question](Menu-by-Question---2026-11-12): the UI menu grouped by question (Overview, Tests, Releases, Share, Settings), Test health and Code quality named apart, 2026-11-12
 - [Release Scorecard](Release-Scorecard---2026-11-12): run the repo review tools (security, dependencies, API, web, load, tests) on any repository or version, score it 0-100, compare it with the last version and gate the release, 2026-11-12
 - [Scorecard on MegaLinter](Scorecard-on-MegaLinter---2026-11-12): the scorecard runs MegaLinter on any repository and scores like SonarQube and Codacy, 2026-11-12
 - [Better Flaky Signal](Better-Flaky-Signal---2026-11-01): flaky means passed on retry, mixed results on one commit, or flips on one branch; broken tests kept apart, 2026-11-01

@@ -18,6 +18,7 @@
 - [Publishing to PyPI](Publishing-to-PyPI)
 - [Setup Snippets](Setup-Snippets)
 - [Shared Resource Pools](Shared-Resource-Pools)
+- [Stability and Deprecation Policy](Stability-and-Deprecation-Policy)
 - [Team Server](Team-Server)
 
 **Prompts & Snippets**
@@ -31,6 +32,7 @@
 - [Product Roadmap](Product-Roadmap)
 
 **Specs & ADRs**
+- [Adoption Blockers - 2026-11-12](Adoption-Blockers---2026-11-12)
 - [Affected Test Selection - 2026-10-30](Affected-Test-Selection---2026-10-30)
 - [Alerts Where Developers Look - 2026-10-22](Alerts-Where-Developers-Look---2026-10-22)
 - [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06)
@@ -59,6 +61,7 @@
 - [Library Packaging](Library-Packaging)
 - [Lifecycle Fixes - 2026-11-02](Lifecycle-Fixes---2026-11-02)
 - [MCP Server - 2026-11-01](MCP-Server---2026-11-01)
+- [Menu by Question - 2026-11-12](Menu-by-Question---2026-11-12)
 - [New User Journey Automation - 2026-11-01](New-User-Journey-Automation---2026-11-01)
 - [Open Source Features - 2026-10-19](Open-Source-Features---2026-10-19)
 - [OpenTelemetry Export - 2026-10-30](OpenTelemetry-Export---2026-10-30)

@@ -21,6 +21,10 @@ Where QASight (`qasight`, CLI `qasight`) stands today and what comes next. Open 
 
 ## Next
 
+The current ranked list is [Adoption Blockers - 2026-11-12](Adoption-Blockers---2026-11-12): what keeps teams from picking QASight first, and which of those code can fix (single sign-on, one-click hosting, live results from pytest, the scorecard in pull requests). What stays stable while it changes is in the [Stability and Deprecation Policy](Stability-and-Deprecation-Policy).
+
+Earlier lists, mostly done:
+
 The product-side priorities are the Now / Next / Later roadmap in the [Product Review](product-review) (2026-10-24): failing tests first on the run page, the UI shipped in the wheel (`qasight ui`), a main-branch baseline for diffs and the PR comment, and a per-test page. Since this note was last updated, ingest, the team server, parallel stages (`max_parallel_stages`), the API run queue and the security switches all shipped; see the [Specs & ADRs](Specs-and-ADRs).
 
 The next ranked list is [Feature Gaps and Quick Wins](Feature-Gaps-and-Quick-Wins---2026-10-31) (2026-10-31): sixteen small fixes from a new user's first ten minutes, and fourteen gaps against Trunk, Datadog, ReportPortal, Allure TestOps, Currents and others, led by a better flaky signal, quarantine from the UI, issues for flaky tests and an MCP server. [Paid Features to Offer Free](Paid-Features-to-Offer-Free---2026-10-31) adds what competitors charge for that QASight could give away, led by code coverage history, a weekly digest and redaction before storing. [New User Journey Audit](New-User-Journey-Audit---2026-11-01) (2026-11-01) walks a new user's twelve steps and ranks what could be automated, led by pointing everything at `qasight init`, `qasight init --pr` and browsing CI history without a server.
