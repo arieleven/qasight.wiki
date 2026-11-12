@@ -37,6 +37,7 @@
 - [Alerts Where Developers Look - 2026-10-22](Alerts-Where-Developers-Look---2026-10-22)
 - [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06)
 - [Architecture Review - 2026-10-31](Architecture-Review---2026-10-31)
+- [Automation and Unification - 2026-11-12](Automation-and-Unification---2026-11-12)
 - [BehaveX Reports - 2026-10-21](BehaveX-Reports---2026-10-21)
 - [Better Flaky Signal - 2026-11-01](Better-Flaky-Signal---2026-11-01)
 - [Command Adapter and JUnit Import - 2026-09-25](Command-Adapter-and-JUnit-Import---2026-09-25)
