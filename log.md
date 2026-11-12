@@ -235,6 +235,10 @@ New ADR [UI Polish - 2026-11-08](UI-Polish---2026-11-08): the small touches from
 
 New ADR [External Audit Tools - 2026-11-11](External-Audit-Tools---2026-11-11): what the third-party review tools found and the fixes. Linked from the Specs README and the docs site menu.
 
+## 2026-11-12: added Release Scorecard
+
+New ADR [Release Scorecard - 2026-11-12](Release-Scorecard---2026-11-12): the `qasight scorecard` tools, scores, scans of any repository and the release gate. Linked from the Index, the Specs README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
