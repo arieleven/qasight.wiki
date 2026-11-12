@@ -84,6 +84,7 @@
 - [Run Deletion and Stop - 2026-11-02](Run-Deletion-and-Stop---2026-11-02)
 - [Runner Coverage - 2026-10-26](Runner-Coverage---2026-10-26)
 - [Scale Runs and Stages - 2026-10-24](Scale-Runs-and-Stages---2026-10-24)
+- [Scorecard on MegaLinter - 2026-11-12](Scorecard-on-MegaLinter---2026-11-12)
 - [Security and Install Review - 2026-10-31](Security-and-Install-Review---2026-10-31)
 - [Switchable Team Features - 2026-10-24](Switchable-Team-Features---2026-10-24)
 - [Test Delivery Metrics - 2026-11-02](Test-Delivery-Metrics---2026-11-02)

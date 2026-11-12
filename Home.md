@@ -43,6 +43,7 @@ The notes are plain markdown. They open as an Obsidian vault, and are published 
 - [Project Review](project-review): whole-repo scorecard (architecture, code, tests, security, docs, CI) and verdict, 2026-10-24
 - [Architecture Review](Architecture-Review---2026-10-31): ranked review of module boundaries, data model, scaling limits and extension points, with proposed next steps, 2026-10-31
 - [Release Scorecard](Release-Scorecard---2026-11-12): run the repo review tools (security, dependencies, API, web, load, tests) on any repository or version, score it 0-100, compare it with the last version and gate the release, 2026-11-12
+- [Scorecard on MegaLinter](Scorecard-on-MegaLinter---2026-11-12): the scorecard runs MegaLinter on any repository and scores like SonarQube and Codacy, 2026-11-12
 - [Better Flaky Signal](Better-Flaky-Signal---2026-11-01): flaky means passed on retry, mixed results on one commit, or flips on one branch; broken tests kept apart, 2026-11-01
 - [Quarantine From the UI](Quarantine-From-the-UI---2026-11-01): a Quarantine button and `qasight quarantine`, a list the server keeps, applied to `qasight run`, `qasight ingest` and `pytest --qasight`, released after clean runs, 2026-11-01
 - [Importer and Integration Bug Hunt](Importer-and-Integration-Bug-Hunt---2026-10-31): ranked bugs found by feeding the importers malformed and real-tool reports, and in the Action, PR comment, alerts, OTel, affected selection and plugins, with fixes and proposals, 2026-10-31

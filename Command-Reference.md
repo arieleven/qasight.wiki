@@ -553,6 +553,8 @@ qasight scorecard tools --off semgrep --on locust
 | `--url`, `--openapi` | A running copy of the app: adds ZAP (through Docker), Lighthouse, axe and a 20-second k6 run; the schema adds Schemathesis |
 | `--tools a,b` | Run only these tools, switched on or not |
 | `--timeout` | Seconds each tool may run (default `900`) |
+| `--no-new` | On `scan` and `show`: fail the gate when the version has a high or critical finding the previous version didn't (same rule and file) |
+| `--megalinter-image IMAGE` | On `scan`: the MegaLinter image to run (default: the flavor for the main language, `ghcr.io/oxsecurity/megalinter-<flavor>:v9`; env `QASIGHT_MEGALINTER_IMAGE`) |
 | `--ignore FILE` | On `scan` and `import`: accepted findings to leave out of the score. Default: `scorecard-ignore.yml` in the scanned repository (`scan`) or the current folder (`import`). Format in [Release Scorecard](Release-Scorecard---2026-11-12#follow-up-fixes-from-the-first-outside-run). Exit `2` for a bad file |
 | `import TOOL FILE` | Record a report a tool already wrote (`qasight scorecard tools` lists what each reads). Exit `2` when the file isn't that tool's report |
 | `show` | A version's scorecard (default: the last project scored, its newest version) as `--format text`, `markdown` or `json`, or `-o FILE` |
@@ -560,7 +562,7 @@ qasight scorecard tools --off semgrep --on locust
 | `tools [--on a,b] [--off c] [--reset] [--json]` | List the tools: on or off, installed here, what they read. Switching one off makes scans skip it and leaves it out of the score |
 | `--server URL` | On `scan` and `import`: send the results to a [team server](Team-Server) (default `$TESTO_SERVER_URL`, token `$TESTO_API_TOKEN`) |
 
-The scan keeps its **coverage**, how many of the tools that fit the repository ran; under half, the grade is capped at C (`scan`, `show` and the UI say so). `scan`, `import` and `show` print which history database they use. Versions compare by number when every version of the project is one (`1.10.0` after `1.9.0`), else by when each was first scored. Exit `2` for a bad target, tool or file, `1` when no tool produced a result or the gate fails, `3` when a server can't be reached. API: `GET /api/v1/scorecard` (`?project=&version=`), `/scorecard/projects`, `/scorecard/markdown`, `GET` and `PUT /scorecard/tools/{id}`, `POST /scorecard/results`, `POST /scorecard/scans` and `GET /scorecard/scans/{id}` (writes need the token or a `runner` account).
+When Docker (or Podman) is installed, `scan` runs **MegaLinter** first and each linter it ran becomes a tool (`megalinter:PYTHON_RUFF`); the built-in scanners it covers are skipped, and run instead when it can't. Scores per category follow SonarQube and Codacy: [Scorecard on MegaLinter](Scorecard-on-MegaLinter---2026-11-12). The scan keeps its **coverage**, how many of the tools that fit the repository ran; under half, the grade is capped at C (`scan`, `show` and the UI say so). `scan`, `import` and `show` print which history database they use. Versions compare by number when every version of the project is one (`1.10.0` after `1.9.0`), else by when each was first scored. Exit `2` for a bad target, tool or file, `1` when no tool produced a result or the gate fails, `3` when a server can't be reached. API: `GET /api/v1/scorecard` (`?project=&version=`), `/scorecard/projects`, `/scorecard/markdown`, `GET` and `PUT /scorecard/tools/{id}`, `POST /scorecard/results`, `POST /scorecard/scans` and `GET /scorecard/scans/{id}` (writes need the token or a `runner` account).
 
 ---
 
