@@ -231,6 +231,10 @@ New ADR [Tidy Cards and Demo Examples - 2026-11-05](Tidy-Cards-and-Demo-Examples
 
 New ADR [UI Polish - 2026-11-08](UI-Polish---2026-11-08): the small touches from the Vision UI reference and its licence check, with screenshots in `docs/assets/ui-polish-2026-11-08/`. Linked from the Specs README and the docs site menu.
 
+## 2026-11-11: added External Audit Tools
+
+New ADR [External Audit Tools - 2026-11-11](External-Audit-Tools---2026-11-11): what the third-party review tools found and the fixes. Linked from the Specs README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
