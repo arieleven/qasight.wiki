@@ -263,6 +263,10 @@ New ADR [Plug and Play - 2026-11-12](Plug-and-Play---2026-11-12): seven setup-fr
 
 New ADR [Automation and Unification - 2026-11-12](Automation-and-Unification---2026-11-12): one flaky rule across every page, release and environment filled in from CI, and the plan for the next waves. Linked from the Specs README and the docs site menu.
 
+## 2026-11-12: added Standards Compliance
+
+New ADR [Standards Compliance - 2026-11-12](Standards-Compliance---2026-11-12): where QASight stands against OpenSSF Best Practices, SLSA, OWASP ASVS, WCAG 2.1 AA and ISO/IEC 25010. Linked from the Specs README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
