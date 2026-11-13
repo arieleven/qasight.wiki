@@ -15,13 +15,15 @@ Where QASight (`qasight`, CLI `qasight`) stands today and what comes next. Open 
 | UI | React + Vite + Tailwind frontend on the FastAPI `/api/v1` API; frontend types generated from the OpenAPI schema ([Phase 5 UI Redesign](Phase-5-UI-Redesign---Cycles-First-Navigation)). The Streamlit prototype was removed |
 | Analytics | Dashboard, run-to-run delta with per-stage and per-test changes ([Delta Comparison Policy](Delta-Comparison-Policy)), test pyramid, flaky test detection ([Open Source Features](Open-Source-Features---2026-10-19)) |
 | AI | Bring-your-own-key failure summaries ([Phase 4 BYOK and Failure Analysis](Phase-4-BYOK-and-Failure-Analysis)) |
-| CI | GitHub Action and GitLab template wrapping `qasight run --ci` ([CI-CD Pipeline Setup](CI-CD-Pipeline-Setup)) |
+| CI | GitHub Action (`uses: arieleven/qasight@v1`) plus GitLab, Jenkins and CircleCI templates; `qasight ci publish` is the one after-run step for all of them (summary, pull request or merge request comment, alerts) ([CI-CD Pipeline Setup](CI-CD-Pipeline-Setup), [Automation and Unification](Automation-and-Unification---2026-11-12)) |
+| Setup | `qasight init --scan`, `--attach` (adds QASight to the workflows that already run tests) and `--per-package` (monorepos), `qasight run -- <command>` with no config, a one-time setup workflow from the GitHub website, `qasight ingest --from-github` for day-one history, `npx qasight` ([Plug and Play](Plug-and-Play---2026-11-12)) |
+| Code quality | `qasight scorecard` scores a repository with MegaLinter and the security scanners, in pull requests and as a release gate; releases carry SBOMs and signed provenance ([Release Gate](Release-Gate---2026-11-12), [Standards Compliance](Standards-Compliance---2026-11-12)) |
 | Demo | A Pages pipeline runs qasight on itself and on the deliberately broken fake-api app, then publishes the React UI as a read-only snapshot ([GitLab Pages Demo](GitLab-Pages-Demo)) |
-| Distribution | 1.2.0 is released: PyPI (`qasight`), GHCR images, and the `v1` Action tag; a GitHub Release publishes all of them ([Publishing to PyPI](Publishing-to-PyPI)) |
+| Distribution | 1.7.0 is the current release: PyPI (`qasight`, plus the `testo-core` compatibility package), GHCR images, the `v1` Action tag and, from 1.7.0, `npx qasight` on npm. A GitHub Release publishes them after the [release gate](Release-Gate---2026-11-12) passes, with CycloneDX SBOMs and signed SLSA provenance ([Publishing to PyPI](Publishing-to-PyPI)) |
 
 ## Next
 
-The current ranked list is [Adoption Blockers - 2026-11-12](Adoption-Blockers---2026-11-12): what keeps teams from picking QASight first, and which of those code can fix (single sign-on, one-click hosting, live results from pytest, the scorecard in pull requests). What stays stable while it changes is in the [Stability and Deprecation Policy](Stability-and-Deprecation-Policy).
+The current ranked list is [Adoption Blockers - 2026-11-12](Adoption-Blockers---2026-11-12): what keeps teams from picking QASight first, and which of those code can fix (single sign-on, one-click hosting, live results from pytest, the scorecard in pull requests). 1.7.0 shipped the items on it that code can fix, together with [Plug and Play](Plug-and-Play---2026-11-12), [Automation and Unification](Automation-and-Unification---2026-11-12) and [Standards Compliance](Standards-Compliance---2026-11-12); the OpenSSF Best Practices badge waits on the maintainer submitting its form. What stays stable while it changes is in the [Stability and Deprecation Policy](Stability-and-Deprecation-Policy).
 
 Earlier lists, mostly done:
 
