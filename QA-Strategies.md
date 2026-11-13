@@ -140,7 +140,7 @@ qasight run --cycle all --tag smoke
 
 ### 2. Selective triggers
 
-Cycles may define a `trigger:` with glob `paths` (and optional Git `since_ref`). Evaluation lives in `qasight/config/triggers.py`:
+Cycles may define a `trigger:` with glob `paths` (and optional Git `since_ref`). Paths are relative to the folder of `qasight.yaml`; `**` spans any number of folders (`api/**`, `**/*.py`). [`qasight init --scan --per-package`](Command-Reference#qasight-init) writes one triggered cycle per package. Evaluation lives in `qasight/config/triggers.py`:
 
 | Mode | Behavior |
 |------|----------|
