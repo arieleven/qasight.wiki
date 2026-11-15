@@ -18,6 +18,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | Architecture review: read-side scaling, migrations, layering enforcement (proposals only) | [Architecture Review - 2026-10-31](Architecture-Review---2026-10-31) |
 | Adoption blockers: single sign-on, one-click hosting (Render, Helm), the stability promise | [Adoption Blockers - 2026-11-12](Adoption-Blockers---2026-11-12) |
 | Release scorecard: the repo review tools on any repository or version, a 0-100 score per version, compared with the last one, and a release gate | [Release Scorecard - 2026-11-12](Release-Scorecard---2026-11-12) |
+| Closed network install: one bundle with wheels and images, registry and AI from the environment, GitLab template with your own image | [Closed Network Install - 2026-11-15](Closed-Network-Install---2026-11-15) |
 | Plug and play: attach to existing CI workflows, `qasight run -- <command>`, setup from GitHub, day-one history, no-Python install, per-package monorepo cycles, Cypress | [Plug and Play - 2026-11-12](Plug-and-Play---2026-11-12) |
 | Scorecard on MegaLinter: MegaLinter runs the linters for any language, scores follow SonarQube (worst security finding) and Codacy (issue density per 1,000 lines), new findings per version | [Scorecard on MegaLinter - 2026-11-12](Scorecard-on-MegaLinter---2026-11-12) |
 | Test labels and issue links, then environments, chosen-test runs and releases (gaps found next to Allure TestOps) | [Test Labels, Environments and Releases - 2026-11-02](Test-Labels,-Environments-and-Releases---2026-11-02) |

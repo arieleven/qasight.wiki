@@ -24,6 +24,8 @@ cd deploy/server
 docker compose up -d          # pulls ghcr.io/arieleven/qasight-server; add --build to build from the checkout
 ```
 
+No internet on the machine? [Closed Network Install](Closed-Network-Install) packs the images and the CLI into one file to carry in.
+
 ### One-click hosting
 
 No machine to run Docker on? [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/arieleven/qasight) reads [`render.yaml`](https://github.com/arieleven/qasight/blob/main/render.yaml) and creates the server from the published image, a Postgres database and a 5 GB disk for run artifacts, with a generated `TESTO_API_TOKEN` (copy it from the service's Environment tab into your CI secrets). It uses Render's paid plans, because free web services there have no disk. Any host that runs a container image and gives it a Postgres URL works the same way: point it at `ghcr.io/arieleven/qasight-server:1`, port `8000`, a volume on `/data`, and set `TESTO_API_TOKEN` and `DATABASE_URL`. Bare `postgres://` and `postgresql://` URLs, which Render, Heroku, Railway and Fly hand out, are used with psycopg 3 as they are.
@@ -66,6 +68,10 @@ Open <http://localhost:8000> and sign in with the token on the `/login` page. Th
 | `POSTGRES_PASSWORD` | `testo` | Database password (internal to the compose network) |
 | `TESTO_SERVER_PORT` | `8000` | Port on the host |
 | `TESTO_SERVER_TAG` | `1` | Image tag to pull |
+| `TESTO_REGISTRY` | `ghcr.io/arieleven` | Where the `qasight-server` (and `qasight-runner-service`) images are pulled from, e.g. your own registry on a network with no internet ([Closed Network Install](Closed-Network-Install)) |
+| `TESTO_POSTGRES_IMAGE` | `postgres:16-alpine` | The Postgres image, for the same reason |
+| `TESTO_NO_UPDATE_CHECK` | unset | `1` stops the server asking PyPI once a day whether a newer qasight is out |
+| `TESTO_AI_PROVIDER`, `TESTO_AI_BASE_URL`, `TESTO_AI_MODEL`, `TESTO_AI_TIMEOUT_S`, `OPENAI_COMPATIBLE_API_KEY` | unset | AI failure summaries set from the environment, winning over the Settings page ([Command Reference § qasight ai](Command-Reference#qasight-ai)); `openai_compatible` with a `/v1` URL reaches a model inside your network |
 
 Run history lives in Postgres (`postgres_data` volume); per-run artifacts and reports in `testo_data` (`/data` in the container). Put the server behind HTTPS (any reverse proxy) before exposing it beyond your network.
 
