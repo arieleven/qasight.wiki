@@ -41,6 +41,7 @@
 - [Automation and Unification - 2026-11-12](Automation-and-Unification---2026-11-12)
 - [BehaveX Reports - 2026-10-21](BehaveX-Reports---2026-10-21)
 - [Better Flaky Signal - 2026-11-01](Better-Flaky-Signal---2026-11-01)
+- [CLI-Only Bug Hunt - 2026-11-15](CLI-Only-Bug-Hunt---2026-11-15)
 - [Closed Network Install - 2026-11-15](Closed-Network-Install---2026-11-15)
 - [Command Adapter and JUnit Import - 2026-09-25](Command-Adapter-and-JUnit-Import---2026-09-25)
 - [Config JSON Schema - 2026-10-22](Config-JSON-Schema---2026-10-22)

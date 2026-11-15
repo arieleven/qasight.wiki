@@ -271,6 +271,10 @@ New ADR [Standards Compliance - 2026-11-12](Standards-Compliance---2026-11-12): 
 
 New guide [Closed Network Install](Closed-Network-Install) and ADR [Closed Network Install - 2026-11-15](Closed-Network-Install---2026-11-15): installing with no internet, a self-hosted GitLab and an internal AI model. Linked from Index, the Specs README, the Agent Context Guide and the docs site menu.
 
+## 2026-11-15: added CLI-Only Bug Hunt
+
+New note [CLI-Only Bug Hunt - 2026-11-15](CLI-Only-Bug-Hunt---2026-11-15): bugs a UI review can't see, eight fixed, and a CLI end-to-end CI job. Linked from the Specs README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
