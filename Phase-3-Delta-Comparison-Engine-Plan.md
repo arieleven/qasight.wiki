@@ -13,7 +13,7 @@ QA teams need side-by-side comparison of two runs (reliability + performance) wi
 |-------|--------|
 | Metric semantics | [Delta Comparison Policy](Delta-Comparison-Policy) |
 | Core service | `qasight/services/delta_service.py` |
-| CLI | [Command Reference § `qasight diff` / `qasight summary`](Command-Reference#qasight-diff--qasight-summary) |
+| CLI | [Command Reference § `qasight summary`](Command-Reference#qasight-summary) |
 | API | `GET /api/v1/analytics/delta` |
 | React | `frontend/src/features/compare/` |
 

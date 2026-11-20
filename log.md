@@ -283,6 +283,10 @@ New note [Focus Review - 2026-11-20](Focus-Review---2026-11-20): one core promis
 
 New guide [Upload Without Python](Upload-Without-Python) and ADR [Go Uploader - 2026-11-20](Go-Uploader---2026-11-20): `qasight-upload`, a one-file Go uploader for CI. Linked from Index, the Specs README, Team Server, the Agent Context Guide and the docs site menu.
 
+## 2026-11-20: added Merge and Automate
+
+New note [Merge and Automate - 2026-11-20](Merge-and-Automate---2026-11-20): 13 merges and automatic defaults (what's new after each run, no `--cycle` or ids needed, JSON for agents, one export, settings in `qasight.yaml`, one Settings page). Linked from the Specs README and the docs site menu.
+
 ## 2026-11-20: added Closed-Network Monorepo Rollout
 
 New note [Closed-Network Monorepo Rollout - 2026-11-20](Closed-Network-Monorepo-Rollout---2026-11-20): one GitLab include that records every job of a monorepo, Behave and BehaveX in `qasight init --scan`, and the fixes a monorepo trial showed. Linked from the Specs README and the docs site menu.

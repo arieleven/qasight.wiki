@@ -27,6 +27,7 @@ Design decisions that still describe the code. The code is the source of truth; 
 | Better flaky signal: retries, same-commit results, flips per branch, broken kept apart | [Better Flaky Signal - 2026-11-01](Better-Flaky-Signal---2026-11-01) |
 | CLI-only bug hunt: what a UI review misses, eight fixes and a CLI end-to-end CI job | [CLI-Only Bug Hunt - 2026-11-15](CLI-Only-Bug-Hunt---2026-11-15) |
 | Focus review: one promise, ten core commands in `--help`, an Overview that leads with what needs attention, optional pages shown once set up | [Focus Review - 2026-11-20](Focus-Review---2026-11-20) |
+| Merge and automate: run and ingest end with what's new, no `--cycle` or ids needed, JSON for agents, publish from `run` in CI, one export, settings in `qasight.yaml`, one Settings page, Test health inside the Overview | [Merge and Automate - 2026-11-20](Merge-and-Automate---2026-11-20) |
 | Importer and integration bug hunt: ranked findings, fixes and proposals | [Importer and Integration Bug Hunt - 2026-10-31](Importer-and-Integration-Bug-Hunt---2026-10-31) |
 | Engine fixes from the bug hunt: one run of a cycle at a time, and the other proposals | [Engine Fixes - 2026-11-01](Engine-Fixes---2026-11-01) |
 | Interview-readiness batch (pull requests 67 to 91, v1.1.0) | [Interview Readiness Fixes - 2026-10-07](Interview-Readiness-Fixes---2026-10-07) |

@@ -70,6 +70,7 @@
 - [Lifecycle Fixes - 2026-11-02](Lifecycle-Fixes---2026-11-02)
 - [MCP Server - 2026-11-01](MCP-Server---2026-11-01)
 - [Menu by Question - 2026-11-12](Menu-by-Question---2026-11-12)
+- [Merge and Automate - 2026-11-20](Merge-and-Automate---2026-11-20)
 - [New User Journey Automation - 2026-11-01](New-User-Journey-Automation---2026-11-01)
 - [Open Source Features - 2026-10-19](Open-Source-Features---2026-10-19)
 - [OpenTelemetry Export - 2026-10-30](OpenTelemetry-Export---2026-10-30)
