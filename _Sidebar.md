@@ -21,6 +21,7 @@
 - [Shared Resource Pools](Shared-Resource-Pools)
 - [Stability and Deprecation Policy](Stability-and-Deprecation-Policy)
 - [Team Server](Team-Server)
+- [Upload Without Python](Upload-Without-Python)
 
 **Prompts & Snippets**
 - [Agent Context Guide](Agent-Context-Guide)
@@ -59,6 +60,7 @@
 - [Focus Review - 2026-11-20](Focus-Review---2026-11-20)
 - [Free Copies of Paid Features - 2026-11-01](Free-Copies-of-Paid-Features---2026-11-01)
 - [GitHub Action PR Comment - 2026-10-19](GitHub-Action-PR-Comment---2026-10-19)
+- [Go Uploader - 2026-11-20](Go-Uploader---2026-11-20)
 - [Human-Run Resource Provider - 2026-10-30](Human-Run-Resource-Provider---2026-10-30)
 - [Importer and Integration Bug Hunt - 2026-10-31](Importer-and-Integration-Bug-Hunt---2026-10-31)
 - [Ingest and Team Server - 2026-10-22](Ingest-and-Team-Server---2026-10-22)

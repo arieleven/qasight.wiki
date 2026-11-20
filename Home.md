@@ -27,6 +27,7 @@ The notes are plain markdown. They open as an Obsidian vault, and are published 
 - [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup): GitHub Action, GitLab template, runner image, test tiers
 - [Team Server](Team-Server): one shared history for every CI job, with `qasight ingest --server`, the UI and Postgres in Docker
 - [Stability and Deprecation Policy](Stability-and-Deprecation-Policy): what stays stable in 1.x, and how much warning a change gets
+- [Upload Without Python](Upload-Without-Python): `qasight-upload`, one file with nothing to install, sends a CI job's results to the team server
 - [Closed Network Install](Closed-Network-Install): run QASight with no internet, with a self-hosted GitLab and an AI model inside the network: one bundle to carry in, your registry and PyPI mirror
 - [Shared Resource Pools](Shared-Resource-Pools): give each parallel worker its own VM, device or test account with `qasight lease`, safely across laptops
 - [E2E Harness Operations Guide](E2E-Harness-Operations-Guide): the external E2E harness

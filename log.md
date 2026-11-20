@@ -279,6 +279,10 @@ New note [CLI-Only Bug Hunt - 2026-11-15](CLI-Only-Bug-Hunt---2026-11-15): bugs 
 
 New note [Focus Review - 2026-11-20](Focus-Review---2026-11-20): one core promise, ten commands in `qasight --help` (`help --all`, `help --json` for the rest), a shorter README and an Overview that leads with what needs attention. The REST API table moved into the Architecture Overview and the v1.0 migration into the Stability and Deprecation Policy. Linked from the Specs README and the docs site menu.
 
+## 2026-11-20: added Upload Without Python
+
+New guide [Upload Without Python](Upload-Without-Python) and ADR [Go Uploader - 2026-11-20](Go-Uploader---2026-11-20): `qasight-upload`, a one-file Go uploader for CI. Linked from Index, the Specs README, Team Server, the Agent Context Guide and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
