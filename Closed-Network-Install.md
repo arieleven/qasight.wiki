@@ -110,7 +110,7 @@ If internal services use certificates from your own CA, give it to both HTTP sta
 
 These need GitHub or the internet and are simply unused on a closed network; nothing else depends on them:
 
-- `qasight issues` (GitHub issues for flaky tests), `qasight try --from-github`, history backfill from GitHub, and the setup pull request (`gh`).
+- `qasight issues` (GitHub issues for flaky tests), `qasight ci preview --from-github`, history backfill from GitHub, and the setup pull request (`gh`).
 - The GitHub Action and `npx qasight` (npm).
 - Scorecard tools that download their own databases (Trivy, Semgrep rules): bring their offline databases or leave them off ([Release Scorecard](Release-Scorecard---2026-11-12)).
 - The docs site: the same notes are in `docs/` in the repository.

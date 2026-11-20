@@ -234,6 +234,22 @@ Code that needs per-test outcomes for a *run_id* (not a *report_id*) calls `hist
 
 Resource pool leases (`qasight/resources/store.py`, tables `resource_item`, `resource_lease`, `resource_waiter`, plus `resource_action`, the log of provider commands people ran with `qasight pool`) live in the same database and are unrelated to runs: they say which parallel worker holds which key right now. See [Shared Resource Pools](Shared-Resource-Pools).
 
+## REST API
+
+`qasight_api` serves `/api/v1`; interactive docs are at `/docs` while `qasight-api` or `qasight ui` runs. The frontend's types come from this OpenAPI schema.
+
+| Area | Endpoints (`/api/v1`) |
+|------|-----------------------|
+| Cycles | `GET /cycles`, `GET /cycles/{cycle}` |
+| Executions | `POST /cycles/{cycle}/executions`, `POST /adhoc-executions`, `GET /cycle-executions/{id}`, `GET /cycle-executions/{id}/events` (SSE) |
+| Ingest | `POST /ingest` (JUnit XML upload from `qasight ingest --server`) |
+| Runs | `GET /runs`, `GET /runs/{id}`, `GET /runs/{id}/reports`, `GET /runs/{id}/pyramid`, `GET /runs/{id}/markdown` |
+| Report | `GET /report` (`?period=&cycle=`), `GET /report/export?format=pdf\|pptx\|xlsx\|png\|html\|csv\|json` |
+| Analytics | `GET /analytics/delta`, `GET /analytics/delta/cases`, `GET /analytics/flaky`, `GET /dashboard/overview`, `GET /dashboard/runs/recent` |
+| AI (bring your own key) | `GET /ai/config/status`, `PUT /ai/config`, `GET /runs/{id}/ai-summary`, `POST /runs/{id}/ai-summary:generate`, `POST /ask` |
+| Badge | `GET /badge.svg`, `GET /badge.json` (`?cycle=`) |
+| Health | `GET /health/live`, `GET /health/ready` |
+
 ## Related operational docs
 
 - CI: [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup), [QA Strategies § CI and streaming output](QA-Strategies#ci-and-streaming-output)

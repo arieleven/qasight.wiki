@@ -275,6 +275,10 @@ New guide [Closed Network Install](Closed-Network-Install) and ADR [Closed Netwo
 
 New note [CLI-Only Bug Hunt - 2026-11-15](CLI-Only-Bug-Hunt---2026-11-15): bugs a UI review can't see, eight fixed, and a CLI end-to-end CI job. Linked from the Specs README and the docs site menu.
 
+## 2026-11-20: added Focus Review
+
+New note [Focus Review - 2026-11-20](Focus-Review---2026-11-20): one core promise, ten commands in `qasight --help` (`help --all`, `help --json` for the rest), a shorter README and an Overview that leads with what needs attention. The REST API table moved into the Architecture Overview and the v1.0 migration into the Stability and Deprecation Policy. Linked from the Specs README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
