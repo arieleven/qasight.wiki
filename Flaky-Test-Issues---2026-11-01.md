@@ -30,6 +30,8 @@ Trunk, BuildPulse and Datadog open a ticket when a test turns flaky, assign it t
 - Owners in the body are `@mentions`, so they are notified even without `TESTO_ISSUES_ASSIGN`.
 - Tests: `tests/unit/qasight/test_flaky_issues.py` (fake client and fake opener: opens once, no duplicate, closes after N green runs, assignees and the 422 retry, dry run makes no writes, errors never raise, the CLI).
 
+Since 2026-11-28 a closed issue is reopened when its test turns flaky again, and `TESTO_ISSUES=jira` files the issues in Jira: see [Agent-Ready Failures and Evidence Checks - 2026-11-28](Agent-Ready-Failures-and-Evidence-Checks---2026-11-28).
+
 ---
 
 _Generated from [`docs/Specs & ADRs/Flaky Test Issues - 2026-11-01.md`](https://github.com/arieleven/qasight/blob/main/docs/Specs%20%26%20ADRs/Flaky%20Test%20Issues%20-%202026-11-01.md). Edit it there; changes made in the wiki are overwritten._

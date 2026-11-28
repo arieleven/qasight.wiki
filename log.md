@@ -291,6 +291,10 @@ New note [Merge and Automate - 2026-11-20](Merge-and-Automate---2026-11-20): 13 
 
 New note [Closed-Network Monorepo Rollout - 2026-11-20](Closed-Network-Monorepo-Rollout---2026-11-20): one GitLab include that records every job of a monorepo, Behave and BehaveX in `qasight init --scan`, and the fixes a monorepo trial showed. Linked from the Specs README and the docs site menu.
 
+## 2026-11-28: added Agent-Ready Failures and Evidence Checks
+
+New note [Agent-Ready Failures and Evidence Checks - 2026-11-28](Agent-Ready-Failures-and-Evidence-Checks---2026-11-28): failure briefs, MCP drill-down, evidence checks and `expect:`, triage skills, flaky categories, CTRF, `--repeat-new`, issue reopen and Jira. Linked from the Specs README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

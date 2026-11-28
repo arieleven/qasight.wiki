@@ -36,6 +36,7 @@
 **Specs & ADRs**
 - [Adoption Blockers - 2026-11-12](Adoption-Blockers---2026-11-12)
 - [Affected Test Selection - 2026-10-30](Affected-Test-Selection---2026-10-30)
+- [Agent-Ready Failures and Evidence Checks - 2026-11-28](Agent-Ready-Failures-and-Evidence-Checks---2026-11-28)
 - [Alerts Where Developers Look - 2026-10-22](Alerts-Where-Developers-Look---2026-10-22)
 - [Architecture Consolidation - 2026-10-06](Architecture-Consolidation---2026-10-06)
 - [Architecture Review - 2026-10-31](Architecture-Review---2026-10-31)
