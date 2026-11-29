@@ -62,6 +62,10 @@ The external provider suite moved into the same workflow. It runs only by hand, 
 
 See [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup) for every workflow and [Publishing to PyPI](Publishing-to-PyPI) for the release steps.
 
+## Update 2026-11-29: Code quality must be 100
+
+The `release scorecard` job first scores this commit with the Code quality page's tools (Bandit, pip-audit, npm audit, zizmor, Ruff) and fails below 100. Before 1.8.0 that score had slipped to 94 (twelve low Bandit findings in new code and scripts) with nothing to stop it, because the broader MegaLinter scan only has to reach `min_score`. The same check found the `qasight-upload` binaries were built with Go 1.22, whose standard library has known vulnerabilities; `uploader/go.mod` now names a patched toolchain.
+
 ---
 
 _Generated from [`docs/Specs & ADRs/Release Gate - 2026-11-12.md`](https://github.com/arieleven/qasight/blob/main/docs/Specs%20%26%20ADRs/Release%20Gate%20-%202026-11-12.md). Edit it there; changes made in the wiki are overwritten._
