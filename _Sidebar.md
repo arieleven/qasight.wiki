@@ -103,6 +103,7 @@
 - [Scorecard on MegaLinter - 2026-11-12](Scorecard-on-MegaLinter---2026-11-12)
 - [Security and Install Review - 2026-10-31](Security-and-Install-Review---2026-10-31)
 - [Standards Compliance - 2026-11-12](Standards-Compliance---2026-11-12)
+- [Stress Test - 2026-11-20](Stress-Test---2026-11-20)
 - [Switchable Team Features - 2026-10-24](Switchable-Team-Features---2026-10-24)
 - [Test Delivery Metrics - 2026-11-02](Test-Delivery-Metrics---2026-11-02)
 - [Test Labels, Environments and Releases - 2026-11-02](Test-Labels,-Environments-and-Releases---2026-11-02)
