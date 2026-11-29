@@ -48,6 +48,7 @@
 - [Closed-Network Monorepo Rollout - 2026-11-20](Closed-Network-Monorepo-Rollout---2026-11-20)
 - [Command Adapter and JUnit Import - 2026-09-25](Command-Adapter-and-JUnit-Import---2026-09-25)
 - [Config JSON Schema - 2026-10-22](Config-JSON-Schema---2026-10-22)
+- [Contributors Cleanup - 2026-11-15](Contributors-Cleanup---2026-11-15)
 - [Crash Detection - 2026-10-31](Crash-Detection---2026-10-31)
 - [Delta Comparison Policy](Delta-Comparison-Policy)
 - [Docs Site - 2026-10-19](Docs-Site---2026-10-19)
