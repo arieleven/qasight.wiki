@@ -279,6 +279,10 @@ New note [CLI-Only Bug Hunt - 2026-11-15](CLI-Only-Bug-Hunt---2026-11-15): bugs 
 
 New ADR [Contributors Cleanup - 2026-11-15](Contributors-Cleanup---2026-11-15): why `main` was rewritten to take Claude, Cursor and Dependabot off the Contributors list, and the CI check that keeps them off. Linked from the Specs README and the docs site menu.
 
+## 2026-11-16: added Surpass ReportPortal
+
+New ADR [Surpass ReportPortal - 2026-11-16](Surpass-ReportPortal---2026-11-16) and guides [Moving from ReportPortal](Moving-from-ReportPortal), [Benchmark](Benchmark) and [Beta Case Study Kit](Beta-Case-Study-Kit). Linked from Index, the Specs README, the Agent Context Guide and the docs site menu.
+
 ## 2026-11-20: added Focus Review
 
 New note [Focus Review - 2026-11-20](Focus-Review---2026-11-20): one core promise, ten commands in `qasight --help` (`help --all`, `help --json` for the rest), a shorter README and an Overview that leads with what needs attention. The REST API table moved into the Architecture Overview and the v1.0 migration into the Stability and Deprecation Policy. Linked from the Specs README and the docs site menu.

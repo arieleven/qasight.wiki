@@ -10,10 +10,13 @@
 - [Troubleshooting and Error Codes](Troubleshooting-and-Error-Codes)
 
 **Processes & Guides**
+- [Benchmark](Benchmark)
+- [Beta Case Study Kit](Beta-Case-Study-Kit)
 - [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup)
 - [Closed Network Install](Closed-Network-Install)
 - [E2E Harness Operations Guide](E2E-Harness-Operations-Guide)
 - [GitLab Pages Demo](GitLab-Pages-Demo)
+- [Moving from ReportPortal](Moving-from-ReportPortal)
 - [Publishing Docker Images](Publishing-Docker-Images)
 - [Publishing to Artifactory](Publishing-to-Artifactory)
 - [Publishing to PyPI](Publishing-to-PyPI)
@@ -104,6 +107,7 @@
 - [Security and Install Review - 2026-10-31](Security-and-Install-Review---2026-10-31)
 - [Standards Compliance - 2026-11-12](Standards-Compliance---2026-11-12)
 - [Stress Test - 2026-11-20](Stress-Test---2026-11-20)
+- [Surpass ReportPortal - 2026-11-16](Surpass-ReportPortal---2026-11-16)
 - [Switchable Team Features - 2026-10-24](Switchable-Team-Features---2026-10-24)
 - [Test Delivery Metrics - 2026-11-02](Test-Delivery-Metrics---2026-11-02)
 - [Test Labels, Environments and Releases - 2026-11-02](Test-Labels,-Environments-and-Releases---2026-11-02)

@@ -26,6 +26,9 @@ The notes are plain markdown. They open as an Obsidian vault, and are published 
 - [Setup Snippets](Setup-Snippets): copy-paste CI setup for each runner (pytest, Jest, Vitest, Playwright, Go, .NET, Maven, Gradle, RSpec, PHPUnit) on GitHub Actions, GitLab CI, Jenkins and CircleCI, no config file needed
 - [CI-CD Pipeline Setup](CI-CD-Pipeline-Setup): GitHub Action, GitLab template, runner image, test tiers
 - [Team Server](Team-Server): one shared history for every CI job, with `qasight ingest --server`, the UI and Postgres in Docker
+- [Moving from ReportPortal](Moving-from-ReportPortal): point ReportPortal agents at a team server, import launches and defect decisions, and what replaces auto-analysis
+- [Benchmark](Benchmark): a million stored results, agents reporting at once, and how fast the pages open, reproducible with `scripts/benchmark.py`
+- [Beta Case Study Kit](Beta-Case-Study-Kit): running a month with a design-partner team, interview questions, and before and after numbers from `qasight case-study`
 - [Stability and Deprecation Policy](Stability-and-Deprecation-Policy): what stays stable in 1.x, and how much warning a change gets
 - [Upload Without Python](Upload-Without-Python): `qasight-upload`, one file with nothing to install, sends a CI job's results to the team server
 - [Closed Network Install](Closed-Network-Install): run QASight with no internet, with a self-hosted GitLab and an AI model inside the network: one bundle to carry in, your registry and PyPI mirror
