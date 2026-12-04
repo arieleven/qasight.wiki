@@ -311,6 +311,10 @@ New note [Agent-Ready Failures and Evidence Checks - 2026-11-28](Agent-Ready-Fai
 
 New note [Agent Trust Checks - 2026-12-04](Agent-Trust-Checks---2026-12-04): the agent-trust pilot built into run warnings, `expect:` rules, a run receipt and a write-tests skill. Linked from the Specs README and the docs site menu.
 
+## 2026-12-04: test-writing pipeline note
+
+Added [Test-Writing Pipeline and Quality Curve - 2026-12-04](Test-Writing-Pipeline-and-Quality-Curve---2026-12-04), linked from the Specs README and the Agent Context Guide.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
