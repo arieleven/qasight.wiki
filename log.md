@@ -307,6 +307,10 @@ New note [Stress Test - 2026-11-20](Stress-Test---2026-11-20): where QASight slo
 
 New note [Agent-Ready Failures and Evidence Checks - 2026-11-28](Agent-Ready-Failures-and-Evidence-Checks---2026-11-28): failure briefs, MCP drill-down, evidence checks and `expect:`, triage skills, flaky categories, CTRF, `--repeat-new`, issue reopen and Jira. Linked from the Specs README and the docs site menu.
 
+## 2026-12-04: added Agent Trust Checks
+
+New note [Agent Trust Checks - 2026-12-04](Agent-Trust-Checks---2026-12-04): the agent-trust pilot built into run warnings, `expect:` rules, a run receipt and a write-tests skill. Linked from the Specs README and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
