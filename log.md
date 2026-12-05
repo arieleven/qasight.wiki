@@ -319,6 +319,10 @@ Added [Test-Writing Pipeline and Quality Curve - 2026-12-04](Test-Writing-Pipeli
 
 New note [Mixed Models and Raise the Bar - 2026-12-05](Mixed-Models-and-Raise-the-Bar---2026-12-05), linked from the Specs README, the Agent Context Guide and the docs site menu.
 
+## 2026-12-05: overall test score
+
+New note [Overall Test Score - 2026-12-05](Overall-Test-Score---2026-12-05), linked from the Specs README, the Agent Context Guide and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
