@@ -315,6 +315,10 @@ New note [Agent Trust Checks - 2026-12-04](Agent-Trust-Checks---2026-12-04): the
 
 Added [Test-Writing Pipeline and Quality Curve - 2026-12-04](Test-Writing-Pipeline-and-Quality-Curve---2026-12-04), linked from the Specs README and the Agent Context Guide.
 
+## 2026-12-05: mixed models and raise the bar
+
+New note [Mixed Models and Raise the Bar - 2026-12-05](Mixed-Models-and-Raise-the-Bar---2026-12-05), linked from the Specs README, the Agent Context Guide and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._
