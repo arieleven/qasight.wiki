@@ -81,6 +81,7 @@
 - [New User Journey Automation - 2026-11-01](New-User-Journey-Automation---2026-11-01)
 - [Open Source Features - 2026-10-19](Open-Source-Features---2026-10-19)
 - [OpenTelemetry Export - 2026-10-30](OpenTelemetry-Export---2026-10-30)
+- [Outside Benchmarks for Test Writing - 2026-12-05](Outside-Benchmarks-for-Test-Writing---2026-12-05)
 - [Overall Test Score - 2026-12-05](Overall-Test-Score---2026-12-05)
 - [Phase 3 Delta Comparison Engine Plan](Phase-3-Delta-Comparison-Engine-Plan)
 - [Phase 3 Unified Dashboard Plan](Phase-3-Unified-Dashboard-Plan)
