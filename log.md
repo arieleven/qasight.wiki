@@ -327,6 +327,10 @@ New note [Overall Test Score - 2026-12-05](Overall-Test-Score---2026-12-05), lin
 
 New note [Outside Benchmarks for Test Writing - 2026-12-05](Outside-Benchmarks-for-Test-Writing---2026-12-05), linked from the Specs README, the Agent Context Guide and the docs site menu.
 
+## 2026-12-05: test-writing engines
+
+New note [Test-Writing Engines - 2026-12-05](Test-Writing-Engines---2026-12-05), linked from the Specs README, the Agent Context Guide and the docs site menu.
+
 ---
 
 _Generated from [`docs/log.md`](https://github.com/arieleven/qasight/blob/main/docs/log.md). Edit it there; changes made in the wiki are overwritten._

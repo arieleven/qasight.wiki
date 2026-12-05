@@ -116,6 +116,7 @@
 - [Test Delivery Metrics - 2026-11-02](Test-Delivery-Metrics---2026-11-02)
 - [Test Labels, Environments and Releases - 2026-11-02](Test-Labels,-Environments-and-Releases---2026-11-02)
 - [Test Source in AI Summaries - 2026-11-01](Test-Source-in-AI-Summaries---2026-11-01)
+- [Test-Writing Engines - 2026-12-05](Test-Writing-Engines---2026-12-05)
 - [Test-Writing Pipeline and Quality Curve - 2026-12-04](Test-Writing-Pipeline-and-Quality-Curve---2026-12-04)
 - [Throwaway Stage Containers - 2026-10-24](Throwaway-Stage-Containers---2026-10-24)
 - [Tidy Cards and Demo Examples - 2026-11-05](Tidy-Cards-and-Demo-Examples---2026-11-05)
